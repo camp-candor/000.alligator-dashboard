@@ -170,10 +170,7 @@ function syncRecentResourcesPlugin() {
             })
         },
         handleHotUpdate({ file }) {
-            if (
-                file.includes('src/content') ||
-                file.includes('src\\content')
-            ) {
+            if (file.includes('src/content') || file.includes('src\\content')) {
                 sync()
             }
         },
