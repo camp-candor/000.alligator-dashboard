@@ -4,7 +4,6 @@ import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'astro/config'
 import cloudflare from '@astrojs/cloudflare'
 import tailwindcss from '@tailwindcss/vite'
-import clerk from '@clerk/astro'
 import react from '@astrojs/react'
 
 const DASHBOARD_ROOT = path.dirname(fileURLToPath(import.meta.url))
@@ -186,7 +185,7 @@ export default defineConfig({
     adapter: cloudflare({
         prerenderEnvironment: 'node',
     }),
-    integrations: [clerk(), react()],
+    integrations: [react()],
     vite: {
         optimizeDeps: {
             include: [
@@ -215,7 +214,6 @@ export default defineConfig({
             edgeCompatibilityPlugin(),
         ],
         ssr: {
-            noExternal: [/@clerk/],
             external: [
                 'cloudflare:workers',
                 'node:path',
