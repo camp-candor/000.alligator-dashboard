@@ -1,0 +1,168 @@
+---
+import { DEFAULT_DOSSIER_DATABASE } from '../data/dossierSchema';
+const database = DEFAULT_DOSSIER_DATABASE;
+const data = database.threatToBiology;
+---
+
+<div
+  class="border-2 border-[#ba1a1a] bg-[#fcf9f2] p-4 text-black shadow-hard-2 font-mono space-y-4"
+>
+  {/* Header Bar */}
+  <div
+    class="flex flex-col sm:flex-row sm:items-center justify-between border-b-2 border-[#ba1a1a] pb-2.5 gap-2"
+  >
+    <div class="flex items-center space-x-2.5">
+      <div class="p-2 bg-[#ba1a1a] text-white">
+        <i data-lucide="skull" class="w-5 h-5"></i>
+      </div>
+      <div>
+        <div
+          class="text-[10px] text-[#ba1a1a] font-black uppercase tracking-wider flex items-center gap-1.5"
+        >
+          <span>{data.headerTitle || 'FIELD CLASSIFICATION EXPLAINED'}</span>
+          <span class="text-stone-400">//</span>
+          <span class="text-stone-700"
+            >{data.fieldCode || 'CODE: THREAT TO BIOLOGY'}</span
+          >
+        </div>
+        <div
+          class="font-display font-black text-lg text-black flex flex-wrap items-center gap-2 mt-0.5"
+        >
+          <span
+            >{data.ratingPrefix || 'RATING:'}
+            {data.rating || 'ABSOLUTE / IRREVOCABLE'}</span
+          >
+          <span
+            class="text-[10px] font-mono px-2 py-0.5 bg-[#ba1a1a] text-white font-bold tracking-tight"
+          >
+            {data.ratingBadge || 'NON-NEGOTIABLE FORCE'}
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2 self-start sm:self-auto">
+      <div
+        class="border border-[#ba1a1a] px-2.5 py-1 text-[10px] font-bold text-[#ba1a1a] bg-[#ba1a1a]/10"
+      >
+        {data.targetBadge || 'INSTRUCTION FOR FIELD AGENTS & CITIZENS'}
+      </div>
+    </div>
+  </div>
+
+  {/* PLAIN ENGLISH CLARIFICATION BOX */}
+  <div class="bg-white border-2 border-stone-800 p-3.5 space-y-2">
+    <div class="flex items-center space-x-2 text-[#ba1a1a] font-bold text-xs">
+      <i data-lucide="help-circle" class="w-4 h-4 flex-shrink-0"></i>
+      <span class="uppercase tracking-wide">
+        {data.plainLanguageLabel || 'WHAT THIS FIELD MEANS IN PLAIN LANGUAGE:'}
+      </span>
+    </div>
+    <p class="font-serif-reading text-[13px] text-stone-900 leading-relaxed">
+      {data.plainLanguageClarification}
+    </p>
+  </div>
+
+  {/* Axiomatic Formulation */}
+  <div class="bg-[#f6f3ec] border border-stone-400 p-3">
+    <div
+      class="text-[10px] font-black text-stone-700 uppercase tracking-tight mb-1 flex items-center gap-1.5"
+    >
+      <i data-lucide="alert-triangle" class="w-3.5 h-3.5 text-[#ba1a1a]"></i>
+      <span
+        >{data.definitionLabel || 'OFFICIAL DNR OPERATIONAL DEFINITION:'}</span
+      >
+    </div>
+    <p
+      class="font-serif-reading text-xs sm:text-[13px] text-black font-medium leading-relaxed italic"
+    >
+      "{data.operationalDefinition}"
+    </p>
+  </div>
+
+  {/* Tri-Partite Mechanics Breakdown */}
+  <div class="space-y-2.5">
+    <div
+      class="text-[10px] font-black uppercase tracking-wider text-stone-700 flex items-center space-x-1.5"
+    >
+      <i data-lucide="layers" class="w-3.5 h-3.5 text-black"></i>
+      <span
+        >{
+          data.dimensionsTitle ||
+            'THE THREE VECTORS OF DAUGHTRY\'S HOBBESIAN TOTALITARIANISM:'
+        }</span
+      >
+    </div>
+
+    <div class="grid grid-cols-1 gap-2.5">
+      {
+        data.dimensions.map((dim, idx) => (
+          <div
+            key={dim.vector || idx}
+            class="border border-stone-400 bg-white p-3 space-y-1.5 shadow-sm"
+          >
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 border-b border-stone-200 pb-1.5">
+              <div class="font-mono text-xs font-black text-[#ba1a1a] flex items-center space-x-1.5">
+                <span class="w-2 h-2 bg-[#ba1a1a] inline-block" />
+                <span>
+                  {data.vectorPrefix || 'VECTOR'} 0{idx + 1}: {dim.vector}
+                </span>
+              </div>
+              <span class="text-[10px] font-mono font-bold text-stone-600 bg-stone-100 px-2 py-0.5 border border-stone-300 self-start sm:self-auto">
+                {dim.altheusserianConcept}
+              </span>
+            </div>
+            <p class="font-serif-reading text-xs text-stone-900 leading-relaxed pt-0.5">
+              {dim.content}
+            </p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+
+  {/* Field Rule Callout */}
+  <div
+    class="border border-black bg-stone-900 text-stone-100 p-3 flex items-start space-x-2.5 text-xs"
+  >
+    <i
+      data-lucide="shield-alert"
+      class="w-4 h-4 text-[#ba1a1a] flex-shrink-0 mt-0.5"></i>
+    <div class="text-[11px] font-mono leading-relaxed space-y-0.5">
+      <div>
+        <span class="font-bold text-white uppercase tracking-wider">
+          {
+            data.tacticalAdvisory?.warning ||
+              'TACTICAL ADVISORY: Independent roadside operators, environmentalists, and local authorities must NEVER rely on appeals to natural rights or independent property. Daughtry mobilizes state-sanctioned corporate contracts backed by overwhelming physical force.'
+          }
+        </span>
+      </div>
+      <div class="text-stone-300 font-serif-reading text-xs italic">
+        {
+          data.tacticalAdvisory?.quote ||
+            '"You think that piece of rusted pipe makes you a free man. It doesn\'t. It just makes you a savage waiting to be killed by a bigger savage... Sign the contract. Surrender your land to the Leviathan. I will pave this mud. I will put your beasts in sterile cages. I will give you a paycheck, and you will never have to be afraid of the dark again. Put the gun down, before I let the bulldozers do my negotiating for me." -- Prometheus Postmodern Daughtry'
+        }
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  import {
+    createIcons,
+    ShieldAlert,
+    HelpCircle,
+    AlertTriangle,
+    Skull,
+    Layers,
+  } from 'lucide';
+  createIcons({
+    icons: {
+      ShieldAlert,
+      HelpCircle,
+      AlertTriangle,
+      Skull,
+      Layers,
+    },
+  });
+</script>

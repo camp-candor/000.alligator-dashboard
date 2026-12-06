@@ -1,0 +1,24 @@
+{
+    "$schema": "https://json.schemastore.org/tsconfig",
+    "extends": "../../tsconfig.base.json",
+    "compilerOptions": {
+        "rootDir": ".",
+        "outDir": "./dist",
+        "composite": true,
+        "lib": ["esnext", "webworker"],
+        "types": [
+            "@cloudflare/workers-types",
+            "@cloudflare/vitest-pool-workers"
+        ],
+        "noEmit": true,
+        "skipLibCheck": true
+    },
+    "include": [
+        "src/**/*",
+        "test/**/*",
+        "vitest.config.ts",
+        "vitest.audit.config.ts",
+        "worker-configuration.d.ts"
+    ],
+    "exclude": ["node_modules", "dist"]
+}

@@ -1,0 +1,332 @@
+{
+    "meta": {
+        "character_id": "tempest-ridge-rift",
+        "user_id": "usr_engineer_02",
+        "schemaVersion": "5.1",
+        "active_sources": ["LEXICON_V3", "LEY_MAPS_2026"],
+        "createdAt": "2024-03-20T11:00:00Z",
+        "updatedAt": "2026-07-05T14:30:00Z"
+    },
+    "identity": {
+        "name": "Tempest Ridge Rift Coil",
+        "alignment": "Militarized Kinetic",
+        "background": "Pneumatic Peak Hub",
+        "species": "Wind-Slipstream Capacitor"
+    },
+    "description": {
+        "age": 850,
+        "height": "Length: 2.4 meters",
+        "weight": "Mass: 45 Metric Tons",
+        "eyes": "Output: Ozone Arcing Discharge",
+        "skin": "Chassis: Highly Conductive Basalt & Pure Copper veins",
+        "hair": "Nanite Active Coolants: Static-convecting moss heatsinks",
+        "nationality": "Sector 9 Atmospheric Alliance"
+    },
+    "personality": {
+        "traits": "Constant pneumatic wind blasts and extreme lightning activity. Air pressure shifts dynamically, triggering electric storms at random.",
+        "ideals": "Resource Yields: High atmospheric kinetic energy, raw copper ores, and condensed ozone gas.",
+        "bonds": "Local Landmarks: Centered on the sky-shattering Storm Spire pinnacle; bordered by vertical sheer cliffs.",
+        "flaws": "Territorial Vulnerabilities: Extreme altitude exposure, frequent magnetic storms rendering scanners useless.",
+        "familyHistory": "Geological Record: Created during the Great Pneumatic Separation. The high concentration of sub-surface copper attracts heavy lightning arcs."
+    },
+    "vitalRecords": {
+        "gender": "Warden Commander Gale",
+        "placeOfBirth": "ATMOSPHERIC RESEARCH HUB 9",
+        "dateOfBirth": "Epoch II, Cycle 92",
+        "employerAffiliation": "FRINGE RESEARCH COUNCIL",
+        "nationality": "Sector 9 Atmospheric Alliance"
+    },
+    "notes": "A high-altitude pneumatic charging station plagued by perpetual lightning storms and high-velocity wind slipstreams. Local pneumatic labs siphon wind energy to power border deflection shields. Controlled by order-bound storm wardens who enforce severe containment zones around the energy rifts.",
+    "definition": {
+        "abilityScoreGeneration": {
+            "method": "PointBuy",
+            "scores": {
+                "Strength": 8,
+                "Dexterity": 16,
+                "Constitution": 14,
+                "Intelligence": 18,
+                "Wisdom": 10,
+                "Charisma": 12
+            },
+            "magicScores": {
+                "FORC": "gale force blue",
+                "FRIC": "unfettered slipstream",
+                "SPED": "lightning fast",
+                "MASS": "hollow cloud",
+                "BEIN": "tempestuous spark",
+                "CTRL": "vacuum vortex",
+                "RSLV": "static hum",
+                "WITS": "quick thunder",
+                "TUDE": "ozone crackle",
+                "VIZN": "storm horizon",
+                "POST": "buoyant hover",
+                "STYL": "aerodynamic slate",
+                "KOUD": "thunderhead",
+                "GRIT": "swirling dust",
+                "BYTE": "high frequency",
+                "FLOW": "jetstream flow"
+            }
+        },
+        "progression": {
+            "1": {
+                "class": "Static Wind Charging Core",
+                "choices": [
+                    {
+                        "type": "Aerodynamic Diverter",
+                        "values": [
+                            "Gale Blasts",
+                            "Basalt Landslides",
+                            "Lightning Strikes"
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "proficiencies": {
+        "skills": [
+            {
+                "name": "Silt Navigation",
+                "source": "Terrain: Peak",
+                "modifier": "proficient"
+            },
+            {
+                "name": "Atmospheric Survival",
+                "source": "Terrain: Peak",
+                "modifier": "expertise"
+            }
+        ],
+        "detailedSkills": [
+            {
+                "isClassSkill": true,
+                "name": "Pneumatic Slipstream Tuning",
+                "keyAbility": "ATM",
+                "modifier": 6,
+                "abilityMod": 3,
+                "ranks": 3,
+                "miscMod": 0
+            },
+            {
+                "isClassSkill": true,
+                "name": "Energy Bartering",
+                "keyAbility": "SOV",
+                "modifier": 1,
+                "abilityMod": 1,
+                "ranks": 0,
+                "miscMod": 0
+            },
+            {
+                "isClassSkill": false,
+                "name": "Signal Fake bluff",
+                "keyAbility": "SOV",
+                "modifier": 4,
+                "abilityMod": 1,
+                "ranks": 3,
+                "miscMod": 0
+            },
+            {
+                "isClassSkill": false,
+                "name": "Sheer Wall Climbing",
+                "keyAbility": "TCT",
+                "modifier": -1,
+                "abilityMod": -1,
+                "ranks": 0,
+                "miscMod": 0
+            },
+            {
+                "isClassSkill": true,
+                "name": "Planar Signal Lock",
+                "keyAbility": "BIO",
+                "modifier": 10,
+                "abilityMod: ": 2,
+                "ranks": 8,
+                "miscMod": 0
+            }
+        ],
+        "saving_throws": [
+            "Thermal Flow Fail-Safe",
+            "Quantum Attunement Shield"
+        ],
+        "armor": ["Heavy Deflection Protective Housing"],
+        "weapons": ["Sunder Rail Sentries", "Pulse Needles"],
+        "tools": ["Thermal Scanners", "Ozone Regulators"],
+        "languages": ["Aethelgard Core Protocol", "Auran Wind-Glyphs"],
+        "loreCards": [
+            {
+                "cardId": "lore_card_1",
+                "type": "HAZARD",
+                "skillName": "STATIC_STORM",
+                "modifier": "CLASS V",
+                "subtitle": "Perpetual Lightning Cascades:",
+                "description": "High metallic basalt bedrock acts as a massive copper rod, channeling multi-million volt discharge events onto defense grids.",
+                "footer": "[WEATHER ALARM] Red Alert Level"
+            }
+        ],
+        "loreRegisters": {
+            "savingThrowsHeader": "THERMAL FLOW (+6) & QUANTUM (+8)",
+            "savingThrowsText": "High thermal flow allows the capacitor to vent excess kinetic friction seamlessly, while quantum arrays absorb the heavy static feedback loop.",
+            "toolsHeader": "ATMOSPHERIC BAROMETERS, HEAVY EARTHING CONDUCTOR REELS",
+            "toolsText": "Includes localized wind gauges to calibrate intake dampers, and heavy grounding rods to dissipate stray power surges.",
+            "languagesHeader": "AURAN GLYPHS & SKY SIGNALS",
+            "languagesText": "Deciphered from high-altitude signal beacons that broadcast meteorological updates across the ridge network."
+        }
+    },
+    "spellcasting": {
+        "sources": [
+            {
+                "source": "Catalyst Aura: Tempest Call",
+                "ability": "Quantum Output",
+                "cantrips": [
+                    "Ozone Shield",
+                    "Gust Blast",
+                    "Shock Arcing",
+                    "Wind Whistle"
+                ],
+                "known_spells": [
+                    "Volt Cascade Storm",
+                    "Atmospheric Fog Rift",
+                    "Wind Wall",
+                    "Static Repulsion Sphere"
+                ]
+            }
+        ]
+    },
+    "current": {
+        "xp": 180000,
+        "currentHp": 112,
+        "temporaryHp": 15,
+        "usedHitDice": { "d8": 1 },
+        "deathSaves": { "successes": 0, "failures": 0 },
+        "conditions": [],
+        "exhaustionLevel": 1,
+        "inspiration": true,
+        "activeEffects": ["HIGH_STATIC_CHARGE"],
+        "usedResources": { "Ozone Siphons": 1 },
+        "usedSpellSlots": {
+            "level_1": 1,
+            "level_2": 0,
+            "level_3": 0,
+            "level_4": 0,
+            "level_5": 0,
+            "level_6": 0,
+            "level_7": 0,
+            "level_8": 0,
+            "level_9": 0
+        },
+        "usedItemCharges": {},
+        "inventory": {
+            "currency": { "cp": 120, "sp": 50, "gp": 3400, "pp": 20 },
+            "items": {
+                "storm_spire": {
+                    "item_id": "storm_spire_lightning_conductor",
+                    "quantity": 1
+                },
+                "ozone_siphon": {
+                    "item_id": "pneumatic_ozone_regulator",
+                    "quantity": 1
+                }
+            },
+            "loadout": {
+                "worn": ["storm_spire"],
+                "held": { "main_hand": "ozone_siphon", "off_hand": "" },
+                "attuned_items": ["storm_spire"]
+            }
+        }
+    },
+    "capabilities": [
+        {
+            "category": "ATMOSPHERE",
+            "skillAffiliation": "Atmospheric Flow",
+            "rank": 4,
+            "effectName": "Wind Slipstream",
+            "effectDescription": "Ignores wind resistance penalties; siphons wind speed to increase defense barrier charge speeds."
+        }
+    ],
+    "registries": [
+        {
+            "nodeId": "REGISTRY_NODE_01",
+            "title": "ACTIVE FABRICATION LAB NETWORKS",
+            "items": [
+                {
+                    "title": "PNEUMATIC RESEARCH LAB 9",
+                    "description": "High-altitude scientific station siphoning static discharge to power the Sector 9 grid."
+                }
+            ]
+        }
+    ],
+    "arsenal": {
+        "weapons": [
+            {
+                "weaponId": "sunder_railgun",
+                "name": "Sunder Rail Battery",
+                "atkBonus": "+9",
+                "damage": "2d12 + 4 (kinetic/electric)",
+                "critical": "19-20 / x3",
+                "range": "300 ft / 1200 ft",
+                "weight": "1200 lbs",
+                "type": "Siege Railgun",
+                "size": "Large",
+                "specialProperties": "Launches high-density copper shells backed by raw capacitor arcs."
+            }
+        ],
+        "ammunition": [
+            {
+                "ammoId": "rail_slugs",
+                "label": "Basalt-Encased Copper Slugs",
+                "capacity": 20,
+                "currentCount": 12,
+                "lines": ["12x Static-Charged Basalt Slugs", "Empty extra rack"]
+            }
+        ]
+    },
+    "outfitting": [
+        {
+            "pieceId": "wind_pylon_shield",
+            "name": "Slipstream Deflection Barrier",
+            "location": "Ridge Pinnacle Chassis",
+            "type": "Deflector Shield",
+            "equipBonus": "+8 AC",
+            "isProficient": true,
+            "penalty": "None",
+            "weight": "150 lbs",
+            "speed": "No penalty",
+            "size": "Medium",
+            "maxDex": "No Max",
+            "specialProperties": "Increases structural defense values against long-range ballistic slugs."
+        }
+    ],
+    "psychology": {
+        "diagnostics": {
+            "insanity": 3,
+            "corruption": 2,
+            "synchronicity": 9,
+            "inspiration": 7
+        },
+        "supplies": {
+            "waterWine": 2,
+            "rations": 4,
+            "feed": 0,
+            "stabilizers": 5,
+            "bioOil": 3,
+            "weldingSlag": 2
+        },
+        "manifestations": "Perfect stabilizer cohesion; slight mechanical friction in wind turbines due to intense grit-storms.",
+        "operativeNotes": {
+            "column1": "Wind harvesting facilities are siphoning wind energy at historical maximums. Static containment grids are solid.",
+            "column2": "Severe lightning warning active for the next 48 hours. Ensure grounding lines are clear of carbon build-up."
+        },
+        "actions": [
+            { "actionId": "ACT_1", "name": "Fortify Defenses", "type": "Half" },
+            {
+                "actionId": "ACT_2",
+                "name": "Siphon Ley-line",
+                "type": "Varies"
+            },
+            {
+                "actionId": "ACT_3",
+                "name": "Overcharge Reactor",
+                "type": "Full"
+            }
+        ]
+    }
+}

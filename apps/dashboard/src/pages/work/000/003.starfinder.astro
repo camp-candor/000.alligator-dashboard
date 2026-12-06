@@ -1,0 +1,2325 @@
+---
+import './_components/rule-book/starfinder/index.css';
+import { STARFINDER_CORE_SCHEMA } from './_components/rule-book/starfinder/alienData';
+import { CHARACTER_CREATION_DATA } from './_components/rule-book/starfinder/characterCreationData';
+import {
+  COMBAT_ACTIONS_DATABASE,
+  COMBAT_MANEUVERS,
+  COVER_CONCEALMENT_REGISTRY,
+  CONDITIONS_DICTIONARY,
+} from './_components/rule-book/starfinder/static/TacticalRulesData.ts';
+import {
+  BookOpen,
+  Database,
+  Compass,
+  User,
+  Users,
+  Flame,
+  MessageSquare,
+  Sparkles,
+  Terminal,
+  ChevronRight,
+  HelpCircle,
+  Shield,
+  ShieldAlert,
+  Scale,
+  Globe,
+} from 'lucide-react';
+
+import ThemeRegistrySandbox from './_components/rule-book/starfinder/static/ThemeRegistrySandbox.astro';
+import ClassesRegistryRulebook from './_components/rule-book/starfinder/static/ClassesRegistryRulebook.astro';
+import RacesRegistryRulebook from './_components/rule-book/starfinder/static/RacesRegistryRulebook.astro';
+import SolarianRegistryRulebook from './_components/rule-book/starfinder/static/SolarianRegistryRulebook.astro';
+import SoldierRegistryRulebook from './_components/rule-book/starfinder/static/SoldierRegistryRulebook.astro';
+import TechnomancerRegistryRulebook from './_components/rule-book/starfinder/static/TechnomancerRegistryRulebook.astro';
+import SkillsCompendiumRulebook from './_components/rule-book/starfinder/static/SkillsCompendiumRulebook.astro';
+import ArchetypesCompendiumRulebook from './_components/rule-book/starfinder/static/ArchetypesCompendiumRulebook.astro';
+import FeatsCompendiumRulebook from './_components/rule-book/starfinder/static/FeatsCompendiumRulebook.astro';
+import EquipmentCompendiumRulebook from './_components/rule-book/starfinder/static/EquipmentCompendiumRulebook.astro';
+import TacticalRules from './_components/rule-book/starfinder/static/TacticalRules.astro';
+import MagicAndSpellsCompendium from './_components/rule-book/starfinder/static/MagicAndSpellsCompendium.astro';
+import GameMasteringRegistry from './_components/rule-book/starfinder/static/GameMasteringRegistry.astro';
+
+const activeSchema = STARFINDER_CORE_SCHEMA;
+
+const tabToAnchor: Record<string, string> = {
+  OVERVIEW: '#welcome-section',
+  'TACTICAL RULES': '#engagement-protocols-section',
+  'CHARACTER CREATION': '#character-creation-steps-section',
+  RACES: '#statutory-races-compendium-section',
+  CLASSES: '#statutory-classes-compendium-section',
+  SKILLS: '#statutory-skills-compendium-section',
+  FEATS: '#statutory-feats-compendium-section',
+  EQUIPMENT: '#statutory-equipment-compendium-section',
+  'MAGIC AND SPELLS': '#statutory-magic-and-spells-section',
+  'GAME MASTERING': '#statutory-game-mastering-section',
+};
+
+const dbDumpJson = JSON.stringify(
+  {
+    tableOfContents: activeSchema,
+    tacticalRulesAndCombatProcedures: {
+      title:
+        'ENGAGEMENT PROTOCOLS // CHAPTER 8 TACTICAL RULES & COMBAT PROCEDURES',
+      pages: 'PAGES 240 - 275',
+      combatHorizonTime: {
+        rules:
+          'Combat is resolved sequentially in rounds. Each Combat Round represents exactly 6 seconds of in-universe time with 12 Ticks per round.',
+        initiative:
+          'Determined at start using 4d6 + Dex Modifier + Feats. Runs highest count to lowest with the higher counts acting before those with lower during each Tick.',
+        turns:
+          'On your initiative, you take your turn. You can expend actions in any valid combination.',
+        delaying:
+          'You can voluntarily reduce your initiative value to act later in the round.',
+      },
+      theActionEconomy: {
+        rules:
+          'Each turn, you receive a pool of actions. Managing this economy determines tactical victory.',
+        actions: [
+          {
+            type: 'Standard Action',
+            detail:
+              'Core offense - attacks, active spell casting, activating major devices.',
+          },
+          {
+            type: 'Move Action',
+            detail:
+              'Relocating, safe Guarded Steps, drawing firearms, or reloading depleted batteries.',
+          },
+          {
+            type: 'Swift Action',
+            detail:
+              'Minor gestures, dropping prone, or switching minor gear modes.',
+          },
+          {
+            type: 'Full Action',
+            detail:
+              'Consumes all of Standard, Move, and Swift. Charging, sprinting, or Full Attacks.',
+          },
+        ],
+      },
+      savingThrowsAndDcData: {
+        rules:
+          'Resistance against traps, spells, environmental anomalies, and weapons hazards uses three distinct saving categories:',
+        categories: [
+          {
+            name: 'Fortitude',
+            bonusModifier: 'Constitution modifier',
+            type: 'PHYSICAL RESIST',
+          },
+          {
+            name: 'Reflex',
+            bonusModifier: 'Dexterity modifier',
+            type: 'EVASIVE REFLEX',
+          },
+          {
+            name: 'Will',
+            bonusModifier: 'Wisdom modifier',
+            type: 'MENTAL GRID',
+          },
+        ],
+        formula:
+          'Standard Saving Throw DC = 10 + 1/2 Item/Class Level + Ability Modifier',
+      },
+      table8_1: COMBAT_ACTIONS_DATABASE,
+      combatManeuversMatrix: {
+        description:
+          'Combat maneuvers are specialized attacks that bypass traditional damage tracking, altering combat positioning or equipment status. Instead of targeting standard Armor Class, you must roll vs Kinetic Armor Class (KAC) + 8. Modifiers for size and specialized feats apply.',
+        maneuvers: COMBAT_MANEUVERS,
+      },
+      tacticalDefenseModifiers: {
+        description:
+          'Intervening walls, atmospheric disruption, tactical shields, or optical camouflage mitigate incoming damage grids:',
+        modifiers: COVER_CONCEALMENT_REGISTRY,
+      },
+      lifeProtocolMetrics: {
+        steps: [
+          {
+            stage: 'HEALTHY STATE // 1',
+            name: 'STAMINA BUFFER',
+            detail:
+              'Incoming combat damage depletes Stamina Points (SP) first. Real armor shields critical organs.',
+          },
+          {
+            stage: 'WOUND STATE // 2',
+            name: 'HIT POINTS DAMAGE',
+            detail:
+              'With 0 SP, damage is subtracted from Hit Points (HP). Internal skeletal or circuitry breaks begin.',
+          },
+          {
+            stage: 'FALLEN STATE // 3',
+            name: 'SYSTEM FAILURE',
+            detail:
+              'Reaching 0 HP causes you to fall unconscious. Unstable bleeding grids require stabilization.',
+          },
+          {
+            stage: 'DYING & RESOLVE LIMITS // 4',
+            name: 'THE DYING TIMELINE',
+            detail:
+              'At start of turn, if dying, you lose 1 Resolve Point (RP). If you are ever forced to lose RP but have 0 RP remaining, you expire instantly.',
+          },
+        ],
+        stabilizingMethodology: [
+          'Spend Resolve (RP): On your turn, you can spend 1/4th of your maximum RP (minimum 1, or 1 RP if low max) to instantly stabilize. You cease bleeding but remain unconscious at 0 HP.',
+          'First Aid Check (Medicine DC 15): Advanced sutures or injection clamps. Success stabilizes you.',
+          'Medpatch or Serum: Injecting standard curative serums halts the dying process automatically.',
+        ],
+        stayingAlive: [
+          'Spend 1 RP to Stay Alive: If stabilized, you can spend 1 RP to recover 1 HP. You wake up and can act normally on your next turn.',
+          '10-Minute Rest SP Recovery: After an encounter, spent Stamina Points can be restored entirely by resting for 10 sequential minutes and spending exactly 1 Resolve Point. Mechanical repair links apply for robotic characters.',
+          'Defeated (Coup de Grace): Striking a helpless target adjacent to you is a Full Action. Deals automatic critical damage.',
+        ],
+      },
+      conditionsGlossary: CONDITIONS_DICTIONARY,
+      gridMovement: {
+        diagonalCalculation:
+          'When tracing diagonal moves through the standard 5-foot battle grid, the first diagonal square counts as 5 feet of speed expended. The second diagonal counts as 10 feet, and this pattern continues (5 ft, 10 ft, 5 ft, 10 ft).',
+        attacksOfOpportunity:
+          'You threaten adjacent coordinates. Provoked if an opponent exits a threatened square or performs a non-melee action within reach (e.g. firing a ranged weapon, throwing a grenade, or casting spells). Standard reaction gives 1 free attack at your highest attack bonus.',
+        flankingCoordination:
+          "If two companions are in melee combat and can trace a straight vector directly through opposite corners or sides of an opponent's square, the target is flanked, granting both attackers a +2 insight bonus to melee attacks.",
+      },
+    },
+    characterCreationManual: CHARACTER_CREATION_DATA,
+  },
+  null,
+  2,
+);
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mythokahn Core Rulebook</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <style is:global>
+      @import 'tailwindcss';
+
+      @theme {
+        --font-sans: 'Archivo Narrow', ui-sans-serif, system-ui, sans-serif;
+        --font-serif: 'Source Serif 4', ui-serif, Georgia, serif;
+        --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+        --color-parchment: #f5f2e9;
+        --color-ink: #000000;
+        --color-dusty-gray: #c9c6be;
+      }
+
+      body {
+        background-color: #f5f2e9;
+        color: #000000;
+      }
+
+      /* Enable text selection so users can highlight and copy text freely */
+      * {
+        user-select: text !important;
+        -webkit-user-select: text !important;
+      }
+
+      /* Permit text selection for readability and copy operations */
+      ::selection {
+        background-color: #000055;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body class="bg-[#F5F2E9] text-black">
+    <div
+      class="min-h-screen bg-[#F5F2E9] text-black font-sans antialiased relative selection:bg-black selection:text-[#F5F2E9] pb-16"
+    >
+      {/* Container stage preserving margins and desk alignment */}
+      <div
+        class="max-w-7xl mx-auto py-10 px-4 sm:px-6 relative flex flex-col gap-8"
+      >
+        {
+          /* ================= SECTION EXTRA: UNCOLLAPSED RAW DATABASE SCHEMA DUMP BLOCK ================= */
+        }
+        <section
+          id="section-source-json-dump"
+          class="hidden border-4 border-dashed border-black/40 p-4 bg-[#FAF8F5] flex flex-col gap-3 max-h-[360px] overflow-hidden shrink-0"
+        >
+          <div
+            class="flex flex-col sm:flex-row justify-between items-start sm:items-baseline border-b-2 border-black/40 pb-2 gap-2 shrink-0"
+          >
+            <div class="flex items-center gap-2">
+              <Database class="w-5 h-5 text-black" />
+              <div>
+                <h2
+                  class="text-sm font-black text-black uppercase tracking-tight font-sans"
+                >
+                  Full Schema Database
+                </h2>
+                <p
+                  class="font-mono text-[9.5px] text-neutral-500 uppercase leading-none mt-0.5"
+                >
+                  All Parameters, Structural Coordinates and Nested Objects
+                  Disclosed Below
+                </p>
+              </div>
+            </div>
+            <span
+              class="text-[8px] font-mono text-neutral-400 bg-[#eae6db] border border-black/10 px-2 py-0.5 uppercase tracking-widest font-bold"
+            >
+              SYSTEM ROOT DECK // SCROLL TO EXPLAIN
+            </span>
+          </div>
+
+          <div
+            class="relative border-2 border-black bg-white font-mono text-[10px] leading-relaxed text-black p-4 shadow-inner flex-1 overflow-y-auto custom-scrollbar"
+          >
+            <div
+              class="absolute right-4 top-4 text-[9px] uppercase font-bold text-neutral-500 bg-[#eae6db] border border-black/30 px-2 py-0.5 z-10"
+            >
+              UTF-8 // JSON FORMAT
+            </div>
+            <pre
+              class="whitespace-pre-wrap break-all select-text text-black font-mono">{dbDumpJson}</pre>
+          </div>
+        </section>
+
+        {
+          /* Client-side script to conditionally show the Database Dump section based on URL query */
+        }
+        <script is:inline>
+          function updateDbState() {
+            const isDb =
+              new URLSearchParams(window.location.search).get('db') === 'true';
+            const dbSection = document.getElementById(
+              'section-source-json-dump',
+            );
+            if (dbSection) {
+              if (isDb) {
+                dbSection.classList.remove('hidden');
+              } else {
+                dbSection.classList.add('hidden');
+              }
+            }
+          }
+          // Initial check
+          updateDbState();
+          // Periodically check or check on events to keep reactive
+          window.addEventListener('popstate', updateDbState);
+          setInterval(updateDbState, 1000);
+        </script>
+
+        {/* ================= HEADER SECTOR ================= */}
+        <header
+          id="manual-header"
+          class="border-4 border-double border-black p-6 flex flex-col md:flex-row md:justify-between md:items-center gap-6 bg-[#FAF8F5]"
+        >
+          <div class="flex items-center gap-4">
+            <div
+              class="h-12 w-12 border-2 border-black flex items-center justify-center bg-[#eae6db] shrink-0 shadow-[2px_2px_0px_rgba(0,0,0,1)]"
+            >
+              <Compass class="w-6 h-6 text-black" />
+            </div>
+            <div>
+              <h1
+                class="text-2xl md:text-3xl font-black text-black tracking-tight mt-0.5 uppercase font-sans flex items-center gap-2"
+              >
+                <span>{activeSchema.systemName.toUpperCase()}</span>
+                <span
+                  class="text-xs bg-black text-[#F5F2E9] px-2 py-0.5 font-mono tracking-widest uppercase"
+                >
+                  {activeSchema.edition.toUpperCase()}
+                </span>
+              </h1>
+              <p
+                class="font-serif italic font-normal text-cyan-900 text-sm md:text-base mt-0.5"
+              >
+                Prophetic Covenant Interface & Ancestral Field Manual
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-3 font-mono text-xs text-neutral-500 border-l-2 border-neutral-300 pl-4"
+          >
+            <div>
+              <span class="block font-bold text-black uppercase">
+                SECTOR // CORE
+              </span>
+              <span>PAGE_REF 6 - 11</span>
+            </div>
+          </div>
+        </header>
+
+        {
+          /* ================= MAIN CATALOGUE CONTENT SECTION ================= */
+        }
+        <main class="w-full flex flex-col gap-8">
+          {
+            /* ================= SECTION 1: WELCOME & GENERAL OVERVIEW ================= */
+          }
+          <section
+            id="welcome-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="border-2 border-cyan-800 bg-cyan-950/5 p-6 rounded-sm relative overflow-hidden flex flex-col gap-4"
+            >
+              <div
+                class="absolute top-0 right-0 h-16 w-16 opacity-10 pointer-events-none"
+              >
+                <Globe class="w-full h-full text-cyan-900" />
+              </div>
+              <span
+                class="text-[10px] font-mono font-bold text-cyan-800 tracking-widest block uppercase"
+              >
+                // SYSTEM INITIALIZATION INGRESS //
+              </span>
+              <h2
+                class="text-xl md:text-2xl font-black text-cyan-900 uppercase tracking-tight font-sans"
+              >
+                {activeSchema.welcome.title}
+              </h2>
+              <div
+                class="flex flex-col gap-4 font-serif text-sm md:text-base text-neutral-800 leading-relaxed max-w-4xl"
+              >
+                {activeSchema.welcome.paragraphs.map((p) => <p>{p}</p>)}
+              </div>
+            </div>
+          </section>
+
+          {
+            /* ================= SECTION 2: GETTING STARTED METRICS ================= */
+          }
+          <section
+            id="getting-started-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-col gap-1 border-b-2 border-black pb-3 text-black"
+            >
+              <span
+                class="text-cyan-800 text-[10px] font-mono font-bold tracking-widest uppercase block"
+              >
+                CHAPTER I // INTRODUCTION PROTOCOLS
+              </span>
+              <h3
+                class="text-xl md:text-2xl font-black text-black uppercase tracking-tight mt-0.5 flex justify-between items-baseline font-sans"
+              >
+                <span>{activeSchema.gettingStarted.title}</span>
+                <span class="text-xs font-mono text-neutral-500"> PAGE 6 </span>
+              </h3>
+            </div>
+
+            <div
+              class="bg-[#eae6db] border-l-4 border-cyan-800 p-4 font-serif text-sm text-neutral-800 leading-relaxed shadow-sm"
+            >
+              <p class="italic font-medium">
+                {activeSchema.gettingStarted.intro}
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              <div class="lg:col-span-8 flex flex-col gap-6">
+                {
+                  activeSchema.gettingStarted.sections.map((sec) => (
+                    <div class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3">
+                      <h4 class="text-lg font-black text-black uppercase tracking-tight border-b border-black/15 pb-1 flex items-center gap-2 font-sans">
+                        {sec.title === "WHAT'S A ROLEPLAYING GAME?" && (
+                          <HelpCircle class="w-4 h-4 text-cyan-800" />
+                        )}
+                        {sec.title === 'The Players' && (
+                          <User class="w-4 h-4 text-cyan-800" />
+                        )}
+                        {sec.title === 'The Game Master' && (
+                          <Users class="w-4 h-4 text-cyan-800" />
+                        )}
+                        {sec.title === 'Unlimited Adventure' && (
+                          <Compass class="w-4 h-4 text-cyan-800" />
+                        )}
+                        <span>{sec.title}</span>
+                      </h4>
+
+                      <div class="flex flex-col gap-3 text-neutral-700 font-serif text-xs md:text-sm leading-relaxed">
+                        {sec.paragraphs.map((para, pIdx) => {
+                          if (sec.boldLetter && pIdx === 0) {
+                            const letter = sec.boldLetter;
+                            const restText = para.slice(1);
+                            return (
+                              <p class="relative">
+                                <span class="float-left text-4xl md:text-5xl font-black text-cyan-900 mr-2 mt-1 border-2 border-black px-2 py-1 bg-[#eae6db] leading-none select-none">
+                                  {letter}
+                                </span>
+                                {restText}
+                              </p>
+                            );
+                          }
+                          return <p>{para}</p>;
+                        })}
+                      </div>
+                    </div>
+                  ))
+                }
+              </div>
+
+              <div class="lg:col-span-4 flex flex-col gap-6">
+                <div
+                  class="border-2 border-black bg-white p-4 shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-4"
+                >
+                  <div
+                    class="bg-black text-[#F5F2E9] text-[10px] font-mono py-1 px-2.5 font-bold tracking-widest text-center uppercase"
+                  >
+                    RULEBOOK DIRECTORY MATRIX
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    {
+                      activeSchema.tabs.map((tab) => {
+                        const isActive = tab === 'OVERVIEW';
+                        const targetAnchor = tabToAnchor[tab] || '#';
+                        return (
+                          <a
+                            href={targetAnchor}
+                            class={`text-[9px] font-mono py-1.5 px-3 border border-black/15 font-bold tracking-wider transition-colors flex justify-between items-center no-underline hover:no-underline ${
+                              isActive
+                                ? 'bg-cyan-800 text-white border-cyan-800 shadow-sm'
+                                : 'bg-[#FAF8F5] text-neutral-700 hover:bg-neutral-100'
+                            }`}
+                          >
+                            <span>{tab}</span>
+                            {isActive && (
+                              <ChevronRight class="w-3 h-3 text-white" />
+                            )}
+                          </a>
+                        );
+                      })
+                    }
+                  </div>
+                  <span
+                    class="text-[8px] font-mono text-neutral-400 text-center uppercase tracking-widest"
+                  >
+                    Mythokahn FIELD INDEX v1.0
+                  </span>
+                </div>
+
+                <div
+                  class="border-2 border-black bg-white p-4 shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3"
+                >
+                  <h4
+                    class="text-sm font-sans font-black text-black border-b border-black uppercase tracking-tight pb-1.5 flex items-center gap-1.5"
+                  >
+                    <BookOpen class="w-4 h-4 text-cyan-800" />
+                    <span>{activeSchema.whatsInThisBook.title}</span>
+                  </h4>
+                  <div
+                    class="flex flex-col gap-3 text-[11px] font-serif leading-relaxed text-neutral-700"
+                  >
+                    {
+                      activeSchema.whatsInThisBook.paragraphs.map((p) => (
+                        <p class="border-b border-black/5 pb-1.5 last:border-0 last:pb-0">
+                          {p}
+                        </p>
+                      ))
+                    }
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {
+            /* ================= SECTION 3: SOME BASIC CONCEPTS (GLOSSARY) ================= */
+          }
+          <section
+            id="glossary-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-col gap-1 border-b-2 border-black pb-3 text-black"
+            >
+              <span
+                class="text-cyan-800 text-[10px] font-mono font-bold tracking-widest uppercase block"
+              >
+                GLOSSARY // SECTION CODES
+              </span>
+              <h3
+                class="text-xl md:text-2xl font-black text-black uppercase tracking-tight mt-0.5 flex justify-between items-baseline font-sans"
+              >
+                <span>{activeSchema.glossary.title}</span>
+                <span class="text-xs font-mono text-neutral-500"> PAGE 8 </span>
+              </h3>
+            </div>
+
+            <p
+              class="font-serif italic text-sm text-neutral-800 bg-[#eae6db]/60 border-l-2 border-black p-3.5 leading-relaxed"
+            >
+              {activeSchema.glossary.intro}
+            </p>
+
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 mt-1"
+            >
+              {
+                activeSchema.glossary.terms.map((term, tIdx) => (
+                  <div
+                    id={`glossary-${tIdx}`}
+                    class="bg-white border-2 border-black p-4 flex flex-col gap-2 shadow-[2px_2px_0px_rgba(0,0,0,1)] text-black"
+                  >
+                    <div class="flex justify-between items-start font-sans pb-1.5 border-b border-black/10">
+                      <span class="font-black text-black uppercase tracking-tight text-xs flex items-center gap-1.5">
+                        <Terminal class="w-3.5 h-3.5 text-cyan-800 shrink-0" />
+                        {term.name}
+                      </span>
+                      <span class="font-mono text-[8px] text-neutral-400 font-bold uppercase tracking-widest shrink-0">
+                        SYSREF_{tIdx + 1}
+                      </span>
+                    </div>
+                    <p class="text-[11px] leading-relaxed text-neutral-700 font-serif">
+                      {term.description}
+                    </p>
+                  </div>
+                ))
+              }
+            </div>
+          </section>
+
+          {
+            /* ================= SECTION 4: OVERVIEW OF PLAY ================= */
+          }
+          <section
+            id="overview-of-play-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-col gap-1 border-b-2 border-black pb-3 text-black"
+            >
+              <span
+                class="text-cyan-800 text-[10px] font-mono font-bold tracking-widest uppercase block"
+              >
+                OPERATIONAL OVERVIEW MATRIX
+              </span>
+              <h3
+                class="text-xl md:text-2xl font-black text-black uppercase tracking-tight mt-0.5 flex justify-between items-baseline font-sans"
+              >
+                <span>{activeSchema.overviewOfPlay.title}</span>
+                <span class="text-xs font-mono text-neutral-500"> PAGE 9 </span>
+              </h3>
+            </div>
+
+            <p
+              class="font-serif italic text-sm text-neutral-800 bg-[#eae6db]/60 border-l-2 border-black p-3.5 leading-relaxed"
+            >
+              {activeSchema.overviewOfPlay.intro}
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-2">
+              {
+                activeSchema.overviewOfPlay.aspects.map((aspect, aIdx) => (
+                  <div class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3">
+                    <h4 class="text-sm font-sans font-black text-black uppercase tracking-tight border-b border-black/15 pb-1.5 flex justify-between items-center">
+                      <span class="flex items-center gap-2">
+                        {aspect.name === 'Roleplaying & Socializing' && (
+                          <MessageSquare class="w-4 h-4 text-cyan-800" />
+                        )}
+                        {aspect.name === 'Exploring' && (
+                          <Globe class="w-4 h-4 text-cyan-800" />
+                        )}
+                        {aspect.name === 'Fighting' && (
+                          <Shield class="w-4 h-4 text-cyan-800" />
+                        )}
+                        <span>{aspect.name}</span>
+                      </span>
+                      <span class="text-[9px] font-mono text-neutral-400 font-bold bg-[#FAF8F5] border border-black/10 px-2 py-0.5 rounded-sm">
+                        METRIC {aIdx + 1}
+                      </span>
+                    </h4>
+                    <p class="text-[11.5px] leading-relaxed text-neutral-700 font-serif">
+                      {aspect.description}
+                    </p>
+                  </div>
+                ))
+              }
+            </div>
+          </section>
+
+          {/* ================= SECTION 5: EXAMPLE OF PLAY ================= */}
+          <section
+            id="example-of-play-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-col gap-1 border-b-2 border-black pb-3 text-black"
+            >
+              <span
+                class="text-cyan-800 text-[10px] font-mono font-bold tracking-widest uppercase block"
+              >
+                PLAYTHROUGH LOG RECORD // SIMULATION_02
+              </span>
+              <h3
+                class="text-xl md:text-2xl font-black text-black uppercase tracking-tight mt-0.5 flex justify-between items-baseline font-sans"
+              >
+                <span>{activeSchema.exampleOfPlay.title}</span>
+                <span class="text-xs font-mono text-neutral-500">
+                  PAGE 10 - 11
+                </span>
+              </h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              <div class="lg:col-span-4 flex flex-col gap-4">
+                <div
+                  class="bg-black text-[#F5F2E9] text-[10px] font-mono py-1 px-2.5 font-bold tracking-widest text-center uppercase"
+                >
+                  SIMULATION ACTIVE SPECIES PROFILES
+                </div>
+                <div class="flex flex-col gap-3">
+                  {
+                    activeSchema.exampleOfPlay.cast.map((char) => (
+                      <div class="border-2 border-black bg-white p-3 shadow-[2px_2px_0px_rgba(0,0,0,1)] flex items-start gap-3">
+                        <div
+                          class="h-8 w-8 rounded-full border-2 border-black shrink-0 flex items-center justify-center font-sans font-black text-xs text-white"
+                          style={{ backgroundColor: char.color }}
+                        >
+                          {char.name[0]}
+                        </div>
+                        <div class="text-xs flex flex-col gap-0.5 text-black">
+                          <span class="font-sans font-black uppercase text-black tracking-tight">
+                            {char.name}
+                          </span>
+                          <span class="text-[10px] font-serif italic text-neutral-600 leading-snug">
+                            {char.description}
+                          </span>
+                        </div>
+                      </div>
+                    ))
+                  }
+                </div>
+
+                <div
+                  class="border border-black/30 p-4 bg-[#eae6db] text-xs leading-relaxed text-black font-serif shadow-sm"
+                >
+                  <span
+                    class="text-[9px] font-mono font-black text-black block uppercase tracking-wider mb-1"
+                  >
+                    CONTRACT SYNOPSIS
+                  </span>
+                  <p class="italic text-neutral-800">
+                    &ldquo;{activeSchema.exampleOfPlay.scenario}&rdquo;
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="lg:col-span-8 border-2 border-black bg-white p-5 shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-4"
+              >
+                <div
+                  class="sticky top-0 bg-white border-b border-black pb-2 text-[10px] font-mono text-neutral-500 uppercase tracking-wider flex justify-between items-center z-10"
+                >
+                  <span>LOG DIALOGUE MATRIX FEED</span>
+                  <span class="font-bold text-green-700 animate-pulse">
+                    * FEED STABILIZED
+                  </span>
+                </div>
+
+                <div class="flex flex-col gap-4 text-black">
+                  {
+                    activeSchema.exampleOfPlay.dialogues.map((node) => {
+                      const isGM = node.speaker === 'GM';
+                      const isNarrator = node.speaker === 'Narrator';
+
+                      if (isNarrator) {
+                        return (
+                          <blockquote class="pl-4 border-l-4 border-cyan-800 italic text-[11px] md:text-xs leading-relaxed font-serif text-neutral-600 bg-neutral-50 p-2.5 rounded-sm">
+                            {node.text}
+                          </blockquote>
+                        );
+                      }
+
+                      const charProfile = activeSchema.exampleOfPlay.cast.find(
+                        (c) => c.name === node.speaker,
+                      );
+                      const speakerBg = isGM
+                        ? '#1e293b'
+                        : charProfile?.color || '#52525b';
+                      const speakerTextGlow = isGM ? '#f8fafc' : '#000000';
+
+                      return (
+                        <div class="flex gap-3 items-start">
+                          <div
+                            class="px-2.5 py-0.5 border border-black font-mono text-[9px] font-black uppercase text-center min-w-[75px] shrink-0 shadow-[1px_1px_0px_rgba(0,0,0,1)]"
+                            style={{
+                              backgroundColor: speakerBg,
+                              color: isGM ? speakerTextGlow : '#000',
+                            }}
+                          >
+                            {node.speaker}
+                          </div>
+                          <p class="text-xs font-serif leading-relaxed text-black pt-0.5">
+                            &ldquo;{node.text}&rdquo;
+                          </p>
+                        </div>
+                      );
+                    })
+                  }
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {
+            /* ================= SECTION 5B: TACTICAL RULES & COMBAT PROCEDURES ================= */
+          }
+          <section id="engagement-protocols-section" class="scroll-mt-6">
+            <TacticalRules />
+          </section>
+
+          {
+            /* ================= SECTION 6: CHAPTER II - CHARACTER CREATION STEPS ================= */
+          }
+          <section
+            id="character-creation-steps-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-col gap-1 border-b-2 border-black pb-3 text-black"
+            >
+              <span
+                class="text-cyan-800 text-[10px] font-mono font-bold tracking-widest uppercase block"
+              >
+                CHAPTER II // CORE PROTOCOLS
+              </span>
+              <h3
+                class="text-xl md:text-2xl font-black text-black uppercase tracking-tight mt-0.5 flex justify-between items-baseline font-sans"
+              >
+                <span>{CHARACTER_CREATION_DATA.intro.title}</span>
+                <span class="text-xs font-mono text-neutral-500">
+                  PAGES 14 - 17
+                </span>
+              </h3>
+            </div>
+
+            <p
+              class="font-serif italic text-sm text-neutral-800 bg-[#eae6db]/60 border-l-2 border-black p-4 leading-relaxed"
+            >
+              {CHARACTER_CREATION_DATA.intro.paragraphs[0]}
+            </p>
+
+            <div
+              class="border-2 border-dashed border-cyan-800 bg-cyan-50/40 p-4 font-mono text-xs text-neutral-800 flex items-start gap-3 rounded-sm"
+            >
+              <span
+                class="text-cyan-800 font-sans font-black uppercase tracking-tight shrink-0"
+              >
+                [CHARACTER SHEET SETUP]
+              </span>
+              <p class="italic leading-relaxed">
+                {CHARACTER_CREATION_DATA.intro.sheetCallout}
+              </p>
+            </div>
+
+            <div
+              class="border-2 border-black bg-white p-5 shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-4"
+            >
+              <h4
+                class="text-sm font-sans font-black text-black uppercase tracking-tight pb-1 border-b border-black flex justify-between items-center"
+              >
+                <span>PAGE 15 MATRIX: OVERVIEWS OF PLAYING CHOICES</span>
+                <span class="text-[9px] font-mono text-neutral-400">
+                  SYS_INDEX_03
+                </span>
+              </h4>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {/* RACES CARD */}
+                <div class="flex flex-col gap-3">
+                  <h5
+                    class="font-sans font-bold text-xs uppercase bg-black text-[#F5F2E9] px-2 py-1 tracking-wider text-center"
+                  >
+                    CORE RACES
+                  </h5>
+                  <div class="flex flex-col gap-2.5">
+                    {
+                      CHARACTER_CREATION_DATA.sidebarPage15.races.map(
+                        (race) => (
+                          <div class="text-xs border-b border-black/10 pb-2 last:border-0">
+                            <span class="font-sans font-black text-black flex justify-between">
+                              <span>{race.name.toUpperCase()}</span>
+                              <span class="font-mono text-[9px] text-neutral-400">
+                                {race.pageRef}
+                              </span>
+                            </span>
+                            <p class="font-serif text-[11px] text-neutral-600 leading-snug mt-1">
+                              {race.description}
+                            </p>
+                          </div>
+                        ),
+                      )
+                    }
+                  </div>
+                </div>
+
+                {/* THEMES CARD */}
+                <div class="flex flex-col gap-3">
+                  <h5
+                    class="font-sans font-bold text-xs uppercase bg-black text-[#F5F2E9] px-2 py-1 tracking-wider text-center"
+                  >
+                    CORE THEMES
+                  </h5>
+                  <div class="flex flex-col gap-2.5">
+                    {
+                      CHARACTER_CREATION_DATA.sidebarPage15.themes.map(
+                        (theme) => (
+                          <div class="text-xs border-b border-black/10 pb-2 last:border-0">
+                            <span class="font-sans font-black text-black flex justify-between">
+                              <span>{theme.name.toUpperCase()}</span>
+                              <span class="font-mono text-[9px] text-neutral-400">
+                                {theme.pageRef}
+                              </span>
+                            </span>
+                            <p class="font-serif text-[11px] text-neutral-600 leading-snug mt-1">
+                              {theme.description}
+                            </p>
+                          </div>
+                        ),
+                      )
+                    }
+                  </div>
+                </div>
+
+                {/* CLASSES CARD */}
+                <div class="flex flex-col gap-3">
+                  <h5
+                    class="font-sans font-bold text-xs uppercase bg-black text-[#F5F2E9] px-2 py-1 tracking-wider text-center"
+                  >
+                    CORE CLASSES
+                  </h5>
+                  <div class="flex flex-col gap-2.5">
+                    {
+                      CHARACTER_CREATION_DATA.sidebarPage15.classes.map(
+                        (cls) => (
+                          <div class="text-xs border-b border-black/10 pb-2 last:border-0">
+                            <span class="font-sans font-black text-black flex justify-between">
+                              <span>{cls.name.toUpperCase()}</span>
+                              <span class="font-mono text-[9px] text-neutral-400">
+                                {cls.pageRef}
+                              </span>
+                            </span>
+                            <p class="font-serif text-[11px] text-neutral-600 leading-snug mt-1">
+                              {cls.description}
+                            </p>
+                          </div>
+                        ),
+                      )
+                    }
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Stepped Process Cards */}
+            <div class="flex flex-col gap-5 mt-2">
+              {
+                CHARACTER_CREATION_DATA.steps.map((stepNode, index) => (
+                  <div class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-4">
+                    <div class="flex justify-between items-center border-b border-black pb-2">
+                      <h4 class="text-sm font-sans font-black text-black uppercase tracking-wider flex items-center gap-2">
+                        <span class="bg-black text-[#F5F2E9] px-2.5 py-0.5 text-xs font-mono">
+                          {stepNode.step}
+                        </span>
+                        <span>{stepNode.title}</span>
+                      </h4>
+                      <span class="text-[10px] font-mono text-neutral-400 font-bold">
+                        PROC_ALIGN_{index + 1}
+                      </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                      <div class="lg:col-span-8 flex flex-col gap-3 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed">
+                        {stepNode.paragraphs.map((p) => (
+                          <p>{p}</p>
+                        ))}
+                      </div>
+
+                      <div class="lg:col-span-4 border-2 border-dashed border-cyan-800 bg-cyan-50/20 p-4 font-mono text-[11px] text-neutral-800 relative flex flex-col gap-2">
+                        <div class="flex items-center gap-1.5 text-cyan-800 font-sans font-black uppercase text-[10px] tracking-wider border-b border-cyan-800/20 pb-1">
+                          <Flame class="w-3.5 h-3.5" />
+                          <span>CHARACTER SHEET COMMANDS</span>
+                        </div>
+                        <p class="italic leading-relaxed text-black">
+                          {stepNode.sheetInstructions}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                ))
+              }
+            </div>
+
+            {/* Finishing Details */}
+            <div
+              class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-4"
+            >
+              <h4
+                class="text-sm font-sans font-black text-black uppercase tracking-tight pb-1 border-b border-black flex justify-between items-center"
+              >
+                <span>
+                  STEP 9 INTEGRATION CODES: THE FINISHING DETAILS EXTENDED
+                </span>
+                <span class="text-[9px] font-mono text-neutral-500">
+                  PAGES 16 - 17
+                </span>
+              </h4>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                {
+                  Object.entries(CHARACTER_CREATION_DATA.detailsPage16_17).map(
+                    ([, valueNode], index) => (
+                      <div class="border border-black/10 p-3 bg-[#FAF8F5] flex flex-col gap-2">
+                        <h5 class="font-sans font-black text-xs uppercase text-cyan-900 border-b border-black/5 pb-1 flex justify-between items-center">
+                          <span>{valueNode.title}</span>
+                          <span class="font-mono text-[8px] text-neutral-400">
+                            FIN_{index + 1}
+                          </span>
+                        </h5>
+                        {'text' in valueNode ? (
+                          <p class="font-serif text-[11px] text-neutral-700 leading-snug">
+                            {valueNode.text}
+                          </p>
+                        ) : (
+                          <div class="flex flex-col gap-2 font-serif text-[11px] text-neutral-700 leading-snug">
+                            {valueNode.paragraphs.map((pText) => (
+                              <p>{pText}</p>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    ),
+                  )
+                }
+              </div>
+            </div>
+          </section>
+
+          {
+            /* ================= SECTION 7: CHARACTER ABILITY SCORES ================= */
+          }
+          <section
+            id="character-ability-scores-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-col gap-1 border-b-2 border-black pb-3 text-black"
+            >
+              <span
+                class="text-cyan-800 text-[10px] font-mono font-bold tracking-widest uppercase block"
+              >
+                ABILITY REGISTRY SPECS
+              </span>
+              <h3
+                class="text-xl md:text-2xl font-black text-black uppercase tracking-tight mt-0.5 flex justify-between items-baseline font-sans"
+              >
+                <span>{CHARACTER_CREATION_DATA.abilityScores.title}</span>
+                <span class="text-xs font-mono text-neutral-500">
+                  PAGES 18 - 21
+                </span>
+              </h3>
+            </div>
+
+            <div
+              class="flex flex-col gap-3 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed max-w-5xl"
+            >
+              {
+                CHARACTER_CREATION_DATA.abilityScores.paragraphs.map((p) => (
+                  <p>{p}</p>
+                ))
+              }
+            </div>
+
+            {/* Buying Ability Scores (Main Method) */}
+            <div
+              class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-4"
+            >
+              <h4
+                class="text-sm font-sans font-black text-black uppercase tracking-tight pb-1 border-b border-black"
+              >
+                {
+                  CHARACTER_CREATION_DATA.abilityScores.buyingAbilityScores
+                    .title
+                }
+              </h4>
+              <p
+                class="font-serif text-xs text-neutral-600 italic leading-relaxed"
+              >
+                {
+                  CHARACTER_CREATION_DATA.abilityScores.buyingAbilityScores
+                    .intro
+                }
+              </p>
+              <div class="flex flex-col gap-4 mt-1">
+                {
+                  CHARACTER_CREATION_DATA.abilityScores.buyingAbilityScores.steps.map(
+                    (buyStep) => (
+                      <div class="text-xs flex gap-3 items-start border-l-2 border-cyan-800 pl-3">
+                        <div class="font-bold font-mono text-cyan-900 shrink-0">
+                          STEP {buyStep.number}:
+                        </div>
+                        <div class="flex flex-col gap-1">
+                          <span class="font-sans font-black text-black uppercase tracking-tight">
+                            {buyStep.title}
+                          </span>
+                          <p class="font-serif text-neutral-700 leading-relaxed">
+                            {buyStep.text}
+                          </p>
+                        </div>
+                      </div>
+                    ),
+                  )
+                }
+              </div>
+            </div>
+
+            {/* Example of Buying */}
+            <div
+              class="border border-cyan-800 bg-cyan-950/5 p-5 font-serif text-xs md:text-sm text-black leading-relaxed rounded-sm flex flex-col gap-3"
+            >
+              <span
+                class="text-[9px] font-mono font-black text-cyan-900 block uppercase tracking-widest border-b border-cyan-800/10 pb-1"
+              >
+                {CHARACTER_CREATION_DATA.abilityScores.exampleBuying.title}
+              </span>
+              {
+                CHARACTER_CREATION_DATA.abilityScores.exampleBuying.paragraphs.map(
+                  (ep) => {
+                    const isScores =
+                      ep.startsWith('STR ') || ep.startsWith('STR_');
+                    return (
+                      <p
+                        class={
+                          isScores
+                            ? 'font-mono font-bold bg-[#eae6db] border-l-4 border-cyan-800 px-3 py-1.5 rounded-sm select-all inline-block w-fit text-cyan-950 text-xs my-1'
+                            : ''
+                        }
+                      >
+                        {ep}
+                      </p>
+                    );
+                  },
+                )
+              }
+            </div>
+
+            {/* Matrix Data Tables Grid */}
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              {/* Table 2-1: Scores & Modifiers */}
+              <div
+                class="lg:col-span-4 border-2 border-black p-4 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3"
+              >
+                <h5
+                  class="font-sans font-black text-xs uppercase text-black border-b border-black pb-1.5 text-center"
+                >
+                  {CHARACTER_CREATION_DATA.abilityScores.table2_1.title}
+                </h5>
+                <div
+                  class="grid grid-cols-2 text-[10px] font-mono font-bold bg-neutral-900 text-[#F5F2E9] py-1 border border-neutral-900 text-center gap-1"
+                >
+                  <div>
+                    {CHARACTER_CREATION_DATA.abilityScores.table2_1.headers[0]}
+                  </div>
+                  <div>
+                    {CHARACTER_CREATION_DATA.abilityScores.table2_1.headers[1]}
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col divide-y divide-black/5 animate-fadeIn"
+                >
+                  {
+                    CHARACTER_CREATION_DATA.abilityScores.table2_1.rows.map(
+                      (row) => (
+                        <div class="grid grid-cols-2 text-xs font-mono py-1 text-center font-semibold text-neutral-800">
+                          <div>{row.score}</div>
+                          <div class="text-cyan-900 font-bold">
+                            {row.modifier}
+                          </div>
+                        </div>
+                      ),
+                    )
+                  }
+                </div>
+              </div>
+
+              {/* Table 2-2: Points from Race & Theme */}
+              <div
+                class="lg:col-span-8 border-2 border-black p-4 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3"
+              >
+                <h5
+                  class="font-sans font-black text-xs uppercase text-black border-b border-black pb-1.5 text-center"
+                >
+                  {CHARACTER_CREATION_DATA.abilityScores.table2_2.title}
+                </h5>
+                <div class="overflow-x-auto">
+                  <table
+                    class="w-full text-[10px] font-mono text-left border-collapse"
+                  >
+                    <thead>
+                      <tr class="bg-neutral-900 text-[#F5F2E9] font-bold">
+                        {
+                          CHARACTER_CREATION_DATA.abilityScores.table2_2.headers.map(
+                            (head) => (
+                              <th class="p-2 border border-neutral-800 text-center first:text-left">
+                                {head}
+                              </th>
+                            ),
+                          )
+                        }
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-black/10 text-black">
+                      {
+                        CHARACTER_CREATION_DATA.abilityScores.table2_2.rows.map(
+                          (row) => {
+                            const isTheme = row.source.startsWith('THEME');
+                            return (
+                              <tr
+                                class={`hover:bg-neutral-50 ${isTheme ? 'bg-cyan-50/10' : ''}`}
+                              >
+                                <td class="p-1.5 border border-black/5 font-semibold text-neutral-800">
+                                  {row.source}
+                                </td>
+                                <td class="p-1.5 border border-black/5 text-center font-bold text-[#b45309]">
+                                  {row.str}
+                                </td>
+                                <td class="p-1.5 border border-black/5 text-center font-bold text-[#a16207]">
+                                  {row.dex}
+                                </td>
+                                <td class="p-1.5 border border-black/5 text-center font-bold text-teal-800">
+                                  {row.con}
+                                </td>
+                                <td class="p-1.5 border border-black/5 text-center font-bold text-sky-800">
+                                  {row.int}
+                                </td>
+                                <td class="p-1.5 border border-black/5 text-center font-bold text-cyan-800">
+                                  {row.wis}
+                                </td>
+                                <td class="p-1.5 border border-black/5 text-center font-bold text-blue-900">
+                                  {row.cha}
+                                </td>
+                                <td class="p-1.5 border border-black/5 text-center font-bold text-neutral-900 bg-[#eae6db]/40">
+                                  {row.any}
+                                </td>
+                              </tr>
+                            );
+                          },
+                        )
+                      }
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            {/* Table 2-3 & Warnings Sidebar row */}
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {/* Table 2-3: Key Ability Scores */}
+              <div
+                class="border-2 border-black p-4 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3"
+              >
+                <h5
+                  class="font-sans font-black text-xs uppercase text-black border-b border-black pb-1.5 text-center"
+                >
+                  {CHARACTER_CREATION_DATA.abilityScores.table2_3.title}
+                </h5>
+                <div
+                  class="grid grid-cols-2 text-[10px] font-mono font-bold bg-neutral-900 text-[#F5F2E9] py-1.5 text-center gap-1"
+                >
+                  <div>
+                    {CHARACTER_CREATION_DATA.abilityScores.table2_3.headers[0]}
+                  </div>
+                  <div>
+                    {CHARACTER_CREATION_DATA.abilityScores.table2_3.headers[1]}
+                  </div>
+                </div>
+                <div class="flex flex-col divide-y divide-black/5 text-black">
+                  {
+                    CHARACTER_CREATION_DATA.abilityScores.table2_3.rows.map(
+                      (row) => (
+                        <div class="grid grid-cols-2 text-xs font-serif py-1.5 text-center text-neutral-800 font-semibold">
+                          <div class="font-sans font-bold">{row.className}</div>
+                          <div class="text-cyan-900">{row.keyAbility}</div>
+                        </div>
+                      ),
+                    )
+                  }
+                </div>
+              </div>
+
+              {/* Character Flaws and Pro Tip warnings */}
+              <div class="flex flex-col gap-4">
+                <div
+                  class="border-2 border-dashed border-red-800/40 bg-red-50/20 p-4 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed rounded-sm"
+                >
+                  <h5
+                    class="font-sans font-black text-xs uppercase text-red-900 flex items-center gap-1.5 border-b border-red-800/10 pb-1 mb-2"
+                  >
+                    <ShieldAlert class="w-4 h-4" />
+                    <span>
+                      {
+                        CHARACTER_CREATION_DATA.abilityScores.characterFlaws
+                          .title
+                      }
+                    </span>
+                  </h5>
+                  <p>
+                    {CHARACTER_CREATION_DATA.abilityScores.characterFlaws.text}
+                  </p>
+                </div>
+
+                <div
+                  class="border-2 border-dashed border-cyan-800 bg-[#FAF8F5] p-4 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed rounded-sm"
+                >
+                  <h5
+                    class="font-sans font-black text-xs uppercase text-cyan-900 flex items-center gap-1.5 border-b border-cyan-800/10 pb-1 mb-2"
+                  >
+                    <Sparkles class="w-4 h-4" />
+                    <span>
+                      {
+                        CHARACTER_CREATION_DATA.abilityScores
+                          .abilityModifiersProTip.title
+                      }
+                    </span>
+                  </h5>
+                  <p>
+                    {
+                      CHARACTER_CREATION_DATA.abilityScores
+                        .abilityModifiersProTip.text
+                    }
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Optional Methods: Quick Picks & Rolling */}
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {/* Quick Picks Panel */}
+              <div
+                class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-4"
+              >
+                <h4
+                  class="text-sm font-sans font-black text-black uppercase tracking-tight pb-1 border-b border-black"
+                >
+                  {CHARACTER_CREATION_DATA.abilityScores.quickPicks.title}
+                </h4>
+                <div
+                  class="font-serif text-xs text-neutral-700 leading-relaxed flex flex-col gap-3"
+                >
+                  <p>{CHARACTER_CREATION_DATA.abilityScores.quickPicks.text}</p>
+
+                  <div class="flex flex-wrap gap-3 my-1">
+                    {
+                      CHARACTER_CREATION_DATA.abilityScores.quickPicks.arrays.map(
+                        (arr) => (
+                          <div class="border border-black bg-[#eae6db] p-2 flex flex-col gap-1 items-center rounded-sm shrink-0 min-w-[100px]">
+                            <span class="font-sans font-black text-[9px] uppercase tracking-wider text-black">
+                              {arr.name}
+                            </span>
+                            <span class="font-mono text-xs font-bold text-cyan-950">
+                              {arr.values.join(', ')}
+                            </span>
+                          </div>
+                        ),
+                      )
+                    }
+                  </div>
+
+                  <div
+                    class="border border-dashed border-black/10 p-3 bg-neutral-50 rounded-sm"
+                  >
+                    <span
+                      class="font-sans font-black text-[10px] text-cyan-950 block mb-1 uppercase tracking-tight"
+                    >
+                      {
+                        CHARACTER_CREATION_DATA.abilityScores.quickPicks.example
+                          .title
+                      }
+                    </span>
+                    {
+                      CHARACTER_CREATION_DATA.abilityScores.quickPicks.example.paragraphs.map(
+                        (pText) => <p class="mt-1 last:mt-0 italic">{pText}</p>,
+                      )
+                    }
+                  </div>
+                </div>
+              </div>
+
+              {/* Rolling Scores Panel */}
+              <div
+                class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-4"
+              >
+                <h4
+                  class="text-sm font-sans font-black text-black uppercase tracking-tight pb-1 border-b border-black"
+                >
+                  {CHARACTER_CREATION_DATA.abilityScores.rollingScores.title}
+                </h4>
+                <div
+                  class="font-serif text-xs text-neutral-700 leading-relaxed flex flex-col gap-3"
+                >
+                  {
+                    CHARACTER_CREATION_DATA.abilityScores.rollingScores.paragraphs.map(
+                      (rpText) => <p>{rpText}</p>,
+                    )
+                  }
+
+                  <div
+                    class="border border-dashed border-cyan-800 bg-[#FAF8F5] p-3 rounded-sm"
+                  >
+                    <span
+                      class="font-sans font-black text-[10px] text-cyan-900 block mb-1 uppercase tracking-tight"
+                    >
+                      {
+                        CHARACTER_CREATION_DATA.abilityScores.rollingScores
+                          .example.title
+                      }
+                    </span>
+                    {
+                      CHARACTER_CREATION_DATA.abilityScores.rollingScores.example.paragraphs.map(
+                        (pText) => {
+                          const isScores =
+                            pText.startsWith('STR ') ||
+                            pText.startsWith('STR_');
+                          return (
+                            <p
+                              class={
+                                isScores
+                                  ? 'font-mono font-bold bg-[#eae6db] border-l-4 border-cyan-800 px-3 py-1 text-xs my-2 w-fit'
+                                  : 'mt-1 italic'
+                              }
+                            >
+                              {pText}
+                            </p>
+                          );
+                        },
+                      )
+                    }
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Detailed Ability Parameter Descriptions */}
+            <div
+              class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-4"
+            >
+              <h4
+                class="text-sm font-sans font-black text-black uppercase tracking-tight pb-1 border-b border-black flex justify-between items-center"
+              >
+                <span>ABILITY DESCRIPTIONS AND METRICS SPECIFICATIONS</span>
+                <span class="text-[9px] font-mono text-neutral-400">
+                  PAGES 20 - 21
+                </span>
+              </h4>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {
+                  CHARACTER_CREATION_DATA.abilityScores.descriptions.map(
+                    (descNode) => (
+                      <div class="border border-black/10 p-4 bg-[#FAF8F5] flex flex-col gap-2 shadow-sm text-black">
+                        <h5 class="font-sans font-black text-xs uppercase text-cyan-950 border-b border-black/5 pb-1 flex justify-between items-baseline">
+                          <span>{descNode.name}</span>
+                          <span class="font-mono text-[9px] text-cyan-900 bg-cyan-100/60 px-2 py-0.5 rounded-sm">
+                            ({descNode.abbreviation})
+                          </span>
+                        </h5>
+                        <p class="font-serif text-[11px] text-neutral-700 leading-snug italic">
+                          {descNode.description}
+                        </p>
+
+                        <div class="flex flex-col gap-1.5 mt-1.5 border-t border-black/5 pt-2">
+                          <span class="text-[9px] font-mono font-bold text-neutral-400 block uppercase tracking-wider">
+                            MODIFIER APPLIED IN:
+                          </span>
+                          <ul class="flex flex-col gap-1 list-disc pl-3 text-[10.5px] font-serif text-neutral-600 leading-normal">
+                            {descNode.bullets.map((bulletText) => (
+                              <li>{bulletText}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+                    ),
+                  )
+                }
+              </div>
+            </div>
+
+            {/* Modifiers and Leveling Up mechanics text row */}
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div
+                class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3"
+              >
+                <h5
+                  class="font-sans font-black text-xs uppercase text-black border-b border-black pb-1"
+                >
+                  {
+                    CHARACTER_CREATION_DATA.abilityScores.modifiersAndChecksText
+                      .title
+                  }
+                </h5>
+                <div
+                  class="flex flex-col gap-3 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed"
+                >
+                  {
+                    CHARACTER_CREATION_DATA.abilityScores.modifiersAndChecksText.paragraphs.map(
+                      (p) => <p>{p}</p>,
+                    )
+                  }
+                </div>
+              </div>
+
+              <div
+                class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3 text-black"
+              >
+                <h5
+                  class="font-sans font-black text-xs uppercase text-black border-b border-black pb-1"
+                >
+                  {CHARACTER_CREATION_DATA.abilityScores.levelingUpScores.title}
+                </h5>
+                <div
+                  class="flex flex-col gap-3 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed"
+                >
+                  {
+                    CHARACTER_CREATION_DATA.abilityScores.levelingUpScores.paragraphs.map(
+                      (p) => {
+                        const isScores =
+                          p.startsWith('STR ') || p.startsWith('STR_');
+                        return (
+                          <p
+                            class={
+                              isScores
+                                ? 'font-mono font-bold bg-[#eae6db] border-l-4 border-cyan-800 px-3 py-1 text-xs w-col'
+                                : 'mt-0.5'
+                            }
+                          >
+                            {p}
+                          </p>
+                        );
+                      },
+                    )
+                  }
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {
+            /* ================= SECTION 8: HEALTH AND RESOLVE ================= */
+          }
+          <section
+            id="health-and-resolve-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-col gap-1 border-b-2 border-black pb-3 text-black"
+            >
+              <span
+                class="text-cyan-800 text-[10px] font-mono font-bold tracking-widest uppercase block"
+              >
+                SURVIVAL PROTOCOLS INDEX
+              </span>
+              <h3
+                class="text-xl md:text-2xl font-black text-black uppercase tracking-tight mt-0.5 flex justify-between items-baseline font-sans"
+              >
+                <span>{CHARACTER_CREATION_DATA.healthAndResolve.title}</span>
+                <span class="text-xs font-mono text-neutral-500">
+                  PAGES 22 - 23
+                </span>
+              </h3>
+            </div>
+
+            <p
+              class="font-serif italic text-sm text-neutral-800 bg-[#eae6db]/60 border-l-2 border-black p-3.5 leading-relaxed"
+            >
+              {CHARACTER_CREATION_DATA.healthAndResolve.intro}
+            </p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              <div class="lg:col-span-8 flex flex-col gap-5">
+                <div
+                  class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3"
+                >
+                  <h4
+                    class="text-sm font-sans font-black text-black uppercase tracking-tight pb-1 border-b border-black"
+                  >
+                    {
+                      CHARACTER_CREATION_DATA.healthAndResolve
+                        .hitPointsAndStamina.title
+                    }
+                  </h4>
+                  <div
+                    class="flex flex-col gap-3 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed"
+                  >
+                    {
+                      CHARACTER_CREATION_DATA.healthAndResolve.hitPointsAndStamina.paragraphs.map(
+                        (pCode) => <p>{pCode}</p>,
+                      )
+                    }
+                  </div>
+                </div>
+
+                {/* HP calculation methods */}
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-black">
+                  <div
+                    class="border border-black/15 p-4 bg-white flex flex-col gap-2 text-xs"
+                  >
+                    <span
+                      class="font-sans font-black text-black uppercase tracking-tight border-b border-black/5 pb-1"
+                    >
+                      {
+                        CHARACTER_CREATION_DATA.healthAndResolve
+                          .calculatingHitPoints.title
+                      }
+                    </span>
+                    <div
+                      class="flex flex-col gap-2 font-serif text-neutral-700 leading-relaxed"
+                    >
+                      {
+                        CHARACTER_CREATION_DATA.healthAndResolve.calculatingHitPoints.paragraphs.map(
+                          (p) => <p>{p}</p>,
+                        )
+                      }
+                    </div>
+                  </div>
+
+                  <div
+                    class="border border-black/15 p-4 bg-white flex flex-col gap-2 text-xs"
+                  >
+                    <span
+                      class="font-sans font-black text-black uppercase tracking-tight border-b border-black/5 pb-1"
+                    >
+                      {
+                        CHARACTER_CREATION_DATA.healthAndResolve
+                          .calculatingStamina.title
+                      }
+                    </span>
+                    <div
+                      class="flex flex-col gap-2 font-serif text-neutral-700 leading-relaxed"
+                    >
+                      {
+                        CHARACTER_CREATION_DATA.healthAndResolve.calculatingStamina.paragraphs.map(
+                          (p) => <p>{p}</p>,
+                        )
+                      }
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="border border-teal-800 bg-teal-900/5 p-4 text-xs font-serif text-neutral-800 rounded-sm"
+                >
+                  <span
+                    class="font-sans font-black text-[10px] text-teal-900 block mb-1 uppercase tracking-tight font-sans"
+                  >
+                    {
+                      CHARACTER_CREATION_DATA.healthAndResolve
+                        .temporaryHitPoints.title
+                    }
+                  </span>
+                  {
+                    CHARACTER_CREATION_DATA.healthAndResolve.temporaryHitPoints.paragraphs.map(
+                      (p) => <p>{p}</p>,
+                    )
+                  }
+                </div>
+              </div>
+
+              <div class="lg:col-span-4 flex flex-col gap-6">
+                {/* Human soldier example */}
+                <div
+                  class="border-2 border-black bg-[#FAF5EE] p-4 shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3 text-black"
+                >
+                  <h4
+                    class="text-xs font-sans font-black text-black border-b border-black uppercase tracking-tight pb-1"
+                  >
+                    {CHARACTER_CREATION_DATA.healthAndResolve.example.title}:
+                    HUMAN SOLDIER
+                  </h4>
+                  <div
+                    class="flex flex-col gap-3 text-[11px] font-serif leading-relaxed text-black italic"
+                  >
+                    {
+                      CHARACTER_CREATION_DATA.healthAndResolve.example.paragraphs.map(
+                        (pText) => (
+                          <p class="border-b border-black/5 pb-2 last:border-0 last:pb-0">
+                            {pText}
+                          </p>
+                        ),
+                      )
+                    }
+                  </div>
+                </div>
+
+                {/* Resolve Points definition */}
+                <div
+                  class="border-2 border-black bg-white p-4 shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3 text-black"
+                >
+                  <h4
+                    class="text-xs font-sans font-black text-black border-b border-black uppercase tracking-tight pb-1 flex justify-between items-center"
+                  >
+                    <span>
+                      {
+                        CHARACTER_CREATION_DATA.healthAndResolve.resolvePoints
+                          .title
+                      }
+                    </span>
+                    <span class="text-[8px] font-mono text-cyan-800 font-bold">
+                      POOL_RP
+                    </span>
+                  </h4>
+                  <div
+                    class="flex flex-col gap-3 text-[11px] font-serif leading-relaxed text-neutral-700"
+                  >
+                    {
+                      CHARACTER_CREATION_DATA.healthAndResolve.resolvePoints.paragraphs.map(
+                        (pText) => <p class="last:font-bold">{pText}</p>,
+                      )
+                    }
+                    <div class="border-t border-black/5 pt-2.5">
+                      <span
+                        class="font-sans font-black text-[9px] text-[#b45309] block uppercase tracking-wider mb-1 font-sans"
+                      >
+                        CALCULATING RESOLVE CODES
+                      </span>
+                      {
+                        CHARACTER_CREATION_DATA.healthAndResolve.calculatingResolve.paragraphs.map(
+                          (pText) => <p class="mt-1">{pText}</p>,
+                        )
+                      }
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Spending and regaining RP detailed rules block */}
+            <div
+              class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3"
+            >
+              <h4
+                class="text-sm font-sans font-black text-black uppercase tracking-tight pb-1 border-b border-black"
+              >
+                {
+                  CHARACTER_CREATION_DATA.healthAndResolve.spendingAndRegaining
+                    .title
+                }
+              </h4>
+              <div
+                class="flex flex-col gap-3 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed"
+              >
+                {
+                  CHARACTER_CREATION_DATA.healthAndResolve.spendingAndRegaining.paragraphs.map(
+                    (pText) => <p>{pText}</p>,
+                  )
+                }
+              </div>
+            </div>
+
+            {/* General Uses of Resolve Points Grid */}
+            <div
+              class="border-2 border-cyan-800/25 bg-cyan-950/5 p-5 flex flex-col gap-4 rounded-sm"
+            >
+              <h4
+                class="text-sm font-sans font-black text-cyan-900 uppercase tracking-tight pb-1 border-b border-cyan-800/10 flex justify-between items-center"
+              >
+                <span>
+                  {
+                    CHARACTER_CREATION_DATA.healthAndResolve.generalUses.title.toUpperCase()
+                  }
+                </span>
+                <span class="text-[10px] font-mono text-cyan-800 font-bold">
+                  PAGE 23 SYSTEM INGRESS
+                </span>
+              </h4>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                {
+                  CHARACTER_CREATION_DATA.healthAndResolve.generalUses.bullets.map(
+                    (bulletNode, idx) => (
+                      <div class="border border-cyan-900/15 p-4 bg-[#FAF8F5] flex flex-col gap-2 rounded-sm shadow-sm text-xs">
+                        <h5 class="font-sans font-black text-cyan-900 uppercase tracking-wider border-b border-black/5 pb-1 flex justify-between items-center">
+                          <span>{bulletNode.category}</span>
+                          <span class="font-mono text-[9px] text-neutral-400 font-bold">
+                            0{idx + 1}
+                          </span>
+                        </h5>
+                        <p class="font-serif text-neutral-700 leading-relaxed text-[11px]">
+                          {bulletNode.text}
+                        </p>
+                      </div>
+                    ),
+                  )
+                }
+              </div>
+            </div>
+          </section>
+
+          {
+            /* ================= SECTION 9: ALIGNMENT PROTOCOLS ================= */
+          }
+          <section
+            id="alignment-protocols-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-col gap-1 border-b-2 border-black pb-3 text-black"
+            >
+              <span
+                class="text-cyan-800 text-[10px] font-mono font-bold tracking-widest uppercase block"
+              >
+                ETHICAL FRAMEWORKS / ALIGNMENT SEGMENTS
+              </span>
+              <h3
+                class="text-xl md:text-2xl font-black text-black uppercase tracking-tight mt-0.5 flex justify-between items-baseline font-sans"
+              >
+                <span>{CHARACTER_CREATION_DATA.alignment.title}</span>
+                <span class="text-xs font-mono text-neutral-500">
+                  PAGES 24 - 25
+                </span>
+              </h3>
+            </div>
+
+            <p
+              class="font-serif italic text-sm text-neutral-800 bg-[#eae6db]/60 border-l-2 border-black p-3.5 leading-relaxed"
+            >
+              {CHARACTER_CREATION_DATA.alignment.intro}
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div
+                class="border border-black/10 p-4 bg-white shadow-sm flex flex-col gap-2"
+              >
+                <h5
+                  class="font-sans font-black text-xs uppercase text-cyan-950 border-b border-black/5 pb-1 flex items-center gap-1.5"
+                >
+                  <Scale class="w-4 h-4 text-cyan-800" />
+                  <span>
+                    {CHARACTER_CREATION_DATA.alignment.goodVersusEvil.title}
+                  </span>
+                </h5>
+                <p class="font-serif text-xs text-neutral-700 leading-relaxed">
+                  {CHARACTER_CREATION_DATA.alignment.goodVersusEvil.text}
+                </p>
+              </div>
+
+              <div
+                class="border border-black/10 p-4 bg-white shadow-sm flex flex-col gap-2"
+              >
+                <h5
+                  class="font-sans font-black text-xs uppercase text-cyan-950 border-b border-black/5 pb-1 flex items-center gap-1.5"
+                >
+                  <Scale class="w-4 h-4 text-cyan-800" />
+                  <span>
+                    {CHARACTER_CREATION_DATA.alignment.lawVersusChaos.title}
+                  </span>
+                </h5>
+                <p class="font-serif text-xs text-neutral-700 leading-relaxed">
+                  {CHARACTER_CREATION_DATA.alignment.lawVersusChaos.text}
+                </p>
+              </div>
+            </div>
+
+            {/* Nine Alignments Verbatim Descriptions */}
+            <div
+              class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-4"
+            >
+              <h4
+                class="text-sm font-sans font-black text-black uppercase tracking-tight pb-1 border-b border-black"
+              >
+                {CHARACTER_CREATION_DATA.alignment.theNineAlignments.title}
+              </h4>
+              <p
+                class="font-serif text-xs text-neutral-500 italic leading-relaxed"
+              >
+                {CHARACTER_CREATION_DATA.alignment.theNineAlignments.intro}
+              </p>
+
+              <div
+                class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-1 text-black"
+              >
+                {
+                  CHARACTER_CREATION_DATA.alignment.theNineAlignments.alignments.map(
+                    (align) => (
+                      <div class="border border-black/10 p-3 bg-[#FAF8F5] flex flex-col gap-1 rounded-sm text-xs">
+                        <span class="font-sans font-black text-black uppercase tracking-wide border-b border-black/5 pb-1">
+                          {align.name}
+                        </span>
+                        <p class="font-serif text-neutral-700 leading-relaxed text-[11px] mt-1">
+                          {align.description}
+                        </p>
+                      </div>
+                    ),
+                  )
+                }
+              </div>
+            </div>
+
+            {/* Highly Polished Alignment Diagram Matrix Table */}
+            <div
+              class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3 max-w-2xl mx-auto w-full"
+            >
+              <h5
+                class="font-sans font-black text-xs uppercase text-center border-b border-black pb-1.5 flex justify-between items-center text-black"
+              >
+                <span>{CHARACTER_CREATION_DATA.alignment.grid.title}</span>
+                <span class="text-[9px] font-mono text-neutral-400 font-bold">
+                  ALIGN_TAB_2D
+                </span>
+              </h5>
+              <div class="overflow-x-auto mt-2">
+                <table
+                  class="w-full text-xs font-mono border-collapse text-center text-black"
+                >
+                  <thead>
+                    <tr class="bg-neutral-900 text-[#F5F2E9] font-bold">
+                      {
+                        CHARACTER_CREATION_DATA.alignment.grid.headers.map(
+                          (head) => (
+                            <th class="p-2 border border-neutral-800 uppercase tracking-wider text-center">
+                              {head}
+                            </th>
+                          ),
+                        )
+                      }
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-black/10">
+                    {
+                      CHARACTER_CREATION_DATA.alignment.grid.rows.map((row) => (
+                        <tr class="hover:bg-neutral-50">
+                          <td class="p-2 border border-black/5 font-black text-neutral-800 bg-[#eae6db]/40 text-[10px]">
+                            {row.rowHeader}
+                          </td>
+                          <td class="p-2 border border-black/5 font-serif font-semibold text-cyan-950 text-[11px]">
+                            {row.lawful}
+                          </td>
+                          <td class="p-2 border border-black/5 font-serif font-semibold text-amber-800 text-[11px]">
+                            {row.neutral}
+                          </td>
+                          <td class="p-2 border border-black/5 font-serif font-semibold text-rose-800 text-[11px]">
+                            {row.chaotic}
+                          </td>
+                        </tr>
+                      ))
+                    }
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            {/* How to Use Alignment details */}
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-2">
+              <div
+                class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3"
+              >
+                <h5
+                  class="font-sans font-black text-xs uppercase text-black border-b border-black pb-1"
+                >
+                  {CHARACTER_CREATION_DATA.alignment.howToUse.title}
+                </h5>
+                <div
+                  class="flex flex-col gap-3 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed"
+                >
+                  {
+                    CHARACTER_CREATION_DATA.alignment.howToUse.paragraphs.map(
+                      (p) => <p>{p}</p>,
+                    )
+                  }
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-4">
+                <div
+                  class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3"
+                >
+                  <h5
+                    class="font-sans font-black text-xs uppercase text-black border-b border-black pb-1"
+                  >
+                    {CHARACTER_CREATION_DATA.alignment.changingAlignment.title}
+                  </h5>
+                  <div
+                    class="flex flex-col gap-3 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed"
+                  >
+                    {
+                      CHARACTER_CREATION_DATA.alignment.changingAlignment.paragraphs.map(
+                        (p) => <p>{p}</p>,
+                      )
+                    }
+                  </div>
+                </div>
+
+                <div
+                  class="border-2 border-dashed border-cyan-800 bg-[#FAF8F5] p-5 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed rounded-sm"
+                >
+                  <h5
+                    class="font-sans font-black text-xs uppercase text-cyan-900 border-b border-cyan-800/10 pb-1 mb-2"
+                  >
+                    {CHARACTER_CREATION_DATA.alignment.alignmentSteps.title}
+                  </h5>
+                  <p>{CHARACTER_CREATION_DATA.alignment.alignmentSteps.text}</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {
+            /* ================= SECTION 10: LEVELING UP & ADVANCEMENT ================= */
+          }
+          <section
+            id="leveling-up-protocols-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-col gap-1 border-b-2 border-black pb-3 text-black"
+            >
+              <span
+                class="text-cyan-800 text-[10px] font-mono font-bold tracking-widest uppercase block"
+              >
+                HERO ADVANCEMENT & SKILL PROGRESSIONS
+              </span>
+              <h3
+                class="text-xl md:text-2xl font-black text-black uppercase tracking-tight mt-0.5 flex justify-between items-baseline font-sans"
+              >
+                <span>{CHARACTER_CREATION_DATA.levelingUp.title}</span>
+                <span class="text-xs font-mono text-neutral-500">
+                  PAGES 26 - 27
+                </span>
+              </h3>
+            </div>
+
+            <div
+              class="flex flex-col gap-3 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed max-w-5xl"
+            >
+              {
+                CHARACTER_CREATION_DATA.levelingUp.paragraphs.map((pText) => (
+                  <p>{pText}</p>
+                ))
+              }
+            </div>
+
+            {/* Stepped Advancement protocol cards */}
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-1 text-black">
+              {
+                CHARACTER_CREATION_DATA.levelingUp.steps.map(
+                  (advStep, index) => (
+                    <div class="border-2 border-black p-4 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-2 text-xs">
+                      <h5 class="font-sans font-black text-black uppercase tracking-wide border-b border-black/10 pb-1 flex justify-between items-baseline">
+                        <span class="flex items-center gap-1.5 font-sans">
+                          <span class="bg-black text-[#F5F2E9] px-2.5 py-0.5 text-xs font-mono">
+                            {advStep.step}
+                          </span>
+                          <span>{advStep.title}</span>
+                        </span>
+                        <span class="font-mono text-[8px] text-neutral-400">
+                          PROC_{index + 1}
+                        </span>
+                      </h5>
+                      <p class="font-serif text-neutral-700 leading-relaxed">
+                        {advStep.text}
+                      </p>
+                    </div>
+                  ),
+                )
+              }
+            </div>
+
+            {/* Table 2-4: Character Advancement */}
+            <div
+              class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3 my-2 text-black"
+            >
+              <h5
+                class="font-sans font-black text-xs uppercase text-center border-b border-black pb-1.5"
+              >
+                {CHARACTER_CREATION_DATA.levelingUp.table2_4.title}
+              </h5>
+              <div class="overflow-x-auto mt-1">
+                <table
+                  class="w-full text-xs font-mono border-collapse text-left"
+                >
+                  <thead>
+                    <tr class="bg-neutral-900 text-[#F5F2E9] font-bold">
+                      {
+                        CHARACTER_CREATION_DATA.levelingUp.table2_4.headers.map(
+                          (head) => (
+                            <th class="p-2 border border-neutral-800 text-center first:text-left">
+                              {head}
+                            </th>
+                          ),
+                        )
+                      }
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-black/10">
+                    {
+                      CHARACTER_CREATION_DATA.levelingUp.table2_4.rows.map(
+                        (row) => (
+                          <tr class="hover:bg-neutral-50 text-[11px]">
+                            <td class="p-2 border border-black/5 font-bold text-neutral-955 text-center first:text-left">
+                              {row.level}
+                            </td>
+                            <td class="p-2 border border-black/5 text-center text-neutral-700">
+                              {row.xp}
+                            </td>
+                            <td class="p-2 border border-black/5 text-center font-bold text-cyan-900">
+                              {row.abilityIncrease}
+                            </td>
+                            <td class="p-2 border border-black/5 text-neutral-800 font-serif font-semibold text-[11px] leading-snug">
+                              {row.special}
+                            </td>
+                          </tr>
+                        ),
+                      )
+                    }
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            {/* Multiclassing & Retraining Details Column */}
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div
+                class="border-2 border-black p-5 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-3"
+              >
+                <h5
+                  class="font-sans font-black text-xs uppercase text-black border-b border-black pb-1"
+                >
+                  {CHARACTER_CREATION_DATA.levelingUp.multiclassing.title}
+                </h5>
+                <div
+                  class="flex flex-col gap-3 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed"
+                >
+                  {
+                    CHARACTER_CREATION_DATA.levelingUp.multiclassing.paragraphs.map(
+                      (p) => <p>{p}</p>,
+                    )
+                  }
+                </div>
+              </div>
+
+              <div
+                class="border-2 border-dashed border-cyan-800 bg-[#FAF8F5] p-5 font-serif text-xs md:text-sm text-neutral-700 leading-relaxed rounded-sm flex flex-col gap-3 h-fit"
+              >
+                <h5
+                  class="font-sans font-black text-xs uppercase text-cyan-900 border-b border-cyan-800/10 pb-1 mb-1"
+                >
+                  {CHARACTER_CREATION_DATA.levelingUp.retraining.title}
+                </h5>
+                <p>{CHARACTER_CREATION_DATA.levelingUp.retraining.text}</p>
+              </div>
+            </div>
+          </section>
+
+          {
+            /* ================= SECTION 11: CORE CHARACTER THEMES ================= */
+          }
+          <section
+            id="core-character-themes-section"
+            class="border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)] flex flex-col gap-6"
+          >
+            <div
+              class="flex flex-col gap-1 border-b-2 border-black pb-3 text-black"
+            >
+              <span
+                class="text-cyan-800 text-[10px] font-mono font-bold tracking-widest uppercase block"
+              >
+                THEME DIRECTORY SPECIFICATIONS
+              </span>
+              <h3
+                class="text-xl md:text-2xl font-black text-black uppercase tracking-tight mt-0.5 flex justify-between items-baseline font-sans"
+              >
+                <span>{CHARACTER_CREATION_DATA.themesDetail.title}</span>
+                <span class="text-xs font-mono text-neutral-500">
+                  PAGE 28
+                </span>
+              </h3>
+            </div>
+
+            <p
+              class="font-serif italic text-sm text-neutral-800 bg-[#eae6db]/60 border-l-2 border-black p-3.5 leading-relaxed"
+            >
+              {CHARACTER_CREATION_DATA.themesDetail.intro}
+            </p>
+
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 mt-1 text-black"
+            >
+              {
+                CHARACTER_CREATION_DATA.themesDetail.themes.map((themeNode) => (
+                  <div class="border-2 border-black p-3 bg-white shadow-[2px_2px_0px_rgba(0,0,0,1)] flex flex-col gap-2 rounded-sm text-xs">
+                    <span class="font-sans font-black text-black uppercase tracking-wider border-b border-black/10 pb-1 flex justify-between items-center font-sans">
+                      <span>{themeNode.name}</span>
+                      <span class="font-mono text-[8.5px] text-neutral-400 font-bold shrink-0">
+                        {themeNode.pageRef}
+                      </span>
+                    </span>
+                    <p class="font-serif text-[11px] text-neutral-700 leading-snug">
+                      {themeNode.description}
+                    </p>
+                  </div>
+                ))
+              }
+            </div>
+
+            {/* Themeless Characters */}
+            <div
+              class="border-2 border-cyan-800/25 bg-cyan-950/5 p-5 flex flex-col gap-4 rounded-sm mt-2 text-black"
+            >
+              <h4
+                class="text-sm font-sans font-black text-cyan-900 uppercase tracking-tight pb-1 border-b border-cyan-800/10 flex justify-between items-center"
+              >
+                <span>
+                  {
+                    CHARACTER_CREATION_DATA.themesDetail.themelessCharacters
+                      .title
+                  }
+                </span>
+                <span class="text-[10px] font-mono text-cyan-800 font-bold">
+                  THEMELESS RULE PROTOCOLS
+                </span>
+              </h4>
+              <p
+                class="font-serif text-xs md:text-sm text-neutral-700 leading-relaxed"
+              >
+                {CHARACTER_CREATION_DATA.themesDetail.themelessCharacters.intro}
+              </p>
+
+              <div class="grid grid-cols-1 md:grid-cols-4 gap-5">
+                {
+                  CHARACTER_CREATION_DATA.themesDetail.themelessCharacters.sections.map(
+                    (sec) => (
+                      <div class="border border-cyan-900/15 p-4 bg-[#FAF8F5] flex flex-col gap-2 rounded-sm shadow-sm text-xs">
+                        <h5 class="font-sans font-black text-cyan-950 uppercase tracking-wider border-b border-black/5 pb-1 flex justify-between items-center font-sans">
+                          <span>{sec.title}</span>
+                          <span class="font-mono text-[9px] text-[#b45309]">
+                            LVL_{sec.level}
+                          </span>
+                        </h5>
+                        <p class="font-serif text-neutral-700 leading-relaxed text-[11px]">
+                          {sec.text}
+                        </p>
+                      </div>
+                    ),
+                  )
+                }
+              </div>
+            </div>
+          </section>
+
+          {
+            /* ================= SECTION 12: STATUTORY THEME REGISTRY SANDBOX ================= */
+          }
+          <section id="statutory-themes-sandbox-section" class="scroll-mt-6">
+            <ThemeRegistrySandbox />
+          </section>
+
+          {
+            /* ================= SECTION 12B: STATUTORY CLASSES COMPENDIUM ================= */
+          }
+          <section
+            id="statutory-classes-compendium-section"
+            class="scroll-mt-6"
+          >
+            <ClassesRegistryRulebook />
+          </section>
+
+          {
+            /* ================= SECTION 13: STATUTORY CORE RACES COMPENDIUM ================= */
+          }
+          <section id="statutory-races-compendium-section" class="scroll-mt-6">
+            <RacesRegistryRulebook />
+          </section>
+
+          {
+            /* ================= SECTION 14: STATUTORY SOLARIAN COMPENDIUM ================= */
+          }
+          <section
+            id="statutory-solarian-compendium-section"
+            class="scroll-mt-6"
+          >
+            <SolarianRegistryRulebook />
+          </section>
+
+          {
+            /* ================= SECTION 15: STATUTORY SOLDIER COMPENDIUM ================= */
+          }
+          <section
+            id="statutory-soldier-compendium-section"
+            class="scroll-mt-6"
+          >
+            <SoldierRegistryRulebook />
+          </section>
+
+          {
+            /* ================= SECTION 16: STATUTORY TECHNOMANCER COMPENDIUM ================= */
+          }
+          <section
+            id="statutory-technomancer-compendium-section"
+            class="scroll-mt-6"
+          >
+            <TechnomancerRegistryRulebook />
+          </section>
+
+          {
+            /* ================= SECTION 17: STATUTORY SKILLS REGISTER ================= */
+          }
+          <section id="statutory-skills-compendium-section" class="scroll-mt-6">
+            <SkillsCompendiumRulebook />
+          </section>
+
+          {
+            /* ================= SECTION 18: STATUTORY ARCHETYPES REGISTER ================= */
+          }
+          <section
+            id="statutory-archetypes-compendium-section"
+            class="scroll-mt-6"
+          >
+            <ArchetypesCompendiumRulebook />
+          </section>
+
+          {
+            /* ================= SECTION 19: STATUTORY FEATS REGISTER ================= */
+          }
+          <section id="statutory-feats-compendium-section" class="scroll-mt-6">
+            <FeatsCompendiumRulebook />
+          </section>
+
+          {
+            /* ================= SECTION 20: STATUTORY EQUIPMENT REGISTER ================= */
+          }
+          <section
+            id="statutory-equipment-compendium-section"
+            class="scroll-mt-6"
+          >
+            <EquipmentCompendiumRulebook />
+          </section>
+
+          {
+            /* ================= SECTION 21: STATUTORY MAGIC AND SPELLS COMPENDIUM ================= */
+          }
+          <section
+            id="statutory-magic-and-spells-section"
+            class="scroll-mt-6 border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)]"
+          >
+            <MagicAndSpellsCompendium />
+          </section>
+
+          {
+            /* ================= SECTION 22: STATUTORY GAME MASTERING REGISTRY ================= */
+          }
+          <section
+            id="statutory-game-mastering-section"
+            class="scroll-mt-6 border-4 border-double border-black p-6 bg-[#FAF8F5] shadow-[4px_4px_0px_rgba(0,0,0,1)]"
+          >
+            <GameMasteringRegistry />
+          </section>
+        </main>
+
+        {/* ================= FOOTER CREDIT TAG ================= */}
+        <footer
+          id="manual-footer"
+          class="text-center border-t-2 border-black py-8 mt-6 font-mono text-[9.3px] uppercase tracking-widest text-neutral-500"
+        >
+          Camp Candor
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

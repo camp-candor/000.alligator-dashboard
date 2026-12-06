@@ -1,0 +1,295 @@
+---
+import { getEntry } from 'astro:content';
+import JsonDatabaseConsole from './components/JsonDatabaseConsole.astro';
+import PodDossierView from './components/PodDossierView.astro';
+import PodSelectorDropdown from './components/PodSelectorDropdown.astro';
+import './style.css';
+
+// Aliases for user convenience in URL
+const ALIAS_MAP: Record<string, string> = {
+  '5': '005',
+  '05': '005',
+  '005': '005',
+  'pod-5': '005',
+  'pod-05': '005',
+  'pod-05-audio': '005',
+  'pod-05-audio.json': '005',
+  '005.json': '005',
+  '05.json': '005',
+  audio: '005',
+
+  '6': '006',
+  '06': '006',
+  '006': '006',
+  'pod-6': '006',
+  'pod-06': '006',
+  'pod-06-data-ops': '006',
+  'pod-06-data-ops.json': '006',
+  '006.json': '006',
+  '06.json': '006',
+  'data-ops': '006',
+  dataops: '006',
+
+  '7': '007',
+  '07': '007',
+  '007': '007',
+  'pod-7': '007',
+  'pod-07': '007',
+  'pod-07-foundation': '007',
+  'pod-07-foundation.json': '007',
+  '007.json': '007',
+  '07.json': '007',
+  foundation: '007',
+
+  '8': '008',
+  '08': '008',
+  '008': '008',
+  'pod-8': '008',
+  'pod-08': '008',
+  'pod-08-narrative': '008',
+  'pod-08-narrative.json': '008',
+  '008.json': '008',
+  '08.json': '008',
+  narrative: '008',
+
+  '9': '009',
+  '09': '009',
+  '009': '009',
+  'pod-9': '009',
+  'pod-09': '009',
+  'pod-09-security': '009',
+  'pod-09-security.json': '009',
+  '009.json': '009',
+  '09.json': '009',
+
+  '10': '010',
+  '010': '010',
+  'pod-10': '010',
+  'pod-10-assembly': '010',
+  'pod-10-assembly.json': '010',
+  '010.json': '010',
+
+  '11': '011',
+  '011': '011',
+  'pod-11': '011',
+  'pod-11-continuity': '011',
+  'pod-11-canon': '011',
+  'pod-11-continuity-canon': '011',
+  'pod-11-continuity-canon.json': '011',
+  '011.json': '011',
+  '11.json': '011',
+
+  '12': '012',
+  '012': '012',
+  'pod-12': '012',
+  'pod-12-infra': '012',
+  'pod-12-infrastructure': '012',
+  'pod-12-infrastructure.json': '012',
+  '012.json': '012',
+
+  '13': '013',
+  '013': '013',
+  '000': '013',
+  '0': '013',
+  '00': '013',
+  'pod-13': '013',
+  'pod-13-polish': '013',
+  'pod-13-polish.json': '013',
+  '013.json': '013',
+  '000.json': '013',
+
+  '14': '014',
+  '014': '014',
+  '001': '014',
+  '1': '014',
+  '01': '014',
+  'pod-14': '014',
+  'pod-14-previs': '014',
+  'pod-14-previs-animatic': '014',
+  'pod-14-previs-animatic.json': '014',
+  '014.json': '014',
+  '001.json': '014',
+
+  '15': '015',
+  '015': '015',
+  '002': '015',
+  'pod-15': '015',
+  'pod-15-scene': '015',
+  'pod-15-scene-pod': '015',
+  'pod-15-scene.json': '015',
+  '015.json': '015',
+
+  '16': '016',
+  '016': '016',
+  '003': '016',
+  'pod-16': '016',
+  'pod-16-score': '016',
+  'pod-16-score-composition': '016',
+  'pod-16-score-composition.json': '016',
+  '016.json': '016',
+
+  '20': '020',
+  '020': '020',
+  'pod-20': '020',
+  'pod-20-motion-graphics': '020',
+  'pod-20-motion-graphics.json': '020',
+  '020.json': '020',
+  '20.json': '020',
+  'motion-graphics': '020',
+  motion: '020',
+  vector: '020',
+  typography: '020',
+};
+
+const jsonParam = Astro.url.searchParams.get('json') || '013';
+const showDb = Astro.url.searchParams.get('db') === 'true';
+
+const clean = jsonParam.trim().toLowerCase();
+const activeId = ALIAS_MAP[clean] || clean;
+
+let entry = await getEntry('pods', activeId);
+if (!entry) {
+  entry = await getEntry('pods', '013');
+}
+
+const database = (entry ? entry.data : {}) as any;
+const podIdentity = database?.podIdentity || {};
+const activeLabel = `${entry?.id || activeId} (${podIdentity.podId || ''} ${podIdentity.podName || 'Pod Specification'})`;
+const activeJsonParam = entry?.id || activeId;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Archive Protocol - Pod Specification Console</title>
+    <meta
+      name="description"
+      content="Production runtime architecture specification dossier and interactive pod registry for generative AI pipeline nodes."
+    />
+    <meta
+      property="og:title"
+      content="Archive Protocol - Pod Specification Console"
+    />
+    <meta
+      property="og:description"
+      content="Production runtime architecture specification dossier and interactive pod registry for generative AI pipeline nodes."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-[#fcf9f2] text-black antialiased selection:bg-black selection:text-[#fcf9f2]"
+  >
+    <div
+      class="min-h-screen bg-[#fcf9f2] text-black font-data analog-blueprint-grid py-3 relative"
+      id="app-root"
+    >
+      <header class="max-w-[1400px] mx-auto px-4 mb-4">
+        <PodSelectorDropdown
+          activeJsonParam={activeJsonParam}
+          activeLabel={activeLabel}
+          showDb={showDb}
+        />
+      </header>
+
+      {
+        /* Floating Query Parameter Toggle Badge (Allows quick testing and toggling ?db=true) */
+      }
+      <div class="fixed bottom-4 right-4 z-40">
+        <button
+          id="toggle-db-console-btn"
+          class="flex items-center gap-2 px-3 py-2 bg-black text-[#fcf9f2] border-2 border-black text-xs font-mono-code font-bold uppercase shadow-[3px_3px_0px_0px_#000] hover:bg-neutral-800 transition-transform active:translate-x-0.5 active:translate-y-0.5 cursor-pointer"
+          title={showDb
+            ? 'Hide Database Console (?db=false)'
+            : 'Show Database Console (?db=true)'}
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-4 h-4 text-[#00ff66]"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+          <span class="tracking-wide">
+            {showDb ? 'HIDE DB CONSOLE' : 'VIEW DB CONSOLE'}
+          </span>
+          {
+            showDb ? (
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-3.5 h-3.5 opacity-70"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            ) : (
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-3.5 h-3.5 opacity-70"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            )
+          }
+        </button>
+      </div>
+
+      {/* Top Component: Conditionally rendered when ?db=true */}
+      {
+        showDb && (
+          <section id="json-schema-database-console">
+            <JsonDatabaseConsole
+              database={database}
+              activeJsonParam={activeJsonParam}
+            />
+          </section>
+        )
+      }
+
+      {/* Main Pod Specification Dossier View - updates in real-time */}
+      <PodDossierView database={database} />
+    </div>
+
+    <script is:inline>
+      // Handle Toggle DB console button
+      const dbToggleBtn = document.getElementById('toggle-db-console-btn');
+      if (dbToggleBtn) {
+        dbToggleBtn.addEventListener('click', () => {
+          const url = new URL(window.location.href);
+          const currentDb = url.searchParams.get('db') === 'true';
+          if (currentDb) {
+            url.searchParams.delete('db');
+          } else {
+            url.searchParams.set('db', 'true');
+          }
+          window.location.href = url.toString();
+        });
+      }
+    </script>
+  </body>
+</html>

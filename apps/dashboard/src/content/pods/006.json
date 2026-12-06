@@ -1,0 +1,496 @@
+{
+    "podIdentity": {
+        "archiveBanner": "[ POD SPECIFICATION ARCHIVE // PRODUCTION RUNTIME ARCHITECTURE ]",
+        "podId": "POD-06",
+        "podName": "Data Ops & Model Lifecycle Pod",
+        "alternateNodeName": "The Custodian Node",
+        "macroNode": "Studio Firewall",
+        "tier": "criticality Tier 2 -- Foundational",
+        "status": "OPERATIONAL",
+        "registryRef": "NODE-ID: POD-06-DATA-OPS",
+        "timestamp": "2026.09.02 // WORM_LOCKED",
+        "custodian": "POD-06 DATA OPS // IMMUTABLE",
+        "recordDate": "2026.09.02",
+        "version": "v1.0",
+        "headcount": "2 -- one ML/DevOps Engineer (model versioning, environment freezing), one Archival/Registry Administrator (seed registries, documentation, cross-Pod version records)",
+        "podLeadAccountableOwner": "The ML/DevOps Engineer. Holds sign-off authority on whether a model/dependency update is approved for production use, and is the accountable owner of this Pod's own version-history record (Section 10) as well as the authoritative keeper of version history for every other Pod in the production (see Section 4.2).",
+        "primaryAiComputeTooling": "Docker/containerization tooling for environment freezing, model checkpoint registries, dependency-lockfile management, automated regression-testing scripts run against frozen environments",
+        "oneSentenceMission": "Guarantee that any model, checkpoint, or environment used to produce this season's assets can be exactly reconstructed and reused -- this season, next season, or after any tooling update -- without silently breaking visual or narrative consistency.",
+        "specVersion": "v1.0",
+        "lastUpdated": "2026-09-02",
+        "recordCustodian": "POD-06 DATA OPS // IMMUTABLE WORM REGISTRY"
+    },
+    "monolithMetadata": {
+        "monolith01": {
+            "number": "01",
+            "code": "IDENTITY_01",
+            "headerTitle": "POD IDENTITY & REASON FOR BEING",
+            "innerTitle": "0. POD IDENTITY & 1. PURPOSE",
+            "bottomLeft": "MACRO-NODE: STUDIO FIREWALL // TIER 2 -- FOUNDATIONAL",
+            "bottomRight": "OUTCOME: BYTE-FOR-BYTE RECONSTRUCTIBILITY GUARANTEE"
+        },
+        "monolith02": {
+            "number": "02",
+            "code": "SCOPE_LIMITS_02",
+            "headerTitle": "EXPLICIT SCOPE BOUNDARIES",
+            "innerTitle": "1. SCOPE BOUNDARIES & 7. LIMITS",
+            "bottomLeft": "BOUNDARIES: ENVIRONMENT & MODEL FREEZING // NO LORA TRAINING, NO CREATIVE CALLS, NO GPU BUDGETING",
+            "bottomRight": "STRICT_SEPARATION"
+        },
+        "monolith03": {
+            "number": "03",
+            "code": "PIPELINE_EXEC_03",
+            "headerTitle": "8-STEP SYSTEMIC WORKFLOW",
+            "innerTitle": "2. METHOD (INTERNAL OPERATION) -- 8-STEP REGRESSION TESTING & ARCHIVAL PROTOCOL",
+            "bottomLeft": "EXECUTION RIGOR: REPRODUCIBILITY_OVER_NEW_CAPABILITY",
+            "bottomRight": "STEP-BY-STEP INTERNAL WORKFLOW"
+        },
+        "monolith04": {
+            "number": "04",
+            "code": "HUMAN_CORE_04",
+            "headerTitle": "HUMAN ROLES & DIVISION OF LABOR",
+            "innerTitle": "4. HEADCOUNT: 2 SPECIALISTS (ML/DEVOPS ENGINEER VS ARCHIVAL/REGISTRY ADMINISTRATOR)",
+            "bottomLeft": "ALLOCATION: 2 FTE (ML/DevOps Engineer + Archival/Registry Administrator)",
+            "bottomRight": "TECHNICAL_VS_ARCHIVAL_VECTOR_SPLIT"
+        },
+        "monolith05": {
+            "number": "05",
+            "code": "PRIMITIVES_05",
+            "headerTitle": "DESIGN PRIMITIVES MAPPING",
+            "innerTitle": "3. DESIGN PRIMITIVES MAPPING (3.1 THROUGH 3.7)",
+            "bottomLeft": "DISCIPLINE: NO SILENT UPDATES EVER // SMOKE TEST TO GOLDEN-SET DIFF",
+            "bottomRight": "STRICT_CONTRACTS"
+        },
+        "monolith06": {
+            "number": "06",
+            "code": "INTERFACE_06",
+            "headerTitle": "CROSS-POD INTERFACES & CONTRACTS",
+            "innerTitle": "4. RELATIONSHIPS TO OTHER PODS & 5. INPUTS AND OUTPUTS",
+            "bottomLeft": "PROTOCOL: CROSS-POD VERSION-HISTORY CUSTODIAN",
+            "bottomRight": "I/O MATRIX"
+        },
+        "monolith07": {
+            "number": "07",
+            "code": "RISK_FAILSAFE_07",
+            "headerTitle": "RISK ARCHITECTURE & DELAYED CATASTROPHIC DRIFT",
+            "innerTitle": "6. RISK AND MITIGATION & 7. BOUNDARY CONDITIONS",
+            "bottomLeft": "CRITICAL HAZARD: GOLDEN-SET BLIND SPOTS & IRREVERSIBLE DRIFT",
+            "bottomRight": "RECOVERY_PROTOCOL"
+        },
+        "monolith08": {
+            "number": "08",
+            "code": "GOVERNANCE_08",
+            "headerTitle": "SUCCESS CRITERIA & VERSION GOVERNANCE",
+            "innerTitle": "8. SUCCESS CRITERIA, 9. OPEN QUESTIONS & 10. VERSION CONTROL",
+            "bottomLeft": "REGISTRY CUSTODIAN: POD-06 DATA OPS (SELF-CUSTODY)",
+            "bottomRight": "SPEC VERSION: v1.0"
+        }
+    },
+    "sectionTitles": {
+        "identityTableTitle": "0. POD IDENTITY SPECIFICATION TABLE",
+        "whyPodExistsTitle": "WHY THIS POD EXISTS AS A DISTINCT, BOUNDED UNIT",
+        "accountableOutcomeTitle": "SINGLE MOST IMPORTANT OUTCOME THIS POD IS ACCOUNTABLE FOR",
+        "outsidePurposeTitle": "EXPLICITLY OUTSIDE THIS POD'S PURPOSE",
+        "boundaryConditionsTitle": "SECTION 7: BOUNDARY CONDITIONS AND SCOPE LIMITS",
+        "toolingSpecificsTitle": "TOOLING SPECIFICS",
+        "failureModesTitle": "KNOWN FAILURE MODES & INTERNAL CATCHES",
+        "idleBlockedTitle": "IDLE / BLOCKED BEHAVIOR",
+        "whySplitRolesTitle": "WHY SPLIT RATHER THAN COMBINED",
+        "primaryAiToolingSummaryTitle": "PRIMARY AI / COMPUTE TOOLING SUMMARY:",
+        "singleBiggestFailureTitle": "6.1 SINGLE BIGGEST FAILURE MODE SPECIFIC TO THIS POD",
+        "weakerSignalTitle": "AI-GENERATED BACK-BRIEF RISK (FRAMEWORK-LEVEL)",
+        "mitigationTitle": "MITIGATION USED BY THIS POD",
+        "costErrorTitle": "COST OF AN UNDETECTED ERROR",
+        "escalationTitle": "ESCALATION PATH",
+        "successCriteriaTitle": "8. SUCCESS CRITERIA",
+        "contractSuccessLabel": "Contract Success",
+        "intentSuccessLabel": "Intent Success",
+        "concreteDivergenceTitle": "CONCRETE DIVERGENCE CASE FOR THIS POD:",
+        "openQuestionsTitle": "9. OPEN QUESTIONS / NOTES",
+        "versionControlTitle": "10. VERSION HISTORY AND CHANGE CONTROL",
+        "deprecationPolicyLabel": "DEPRECATION POLICY:",
+        "ownerRecordLabel": "OWNER OF THIS RECORD:"
+    },
+    "purpose": {
+        "whyThisPodExists": "Generative AI pipelines are built on a stack of constantly-shifting dependencies -- ComfyUI custom nodes update, base checkpoints get retrained, Python library versions drift. If a Scene Pod or the Foundation Pod silently updates a dependency to get a new feature, it can invisibly change how every other Pod's output looks or behaves, without anyone noticing until footage from two different points in time doesn't match. No single production Pod (Foundation, Scene, Polish) is positioned to catch this, because each one only sees its own local environment -- the problem is only visible from a vantage point that tracks all environments simultaneously. That vantage point is this Pod.",
+        "accountableOutcome": "at any point -- mid-production or three years later for a Season 2 order -- the exact model/tooling state used to produce any given asset can be reconstructed byte-for-byte, and no dependency update reaches a production Pod without being validated first.",
+        "explicitlyOutsidePurpose": [
+            {
+                "name": "This Pod does not train or fine-tune character LoRAs or style checkpoints",
+                "scopeTag": "LORA & CHECKPOINT TRAINING BOUNDARY",
+                "description": "that's the Foundation Pod's job. Data Ops freezes and versions what Foundation produces; it does not create creative assets itself."
+            },
+            {
+                "name": "This Pod does not make creative judgment calls about whether a model update is an improvement",
+                "scopeTag": "CREATIVE ADOPTION JUDGMENT BOUNDARY",
+                "description": "it only certifies whether an update is safe (non-breaking) to introduce. Whether to actually adopt a new capability is a Foundation Pod / Showrunner decision."
+            },
+            {
+                "name": "This Pod does not manage GPU compute scheduling or cost tracking",
+                "scopeTag": "COMPUTE SCHEDULING & BUDGET BOUNDARY",
+                "description": "that is Infrastructure (POD-12) and Finance (POD-03) respectively; Data Ops manages the software and model state that runs on that compute, not the compute itself or its budget."
+            }
+        ]
+    },
+    "methodAndWorkflow": {
+        "steps": [
+            {
+                "step": "01",
+                "protocol": "PROTOCOL: CHANGE_REQUEST_INGESTION",
+                "title": "Receive Change Request for Dependency, Model or Tooling Update",
+                "assignedRole": "ML/DevOps Engineer",
+                "slaMinutes": 30,
+                "description": "Receive a request -- either a scheduled check or an ad hoc flag -- to evaluate a proposed dependency, model, or tooling update (e.g., a new ComfyUI custom node version, an updated base checkpoint, a Python library bump).",
+                "checklist": [
+                    "Ingest structured change request document from requesting Pod",
+                    "Identify exact software components, version tags, and commit hashes proposed",
+                    "Verify target baseline version currently certified in production"
+                ],
+                "toolsUsed": [
+                    "Data Ops Change Request Portal",
+                    "Production Dependency Registry"
+                ]
+            },
+            {
+                "step": "02",
+                "protocol": "PROTOCOL: ISOLATED_TEST_ENVIRONMENT_PROVISIONING",
+                "title": "Spin Up Isolated Test Environment Reflecting Proposed Update",
+                "assignedRole": "ML/DevOps Engineer",
+                "slaMinutes": 60,
+                "description": "Spin up an isolated test environment reflecting the proposed update, separate from the production environment.",
+                "checklist": [
+                    "Instantiate sandboxed container runtime separate from live production clusters",
+                    "Apply proposed dependency, library bump, or checkpoint weights",
+                    "Run preliminary lightweight smoke test to catch immediate breakage or syntax crashes"
+                ],
+                "toolsUsed": [
+                    "Docker Container Sandbox Provisioner",
+                    "Smoke Test Runner"
+                ]
+            },
+            {
+                "step": "03",
+                "protocol": "PROTOCOL: AUTOMATED_REGRESSION_TESTING",
+                "title": "Run Automated Regression Tests Against Golden Reference Set",
+                "assignedRole": "ML/DevOps Engineer",
+                "slaMinutes": 180,
+                "description": "Run automated regression tests: re-generate a fixed, known set of reference outputs (a \"golden set\" of prior scenes/assets) using the updated environment and diff them against the currently-frozen production baseline.",
+                "checklist": [
+                    "Load golden set test suite encompassing diverse, challenging visual and audio assets",
+                    "Execute deterministic generation runs using locked production seeds and parameters",
+                    "Run automated perceptual and byte-level diffing algorithms against frozen baseline"
+                ],
+                "toolsUsed": [
+                    "Automated Regression Test Suite",
+                    "Perceptual Diffing & Vector Comparison Tool"
+                ]
+            },
+            {
+                "step": "04",
+                "protocol": "PROTOCOL: TOLERANCE_EVALUATION_AND_FREEZING",
+                "title": "Evaluate Diffs Against Tolerance & Freeze Verified Docker Container",
+                "assignedRole": "ML/DevOps Engineer",
+                "slaMinutes": 60,
+                "description": "If outputs match within an acceptable tolerance (defined per-asset-type -- see Section 7), the update is certified safe and the environment is frozen as a new, versioned Docker container.",
+                "checklist": [
+                    "Audit diff metrics against asset-type tolerance thresholds",
+                    "Generate cryptographic digest and tag immutable Docker container image",
+                    "Sign off on technical reproducibility certification"
+                ],
+                "toolsUsed": [
+                    "Tolerance Evaluation Engine",
+                    "Docker Image Freezing & Signing Tool"
+                ]
+            },
+            {
+                "step": "05",
+                "protocol": "PROTOCOL: REGRESSION_REJECTION_FEEDBACK",
+                "title": "Reject and Flag Divergent Updates with Specific Regression Detail",
+                "assignedRole": "ML/DevOps Engineer",
+                "slaMinutes": 30,
+                "description": "If outputs diverge unexpectedly, the update is rejected and flagged back to whichever Pod requested it, with the specific regression identified.",
+                "checklist": [
+                    "Compile visual and numeric regression breakdown report",
+                    "Isolate specific failing test case and divergent output comparison",
+                    "Dispatch formal rejection notification to requesting Pod"
+                ],
+                "toolsUsed": [
+                    "Regression Analysis Report Generator",
+                    "Cross-Pod Ticket Dispatcher"
+                ]
+            },
+            {
+                "step": "06",
+                "protocol": "PROTOCOL: REGISTRY_PUBLISH_AND_EVENT_NOTIFICATION",
+                "title": "Publish Frozen Container to Registry & Emit Downstream Event",
+                "assignedRole": "ML/DevOps Engineer",
+                "slaMinutes": 30,
+                "description": "On certification, publish the new frozen environment to the registry and notify affected Pods via the Infrastructure Pod's event system -- production Pods do not adopt the update until this notification occurs.",
+                "checklist": [
+                    "Commit certified container image to central Docker registry",
+                    "Publish version manifest and dependency lockfiles",
+                    "Emit `ENVIRONMENT_CERTIFIED_UPDATE` event via Infrastructure event bus (POD-12)"
+                ],
+                "toolsUsed": [
+                    "Central Container Registry",
+                    "Infrastructure Event Broker (POD-12)"
+                ]
+            },
+            {
+                "step": "07",
+                "protocol": "PROTOCOL: CONTINUOUS_ARCHIVAL_INGESTION",
+                "title": "Continuously Archive Checkpoints, Locked Seeds & Version Records",
+                "assignedRole": "Archival/Registry Administrator",
+                "slaMinutes": 60,
+                "description": "Continuously (not just on request): archive every finalized Foundation Pod checkpoint, every locked seed used in a finalized Scene Pod render, and every Pod's version-history record (Section 10 of each Pod's own spec) into the central registry.",
+                "checklist": [
+                    "Ingest finalized model checkpoint weights from Foundation Pod (POD-07)",
+                    "Catalog locked seeds, prompt parameters, and runtime hashes from Scene Pods (POD-15)",
+                    "Ingest Section 10 changelog entries from all 23 production Pods into immutable archive"
+                ],
+                "toolsUsed": [
+                    "Central WORM Archival Registry",
+                    "Metadata Cataloging & Search Indexer"
+                ]
+            },
+            {
+                "step": "08",
+                "protocol": "PROTOCOL: PERIODIC_REGISTRY_COMPLETENESS_AUDIT",
+                "title": "Periodically Audit Registry for Completeness & Pod Version Drift",
+                "assignedRole": "Archival/Registry Administrator",
+                "slaMinutes": 120,
+                "description": "Periodically audit the registry itself for completeness -- confirming no Pod has drifted without its version history being recorded.",
+                "checklist": [
+                    "Query active production manifests across all studio pods",
+                    "Cross-reference live production tooling hashes against archived records",
+                    "Flag unrecorded changes or missing Section 10 filings upward to Showrunner"
+                ],
+                "toolsUsed": [
+                    "Registry Completeness Audit Tool",
+                    "Cross-Pod Version Integrity Scanner"
+                ]
+            }
+        ],
+        "toolingSpecifics": "Docker for environment freezing; automated diffing/regression scripts for golden-set comparison; a structured registry (database or versioned file store) for seeds, checkpoints, and cross-Pod version records.",
+        "knownFailureModes": [
+            {
+                "failureMode": "A dependency update looks safe on the golden-set test but breaks on an edge case the golden set didn't cover",
+                "mitigation": "mitigated by periodically expanding the golden set with genuinely difficult recent scenes, not just a fixed original sample."
+            },
+            {
+                "failureMode": "A Pod updates its own local tooling without notifying Data Ops",
+                "mitigation": "this is a governance failure, not a technical one; caught only by the periodic registry-completeness audit (step 8), which is why that audit is a standing responsibility rather than a one-time setup task."
+            }
+        ],
+        "idleBlockedBehavior": "This Pod is rarely fully blocked, since its core function (archiving, auditing) runs continuously regardless of other Pods' pace. However, a specific certification task blocks if the requesting Pod hasn't supplied a stable proposed update to test against -- Data Ops will not certify a moving target. If a production Pod is impatiently waiting on a certification, this Pod does not compress the regression-testing process to meet a deadline; the certification either passes on its own timeline or is rejected, since a rushed certification defeats the Pod's entire purpose (see Section 7)."
+    },
+    "humanRolesAndLabor": {
+        "headcountSummary": "2 Human Specialists (ML/DevOps Engineer vs Archival/Registry Administrator)",
+        "roles": [
+            {
+                "roleCode": "ROLE A",
+                "title": "ML/DevOps Engineer",
+                "tag": "TECHNICAL REGRESSION & FREEZING",
+                "accountableType": "ENVIRONMENT FREEZING, REGRESSION TESTING & CERTIFICATION",
+                "description": "Owns the technical regression-testing process, environment freezing, and the safe/unsafe certification judgment.",
+                "signOffAuthority": "Holds sign-off authority on whether a model/dependency update is approved for production use; leads technical diff evaluations.",
+                "responsibilities": [
+                    "Provisions isolated sandbox environments for testing proposed dependency updates",
+                    "Executes automated golden-set regression testing suites and diff analyses",
+                    "Freezes approved environments into immutable Docker containers with semantic tags",
+                    "Signs off on technical reproducibility and issues pass/reject verdicts"
+                ]
+            },
+            {
+                "roleCode": "ROLE B",
+                "title": "Archival/Registry Administrator",
+                "tag": "REGISTRY & GOVERNANCE CUSTODIAN",
+                "accountableType": "SEED REGISTRIES, CROSS-POD CHANGELOGS & AUDIT INTEGRITY",
+                "description": "Owns the registry itself: making sure every other Pod's version-history record actually gets filed here (per the \"Owner of this record\" line in every Pod's Section 10), and that the archive remains queryable and complete.",
+                "signOffAuthority": "Authoritative keeper of version history for every other Pod in the production; signs off on registry completeness audits.",
+                "responsibilities": [
+                    "Archives all finalized Foundation checkpoints, scene seeds, and prompt metadata",
+                    "Maintains cross-Pod Section 10 changelog archive for all 23 production pods",
+                    "Conducts periodic registry completeness audits to detect unrecorded drift",
+                    "Ensures all model and tooling states are fully queryable and reconstructible on demand"
+                ]
+            }
+        ],
+        "whySplitRatherThanCombined": "technical regression testing (does this environment reproduce identical output) and archival completeness (has every Pod actually reported its changes) are different failure modes requiring different vigilance -- a purely technical engineer optimizing for passing tests may not notice that three Pods haven't filed a version-history update in weeks, and a purely administrative role can't independently judge whether a regression is real or noise.",
+        "primaryAiComputeTooling": "Docker/containerization tooling for environment freezing, model checkpoint registries, dependency-lockfile management, automated regression-testing scripts run against frozen environments."
+    },
+    "designPrimitives": {
+        "intent": "The intent this Pod receives, translated from the Showrunner's macro-level concern about franchise continuity, is roughly: \"Whatever model or tooling state produces this season's look and voice must be reproducible on demand -- for a mid-season fix, a Season 2 order, or a legal audit -- regardless of how the underlying AI ecosystem changes around us.\" Note this doesn't specify how to freeze environments or which containerization approach to use -- the Pod is free to choose Docker, or any equivalent, as long as the reproducibility guarantee holds.",
+        "valuesAsBoundaryConditions": [
+            {
+                "label": "Reproducibility over adopting new capability",
+                "text": "if a new model version offers better quality but cannot be certified as backward-compatible with existing frozen assets, the Pod defaults to not certifying it for current-season use, even if it means production Pods don't get access to a genuinely better tool mid-season."
+            },
+            {
+                "label": "No silent updates, ever",
+                "text": "this is closer to an absolute rule than a trade-off -- no dependency reaches a production Pod without passing through this Pod's certification, full stop. There is no \"minor update, skip the check\" exception."
+            },
+            {
+                "label": "Certification speed is not traded against thoroughness",
+                "text": "unlike some Pods where \"speed over perfection\" applies, this Pod explicitly does not compress its regression-testing timeline under production pressure (see Section 2, idle/blocked behavior) -- the entire value of this Pod evaporates if certifications become rubber-stamped to meet a deadline."
+            }
+        ],
+        "backBrief": {
+            "internalBackBrief": "before a full regression-test run (which can be compute-expensive), the ML/DevOps Engineer first runs a lightweight smoke test -- a small handful of quick, cheap generations -- to catch obviously broken updates before committing to the full golden-set comparison. This is the artifact-only, cheap-preview-before-expensive-commitment pattern applied to infrastructure validation rather than creative content.",
+            "weakerSignalRiskMitigation": "a smoke test passing doesn't guarantee the full regression suite will pass -- this Pod treats the smoke test strictly as a cheap filter for obvious breakage, not as a substitute for the full test. Unlike a creative back-brief (where \"looks right\" is genuinely close to the actual success criterion), this Pod's back-brief is explicitly a lower-confidence pre-filter, not a proxy for the real certification."
+        },
+        "globalReadLocalWrite": {
+            "privateWorkingState": "the isolated test environment used during certification is not visible to or usable by any other Pod while testing is in progress -- no production Pod should be building on an uncertified environment.",
+            "finalizedWrite": "once certified, the new frozen Docker container and its version tag are written once, immutably, to the shared model/environment registry. Similarly, once a Pod's version-history entry is filed, it is not edited -- a correction is a new entry, not an overwrite.",
+            "readAccess": "every Pod may read the current certified environment version and the full historical registry at any time.",
+            "noDownstreamMutation": "confirmed -- no Pod may swap in an uncertified environment or edit an archived checkpoint/seed directly. Any Pod wanting a different environment state must request certification through this Pod's formal process (Section 3.5), not self-serve a change."
+        },
+        "strictContracts": {
+            "formalInputContract": "a proposed dependency/model/tooling change, submitted with a description of what it changes and why, from the requesting Pod (most commonly Foundation or a Scene Pod).",
+            "formalOutputContract": "either (a) a certified, versioned, frozen environment published to the registry, or (b) a rejection with the specific regression identified, returned to the requesting Pod.",
+            "contractChangeProcess": "if this Pod changes its own certification criteria or tolerance thresholds (Section 7), that change is itself logged in this Pod's own Section 10 version history and announced via Infrastructure's event system -- this Pod holds every other Pod to a contract-change discipline it also applies to itself."
+        },
+        "eventDrivenTriggers": {
+            "triggerToBeginWork": "receipt of a proposed dependency/model change request from any production Pod, or a scheduled periodic registry-completeness audit (time-based, not manually initiated).",
+            "triggerOutputCausesDownstream": "certification of a new environment fires an event via the Infrastructure Pod, notifying all Pods using that dependency that an update is now available and safe -- Pods then choose when to adopt it, but are notified automatically rather than needing to check manually."
+        },
+        "blackBoxAutonomy": "While a certification is in progress, this Pod is not required to expose its intermediate test results or partial regression-diff output to the requesting Pod -- only the final pass/fail and, if failed, the specific regression identified. The requesting Pod does not get visibility into the testing process itself, only the verdict."
+    },
+    "relationshipsAndContracts": {
+        "upstreamDependencies": [
+            {
+                "upstreamPod": "POD-07 Foundation Pod",
+                "supplies": "Finalized character LoRAs and style checkpoints requiring archival",
+                "schemaVersion": "v1.0",
+                "failureImpact": "Archival backlog grows, but this is a delayed-cost risk, not an immediate block -- the real damage surfaces later if a checkpoint needs to be reconstructed and wasn't archived in time"
+            },
+            {
+                "upstreamPod": "POD-15 Scene Pods",
+                "supplies": "Locked seeds and generation parameters used in finalized renders, for archival",
+                "schemaVersion": "v1.0",
+                "failureImpact": "Same shape of delayed risk as above -- seeds not archived promptly become very difficult to reconstruct after the fact"
+            },
+            {
+                "upstreamPod": "POD-12 Infrastructure Pod",
+                "supplies": "The event-triggering mechanism this Pod relies on to notify other Pods of certifications",
+                "schemaVersion": "v1.0",
+                "failureImpact": "If Infrastructure's event system is down, this Pod can still certify updates but cannot automatically notify dependents -- falls back to manual notification, which is slower but not a hard block"
+            }
+        ],
+        "downstreamDependents": [
+            {
+                "downstreamPod": "POD-07 Foundation Pod",
+                "consumes": "Certified, frozen environments before adopting any new model/tooling version",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Cannot adopt a new base checkpoint or tooling update without this Pod's certification, regardless of how urgently a creative need exists"
+            },
+            {
+                "downstreamPod": "POD-15 Scene Pods",
+                "consumes": "Certified environments; archived seed/parameter registry for reproducing prior renders",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Must render within a certified environment version -- cannot informally update local tooling to fix an unrelated bug without risking decertification of their output"
+            },
+            {
+                "downstreamPod": "POD-13 Polish Pod",
+                "consumes": "Certified environments for any AI-assisted inpainting/cleanup tooling",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Same constraint as Scene Pods -- inpainting tooling changes go through certification before production use"
+            },
+            {
+                "downstreamPod": "All 23 Pods",
+                "consumes": "Version-history record-keeping (per each Pod's own Section 10, \"Owner of this record\")",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Every Pod's version-history table is filed here, not self-archived in isolation -- this Pod is the authoritative, cross-Pod source of truth for \"what changed, when, and did it affect a contract\""
+            }
+        ],
+        "parallelRelationships": "This Pod coordinates informally with Legal, Provenance & Clearance (POD-01) whenever a new base model or checkpoint is being evaluated for certification, since a new model's training provenance is a legal question this Pod is not equipped to answer itself -- but this is advisory coordination, not a blocking dependency in either direction; Data Ops can certify technical reproducibility independent of Legal's clearance timeline, though a technically-certified-but-legally-uncleared model still cannot be used in production (a Legal-side gate, not a Data Ops one).",
+        "macroNodeStructurePosition": "This Pod sits within Studio Firewall despite doing deeply technical work, because its actual function -- protecting the production and the studio relationship from a specific category of catastrophic risk (irreproducibility, silent drift) -- is closer in kind to Legal's or Security's risk-containment role than to Foundation's creative-asset-production role. There is no tension in this placement; unlike Assembly, this Pod's decisions and its inputs are both technical/governance in nature, not split between two different concerns.",
+        "inputsReceived": [
+            {
+                "input": "Proposed dependency/model/tooling change request",
+                "sourcePod": "Any production Pod (most commonly Foundation, Scene Pods)",
+                "format": "Structured change-request document",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required (for a certification task specifically)"
+            },
+            {
+                "input": "Finalized checkpoints, seeds, generation parameters",
+                "sourcePod": "Foundation Pod, Scene Pods",
+                "format": "Model files / structured metadata",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required (for ongoing archival)"
+            },
+            {
+                "input": "Version-history records",
+                "sourcePod": "Every Pod (per their own Section 10)",
+                "format": "Structured changelog table",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required"
+            }
+        ],
+        "outputsProduced": [
+            {
+                "output": "Certified, frozen environment (Docker container + version tag)",
+                "destination": "All production Pods using the relevant dependency",
+                "format": "Container image + metadata",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            },
+            {
+                "output": "Certification result (pass/reject + regression detail)",
+                "destination": "Requesting Pod",
+                "format": "Structured report",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            },
+            {
+                "output": "Cross-Pod version-history registry",
+                "destination": "All Pods (read access), Showrunner (audit access)",
+                "format": "Structured, queryable archive",
+                "schemaVersion": "v1.0",
+                "immutable": "Y (append-only)"
+            }
+        ]
+    },
+    "riskAndMitigation": {
+        "singleBiggestFailureMode": "a dependency update is certified as safe based on the golden-set regression test, but the golden set doesn't cover the specific edge case that later breaks -- meaning the Pod's own core mechanism (regression testing) has a blind spot that looks exactly like success until it doesn't. This is a subtler version of the general \"back-brief that looks right but rests on unstable interpretation\" risk, applied to infrastructure rather than creative content: the smoke test and even the full regression suite are both artifact-only signals (did outputs match), not an explanation of why the new dependency behaves the way it does internally.",
+        "weakerSignalRiskThreat": "the smoke test passing doesn't guarantee the full regression suite will pass; an unrepresentative golden set could cause the team to certify an update that causes silent downstream visual drift across complex edge cases.",
+        "mitigationUsed": "the golden set is treated as a living, expanding sample (Section 2) rather than a fixed original baseline -- every time a real production issue surfaces that the golden set didn't catch, that case is added to the set, so the Pod's blind spots shrink over time rather than staying static across the whole season.",
+        "costOfUndetectedError": "potentially catastrophic and delayed -- unlike most Pods where an error surfaces within an episode or two, an uncaught model-drift failure might not surface until Season 2 pre-production, when the studio discovers Season 1's exact look can no longer be reproduced. This is one of the few failure modes in the entire production where the cost isn't just \"expensive to unwind\" but genuinely irreversible -- a checkpoint that wasn't properly frozen may not be reconstructable at all. This justifies the Pod's refusal to compress certification timelines under pressure (Section 3.2) even when doing so creates friction with production Pods wanting faster turnaround.",
+        "escalationPath": "if a certification is repeatedly rejected and a production Pod believes the rejection is overly conservative, escalation goes to the Showrunner (or the Blueprint macro-node Lead, if the requesting Pod is within Blueprint) to weigh the creative cost of the delay against this Pod's technical judgment -- this Pod does not have unilateral authority to indefinitely block a production need, but also cannot be overruled by the requesting Pod itself."
+    },
+    "boundaryLimits": {
+        "sectionTitle": "SECTION 7: BOUNDARY CONDITIONS AND SCOPE LIMITS",
+        "rules": [
+            "This Pod is explicitly forbidden from certifying an update under production time pressure by skipping the full regression suite -- a smoke-test-only \"certification\" is not a valid output of this Pod's process, ever (see Section 3.2).",
+            "This Pod does not have authority to approve a model for use if Legal & Provenance (POD-01) has not separately cleared its training data -- technical reproducibility and legal clearance are two different gates, and this Pod only owns the former.",
+            "Regression tolerance thresholds (how much deviation from the golden set counts as \"matching\") must be defined per asset type (e.g., visual checkpoints vs. audio models likely need different tolerance definitions) and any change to those thresholds must be logged in this Pod's own Section 10, not adjusted informally.",
+            "Default resource allocation: regression testing runs on a dedicated, isolated compute allocation separate from production rendering budgets (tracked by Finance, POD-03) specifically so that certification testing is never implicitly deprioritized when production compute is tight."
+        ]
+    },
+    "successCriteria": {
+        "assemblySuccessRule": "The Showrunner knows this Pod succeeded when, at any point requested -- mid-season or years later -- any prior asset's exact production environment can be reconstructed and verified to produce matching output, without needing to understand this Pod's internal certification process.",
+        "returnedShotRule": "A rejected certification is returned to the requesting Pod with the specific regression identified (not just \"failed\") so the requesting Pod can determine whether to modify their request or abandon the proposed update.",
+        "contractSuccess": "a certification was issued or rejected within the Pod's process, on a stable proposed change, with a properly filed registry entry.",
+        "intentSuccess": "the underlying guarantee -- that production state remains reproducible -- actually held when tested against a real future need (e.g., a genuine Season 2 reconstruction, not just a passed regression test).",
+        "concreteDivergenceCase": "a certification could be contract-compliant (regression suite passed, environment frozen and registered correctly) while still failing intent if the golden set simply didn't include the case that later breaks -- exactly the risk described in Section 6. This is why the golden set's ongoing expansion (Section 2) is treated as core to this Pod's job, not a nice-to-have refinement."
+    },
+    "notesAndGovernance": {
+        "openQuestionsAndNotes": [
+            "[Resolved] Regression tolerance thresholds are addressed by the cross-Pod escalation standard (see cross_pod_escalation_threshold_standard.md): three consecutive certification failures on the same proposed update is now this Pod's defined threshold for escalating to the requesting Pod, rather than continued informal retesting. Note this resolves the escalation threshold specifically -- the underlying tolerance definition (how much deviation from the golden set counts as a failure in the first place) per asset type is a separate, still-open question the standard does not cover, and remains the ML/DevOps Engineer's judgment call per Section 7.",
+            "The relationship between this Pod's periodic registry-completeness audit and enforcement is unresolved -- if the audit reveals a Pod hasn't filed a version-history update in weeks, what authority does this Pod have to compel compliance versus simply flagging it upward? Currently assumed to route through the Showrunner, but not explicitly specified.",
+            "This Pod was extrapolated from earlier framework references (its role as archival/versioning custodian, and as the designated \"Owner of this record\" for other Pods' Section 10) rather than from a single detailed source passage -- the internal workflow and headcount split here are reasoned inferences from the framework's stated purpose for this Pod, not drawn from an existing detailed description, and should be reviewed against actual production practice before being treated as final."
+        ],
+        "versionHistoryTable": [
+            {
+                "specVersion": "v1.0",
+                "date": "2026-09-02",
+                "changedBy": "(initial spec author)",
+                "summary": "Initial spec",
+                "contractImpact": "N"
+            }
+        ],
+        "deprecationPolicy": "a certified environment version remains available in the registry indefinitely (never deleted, only superseded) -- this Pod's entire purpose depends on old versions staying retrievable, so there is no standard deprecation window for certified environments themselves, unlike other Pods' output contracts.",
+        "ownerOfThisRecord": "this Pod is responsible for its own version history, consistent with its general role as custodian of versioning across the production -- there is no higher authority this delegates to, since this Pod is that authority for every other Pod."
+    }
+}

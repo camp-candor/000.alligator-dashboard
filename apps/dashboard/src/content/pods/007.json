@@ -1,0 +1,554 @@
+{
+    "podIdentity": {
+        "archiveBanner": "[ POD SPECIFICATION ARCHIVE // PRODUCTION RUNTIME ARCHITECTURE ]",
+        "podId": "POD-07",
+        "podName": "Foundation Pod",
+        "alternateNodeName": "The Asset & Lore Node",
+        "macroNode": "Blueprint",
+        "tier": "criticality Tier 2 -- Foundational",
+        "status": "OPERATIONAL",
+        "registryRef": "NODE-ID: POD-07-FOUNDATION",
+        "timestamp": "2026.09.02 // WORM_LOCKED",
+        "custodian": "POD-06 DATA OPS // IMMUTABLE",
+        "recordDate": "2026.09.02",
+        "version": "v1.0",
+        "headcount": "2 -- one Style/Art Director (visual language, palette, lens/lighting rules), one ML/Training Engineer (LoRA training, checkpoint management)",
+        "podLeadAccountableOwner": "The Style/Art Director. Holds sign-off authority on whether a trained LoRA or locked checkpoint is visually correct and ready for publication to the asset registry; the ML/Training Engineer executes training but does not unilaterally approve a model for downstream use.",
+        "primaryAiComputeTooling": "LoRA training pipelines (e.g., against Wan 2.2 / ComfyUI-compatible base checkpoints), embedding/style-lock tooling, reference-board and lookbook management",
+        "oneSentenceMission": "Build and publish the immutable visual \"Show Bible\" in weights -- character LoRAs, environment checkpoints, and style embeddings -- that every downstream Scene Pod must use, so the series looks like one coherent show rather than many disconnected ones.",
+        "specVersion": "v1.0",
+        "lastUpdated": "2026-09-02",
+        "recordCustodian": "POD-06 DATA OPS // IMMUTABLE WORM REGISTRY"
+    },
+    "monolithMetadata": {
+        "monolith01": {
+            "number": "01",
+            "code": "IDENTITY_01",
+            "headerTitle": "POD IDENTITY & REASON FOR BEING",
+            "innerTitle": "0. POD IDENTITY & 1. PURPOSE",
+            "bottomLeft": "MACRO-NODE: BLUEPRINT // TIER 2 -- FOUNDATIONAL",
+            "bottomRight": "OUTCOME: LOCKED VISUAL SHOW BIBLE IN WEIGHTS"
+        },
+        "monolith02": {
+            "number": "02",
+            "code": "SCOPE_LIMITS_02",
+            "headerTitle": "EXPLICIT SCOPE BOUNDARIES",
+            "innerTitle": "1. SCOPE BOUNDARIES & 7. LIMITS",
+            "bottomLeft": "BOUNDARIES: VISUAL ASSETS // NO FINAL RENDERS, NO DEFECT CLEANUP, NO NARRATIVE",
+            "bottomRight": "STRICT_SEPARATION"
+        },
+        "monolith03": {
+            "number": "03",
+            "code": "PIPELINE_EXEC_03",
+            "headerTitle": "9-STEP SYSTEMIC WORKFLOW",
+            "innerTitle": "2. METHOD (INTERNAL OPERATION) -- 9-STEP ASSET TRAINING & CERTIFICATION PROTOCOL",
+            "bottomLeft": "EXECUTION RIGOR: CONSISTENCY_OVER_NOVELTY",
+            "bottomRight": "STEP-BY-STEP INTERNAL WORKFLOW"
+        },
+        "monolith04": {
+            "number": "04",
+            "code": "HUMAN_CORE_04",
+            "headerTitle": "HUMAN ROLES & DIVISION OF LABOR",
+            "innerTitle": "4. HEADCOUNT: 2 SPECIALISTS (STYLE/ART DIRECTOR VS ML/TRAINING ENGINEER)",
+            "bottomLeft": "ALLOCATION: 2 FTE (Style/Art Director + ML/Training Engineer)",
+            "bottomRight": "AESTHETIC_VS_COMPUTE_VECTOR_SPLIT"
+        },
+        "monolith05": {
+            "number": "05",
+            "code": "PRIMITIVES_05",
+            "headerTitle": "DESIGN PRIMITIVES MAPPING",
+            "innerTitle": "3. DESIGN PRIMITIVES MAPPING (3.1 THROUGH 3.7)",
+            "bottomLeft": "DISCIPLINE: WIDE-CONDITION TEST BATCH // NO DOWNSTREAM MUTATION",
+            "bottomRight": "STRICT_CONTRACTS"
+        },
+        "monolith06": {
+            "number": "06",
+            "code": "INTERFACE_06",
+            "headerTitle": "CROSS-POD INTERFACES & CONTRACTS",
+            "innerTitle": "4. RELATIONSHIPS TO OTHER PODS & 5. INPUTS AND OUTPUTS",
+            "bottomLeft": "PROTOCOL: DATA_OPS_CERTIFIED_PUBLICATION",
+            "bottomRight": "I/O MATRIX"
+        },
+        "monolith07": {
+            "number": "07",
+            "code": "RISK_FAILSAFE_07",
+            "headerTitle": "RISK ARCHITECTURE & UNSTABLE ASSET PROPAGATION",
+            "innerTitle": "6. RISK AND MITIGATION & 7. BOUNDARY CONDITIONS",
+            "bottomLeft": "CRITICAL HAZARD: LORA DRIFT UNDER UNCOVERED LIGHTING/ANGLES",
+            "bottomRight": "RECOVERY_PROTOCOL"
+        },
+        "monolith08": {
+            "number": "08",
+            "code": "GOVERNANCE_08",
+            "headerTitle": "SUCCESS CRITERIA & VERSION GOVERNANCE",
+            "innerTitle": "8. SUCCESS CRITERIA, 9. OPEN QUESTIONS & 10. VERSION CONTROL",
+            "bottomLeft": "REGISTRY CUSTODIAN: POD-06 DATA OPS",
+            "bottomRight": "SPEC VERSION: v1.0"
+        }
+    },
+    "sectionTitles": {
+        "identityTableTitle": "0. POD IDENTITY SPECIFICATION TABLE",
+        "whyPodExistsTitle": "WHY THIS POD EXISTS AS A DISTINCT, BOUNDED UNIT",
+        "accountableOutcomeTitle": "SINGLE MOST IMPORTANT OUTCOME THIS POD IS ACCOUNTABLE FOR",
+        "outsidePurposeTitle": "EXPLICITLY OUTSIDE THIS POD'S PURPOSE",
+        "boundaryConditionsTitle": "SECTION 7: BOUNDARY CONDITIONS AND SCOPE LIMITS",
+        "toolingSpecificsTitle": "TOOLING SPECIFICS",
+        "failureModesTitle": "KNOWN FAILURE MODES & INTERNAL CATCHES",
+        "idleBlockedTitle": "IDLE / BLOCKED BEHAVIOR",
+        "whySplitRolesTitle": "WHY SPLIT RATHER THAN COMBINED",
+        "primaryAiToolingSummaryTitle": "PRIMARY AI / COMPUTE TOOLING SUMMARY:",
+        "singleBiggestFailureTitle": "6.1 SINGLE BIGGEST FAILURE MODE SPECIFIC TO THIS POD",
+        "weakerSignalTitle": "AI-GENERATED BACK-BRIEF RISK (FRAMEWORK-LEVEL)",
+        "mitigationTitle": "MITIGATION USED BY THIS POD",
+        "costErrorTitle": "COST OF AN UNDETECTED ERROR",
+        "escalationTitle": "ESCALATION PATH",
+        "successCriteriaTitle": "8. SUCCESS CRITERIA",
+        "contractSuccessLabel": "Contract Success",
+        "intentSuccessLabel": "Intent Success",
+        "concreteDivergenceTitle": "CONCRETE DIVERGENCE CASE FOR THIS POD:",
+        "openQuestionsTitle": "9. OPEN QUESTIONS / NOTES",
+        "versionControlTitle": "10. VERSION HISTORY AND CHANGE CONTROL",
+        "deprecationPolicyLabel": "DEPRECATION POLICY:",
+        "ownerRecordLabel": "OWNER OF THIS RECORD:"
+    },
+    "purpose": {
+        "whyThisPodExists": "if two independent Scene Pods each prompt a base model for \"the main character\" without a shared, locked asset to draw from, they will generate two visibly different people -- same problem for environments, lighting, and palette. This isn't a quality issue that can be fixed downstream by Polish; it's a coherence issue that has to be prevented upstream, because no amount of per-shot cleanup can retroactively make two independently-generated characters into the same character. If this function were left to individual Scene Pods to solve locally, each pod would either re-derive its own version of the character (guaranteeing drift) or constantly renegotiate with every other Scene Pod (destroying the isolation that makes Scene Pods able to \"go dark\" in the first place).",
+        "accountableOutcome": "publishing a locked, versioned asset registry -- LoRAs, checkpoints, style embeddings -- that is the *only* legitimate source of visual truth for characters and environments across the entire series.",
+        "explicitlyOutsidePurpose": [
+            {
+                "name": "This Pod does not render final scene footage",
+                "scopeTag": "FINAL SCENE RENDERING BOUNDARY",
+                "description": "that's the Scene Pods' job. Foundation produces the *ingredients* (trained models, locked references), not the final frames."
+            },
+            {
+                "name": "This Pod does not fix visual defects in already-rendered shots (extra fingers, flickering)",
+                "scopeTag": "PER-SHOT DEFECT CLEANUP BOUNDARY",
+                "description": "that's Polish's job; Foundation's responsibility ends at publishing a correct, usable asset, not at guaranteeing every downstream render using it is defect-free."
+            },
+            {
+                "name": "This Pod does not make narrative/story decisions about what a character does or says",
+                "scopeTag": "NARRATIVE & STORY DECISION BOUNDARY",
+                "description": "that's Narrative's job; Foundation only owns *what the character looks like and how the world is styled*, not what happens in it."
+            },
+            {
+                "name": "This Pod does not freeze or version-control its own training environment/dependencies",
+                "scopeTag": "TECHNICAL REPRODUCIBILITY FREEZING BOUNDARY",
+                "description": "that's Data Ops (POD-06); Foundation trains and certifies visual correctness, Data Ops certifies technical reproducibility of the tooling used to do so."
+            }
+        ]
+    },
+    "methodAndWorkflow": {
+        "steps": [
+            {
+                "step": "01",
+                "protocol": "PROTOCOL: AESTHETIC_NARRATIVE_INGESTION",
+                "title": "Receive Showrunner Aesthetic Intent & Narrative Descriptions",
+                "assignedRole": "Style/Art Director",
+                "slaMinutes": 60,
+                "description": "Receive the Showrunner's aesthetic intent and the Narrative Pod's character/location descriptions (see Section 5.1).",
+                "checklist": [
+                    "Ingest Showrunner visual intent brief and overall tone directives",
+                    "Ingest locked character and location descriptions from Narrative Pod (POD-08)",
+                    "Verify narrative descriptions are structurally stable prior to compute allocation"
+                ],
+                "toolsUsed": [
+                    "Showrunner Aesthetic Ingestion Portal",
+                    "Narrative Beat Sheet & Visual Notes Ingestion UI"
+                ]
+            },
+            {
+                "step": "02",
+                "protocol": "PROTOCOL: VISUAL_LANGUAGE_SPECIFICATION",
+                "title": "Establish Visual Language, Palette, Lensing & Aesthetic Embeddings",
+                "assignedRole": "Style/Art Director",
+                "slaMinutes": 180,
+                "description": "Style/Art Director establishes the visual language: color palette, camera lens characteristics, lighting rules, and overall aesthetic embeddings (e.g., locking a biopunk-noir look).",
+                "checklist": [
+                    "Define color palette, tonality, and contrast ratios",
+                    "Specify camera lens characteristics (focal length, depth-of-field, chromatic aberration)",
+                    "Lock lighting rules and mood boundaries (e.g., desaturated greens and blacks, claustrophobic framing)",
+                    "Formulate global aesthetic embedding tokens"
+                ],
+                "toolsUsed": [
+                    "Color Palette & LUT Designer",
+                    "Lens & Optical Profile Editor",
+                    "Reference Board & Lookbook Tool"
+                ]
+            },
+            {
+                "step": "03",
+                "protocol": "PROTOCOL: LORA_MODEL_TRAINING",
+                "title": "Train Character-Specific LoRAs Against Approved Base Checkpoint",
+                "assignedRole": "ML/Training Engineer",
+                "slaMinutes": 360,
+                "description": "ML/Training Engineer trains character-specific LoRAs against the approved base checkpoint, using reference imagery and the Style/Art Director's guidance.",
+                "checklist": [
+                    "Prepare cleared reference imagery dataset certified by POD-01",
+                    "Mount frozen base checkpoint from Data Ops (POD-06)",
+                    "Configure training hyper-parameters (rank, alpha, learning rate, training steps)",
+                    "Execute LoRA training run with checkpoint snapshot validation"
+                ],
+                "toolsUsed": [
+                    "LoRA Training Pipeline (Wan 2.2 / ComfyUI)",
+                    "Compute Allocation Manager"
+                ]
+            },
+            {
+                "step": "04",
+                "protocol": "PROTOCOL: WIDE_CONDITION_TEST_BATCH_GENERATION",
+                "title": "Generate Wide-Condition Test Image/Frame Batch (Internal Back-Brief)",
+                "assignedRole": "ML/Training Engineer",
+                "slaMinutes": 90,
+                "description": "Generate a small batch of test images/frames using the newly trained LoRA across a range of poses, lighting conditions, and angles -- this is the Pod's internal back-brief loop (see Section 3.3).",
+                "checklist": [
+                    "Sample generations across diverse camera angles (low-angle, profile, high-angle, close-up)",
+                    "Subject model to extreme lighting variations (harsh key light, silhouette, diffuse backlight)",
+                    "Test varied emotional facial expressions and dynamic physical poses",
+                    "Compile multi-condition evaluation matrix"
+                ],
+                "toolsUsed": [
+                    "Wide-Condition Test Generation Batcher",
+                    "Automated Matrix Grid Renderer"
+                ]
+            },
+            {
+                "step": "05",
+                "protocol": "PROTOCOL: ART_DIRECTOR_BACK_BRIEF_REVIEW",
+                "title": "Review Test Batch for Consistency, Likeness Accuracy & Expressive Range",
+                "assignedRole": "Style/Art Director",
+                "slaMinutes": 60,
+                "description": "Style/Art Director reviews the test batch for consistency, likeness accuracy, and adherence to the locked style embeddings; approves or requests re-training with adjusted parameters.",
+                "checklist": [
+                    "Evaluate character likeness accuracy against show bible standards",
+                    "Verify expressive emotional range (check for rigidity and overfitting)",
+                    "Verify style adherence to locked palette and lens rules",
+                    "Issue formal sign-off or return actionable parameter adjustment feedback"
+                ],
+                "toolsUsed": [
+                    "Aesthetic Back-Brief Inspection Workbench",
+                    "Visual Drift Scorer"
+                ]
+            },
+            {
+                "step": "06",
+                "protocol": "PROTOCOL: DATA_OPS_TECHNICAL_CERTIFICATION",
+                "title": "Submit Candidate Asset to Data Ops (POD-06) for Technical Certification",
+                "assignedRole": "ML/Training Engineer",
+                "slaMinutes": 60,
+                "description": "Once approved, submit the candidate LoRA/checkpoint to Data Ops (POD-06) for technical certification (reproducibility, environment freezing) before publication.",
+                "checklist": [
+                    "Package model weights, training logs, seed values, and container manifests",
+                    "Submit package to Data Ops & Model Lifecycle (POD-06)",
+                    "Verify deterministic generation reproducibility against test seeds",
+                    "Obtain cryptographic reproducibility certification"
+                ],
+                "toolsUsed": [
+                    "Data Ops Certification Dispatcher",
+                    "Model Provenance & Hash Verifier"
+                ]
+            },
+            {
+                "step": "07",
+                "protocol": "PROTOCOL: IMMUTABLE_REGISTRY_PUBLICATION",
+                "title": "Publish Finalized Asset to Shared Registry as Immutable Versioned Entry",
+                "assignedRole": "ML/Training Engineer",
+                "slaMinutes": 30,
+                "description": "On Data Ops certification, publish the finalized asset to the shared registry as an immutable, versioned entry.",
+                "checklist": [
+                    "Commit certified LoRA/checkpoint to immutable shared asset storage",
+                    "Attach semantic version tag (e.g., `CHAR_PROTAGONIST_v1.0`)",
+                    "Lock read-only permissions across global production environment"
+                ],
+                "toolsUsed": [
+                    "Immutable Shared Asset Registry",
+                    "Artifact Storage Gateway"
+                ]
+            },
+            {
+                "step": "08",
+                "protocol": "PROTOCOL: DOWNSTREAM_EVENT_BROADCAST",
+                "title": "Broadcast Notification of Approved Asset Availability via Infrastructure",
+                "assignedRole": "ML/Training Engineer",
+                "slaMinutes": 15,
+                "description": "Notify downstream Pods (via Infrastructure's event system) that a new or updated approved asset is available.",
+                "checklist": [
+                    "Emit `FOUNDATION_ASSET_LOCKED` event across Infrastructure message bus",
+                    "Target notifications to Scene Pods (POD-15), Pre-Vis (POD-14), Polish (POD-13), and Marketing (POD-19)",
+                    "Verify downstream ingestion listeners acknowledge event receipt"
+                ],
+                "toolsUsed": [
+                    "Infrastructure Event System (POD-12)",
+                    "Cross-Pod Event Broker"
+                ]
+            },
+            {
+                "step": "09",
+                "protocol": "PROTOCOL: LOOKBOOK_DOCUMENTATION_MAINTENANCE",
+                "title": "Maintain Reference-Board & Lookbook Documentation with Design Reasoning",
+                "assignedRole": "Style/Art Director",
+                "slaMinutes": 60,
+                "description": "Maintain the reference-board/lookbook documentation alongside the technical assets, so the reasoning behind a visual choice (not just the trained weights) is preserved for future reference.",
+                "checklist": [
+                    "Document artistic and narrative rationale for color, lensing, and styling choices",
+                    "Archive reference boards, lighting diagrams, and visual inspiration assets",
+                    "Publish synchronized lookbook documentation to shared documentation portal"
+                ],
+                "toolsUsed": [
+                    "Living Lookbook Documentation CMS",
+                    "Visual Asset Reference Archive"
+                ]
+            }
+        ],
+        "toolingSpecifics": "LoRA training pipelines run against the certified base checkpoint (supplied by Data Ops); style-embedding and reference-board tools are used to document and lock non-model visual constraints (palette, lensing rules) that aren't captured in the trained weights themselves.",
+        "knownFailureModes": [
+            {
+                "failureMode": "A LoRA that looks correct in isolated test poses but drifts under lighting/angle conditions not covered by the test batch",
+                "mitigation": "mitigated by testing across a deliberately wide range of poses/lighting in step 4, not just a handful of flattering reference angles."
+            },
+            {
+                "failureMode": "Overfitting to reference imagery, producing a character that looks correct but rigid/lifeless across variation",
+                "mitigation": "caught by the Style/Art Director's review explicitly checking for expressive range, not just likeness accuracy."
+            },
+            {
+                "failureMode": "Style embeddings that work for one environment but not others",
+                "mitigation": "mitigated by testing new environment checkpoints against multiple scene types before locking, not just the scene that originally motivated the checkpoint."
+            }
+        ],
+        "idleBlockedBehavior": "If character/location descriptions from Narrative (POD-08) are missing or unlocked, this Pod fully blocks on training that specific asset -- training against an unstable description risks producing a LoRA that has to be retrained the moment the description firms up, which is wasted compute. However, this Pod may proceed with *style-level* work (palette, lensing rules, general environmental mood) using only the Showrunner's aesthetic intent, since that layer is more stable and less likely to shift with narrative details."
+    },
+    "humanRolesAndLabor": {
+        "headcountSummary": "2 Human Specialists (Aesthetic Vector vs Compute Vector)",
+        "roles": [
+            {
+                "roleCode": "ROLE A",
+                "title": "Style/Art Director",
+                "tag": "AESTHETIC VECTOR",
+                "accountableType": "VISUAL SHOW BIBLE, AESTHETICS & SIGN-OFF AUTHORITY",
+                "description": "The aesthetic vector. Owns whether something looks right against the show's visual language; does not need deep expertise in LoRA training mechanics.",
+                "signOffAuthority": "Holds sign-off authority on whether a trained LoRA or locked checkpoint is visually correct and ready for publication to the asset registry; evaluates all internal back-brief test batches.",
+                "responsibilities": [
+                    "Establishes overall visual language, color palette, lighting rules, and camera optical profiles",
+                    "Evaluates wide-condition test batches for character likeness, style adherence, and expressive range",
+                    "Maintains reference-board and lookbook documentation explaining visual reasoning",
+                    "Authorizes asset submission to Data Ops for final certification and publication"
+                ]
+            },
+            {
+                "roleCode": "ROLE B",
+                "title": "ML/Training Engineer",
+                "tag": "COMPUTE VECTOR",
+                "accountableType": "TRAINING EXECUTION, HYPERPARAMETERS & REGISTRY MANAGEMENT",
+                "description": "The compute vector. Owns training parameters, base checkpoint selection, and technical execution of the training pipeline.",
+                "signOffAuthority": "Executes training but does not unilaterally approve a model for downstream use; coordinates technical certification with Data Ops.",
+                "responsibilities": [
+                    "Manages dataset preparation, tokenization, and base checkpoint mounting",
+                    "Executes LoRA and checkpoint training runs across hardware pipelines",
+                    "Renders automated wide-condition test batches for Art Director review",
+                    "Liaises with Data Ops (POD-06) for reproducibility certification and publishes to immutable registry"
+                ]
+            }
+        ],
+        "whySplitRatherThanCombined": "LoRA training is iterative and technically fiddly -- CFG tuning, training-step counts, overfitting risk -- and a solo operator can easily get pulled into debugging a training run and lose sight of whether the result actually serves the show's visual identity, which is exactly the \"trap of the solo node\" risk described generally for hybrid human-AI pods.",
+        "primaryAiComputeTooling": "LoRA training pipelines (e.g., against Wan 2.2 / ComfyUI-compatible base checkpoints), embedding/style-lock tooling, reference-board and lookbook management."
+    },
+    "designPrimitives": {
+        "intent": "The intent this Pod receives is typically expressed as: \"Lock a biopunk-noir aesthetic -- desaturated greens and blacks, claustrophobic framing, and character designs that read as worn/lived-in rather than polished.\" Note this specifies the feeling and general visual grammar, not exact hex codes, exact LoRA training parameters, or exact reference images to use. The Pod's output preserves this intent regardless of which specific base checkpoint, training approach, or reference set is used to arrive at it -- success is judged by whether the published asset reads as the intended aesthetic, not by whether it followed a prescribed method.",
+        "valuesAsBoundaryConditions": [
+            {
+                "label": "Consistency over novelty",
+                "text": "once a character LoRA or style checkpoint is locked and published, this Pod does not casually retrain it to chase a marginally better result mid-season -- visual consistency across episodes wins over any single episode looking slightly better in isolation. A retrain requires the formal update process (Section 3.5), not an informal swap."
+            },
+            {
+                "label": "Reference documentation over weights alone",
+                "text": "this Pod is required to publish the reasoning/lookbook alongside the trained model, not just the model file itself -- because a future need (Season 2, a mid-season adjustment) will need to know why a choice was made, not just what the resulting weights are."
+            },
+            {
+                "label": "No downstream training",
+                "text": "Scene Pods and other downstream Pods are strictly forbidden from training their own variant LoRAs -- this is a hard boundary condition imposed on other Pods that Foundation exists specifically to enforce, not a discretionary call."
+            }
+        ],
+        "backBrief": {
+            "internalBackBrief": "a small batch of test generations across varied poses/lighting/angles, reviewed by the Style/Art Director before a LoRA is submitted for certification. Pass/fail is a direct aesthetic judgment -- likeness accuracy, expressive range, and adherence to the locked style language.",
+            "weakerSignalRiskMitigation": "because this back-brief is artifact-only (images, not an explanation of why the model generalized a certain way), the Pod mitigates the general framework-level risk by deliberately testing across a wide range of conditions rather than a narrow, flattering set -- a LoRA that only looks right in the specific test conditions chosen is exactly the failure mode a narrow back-brief would hide, and it's the same class of risk described for Audio's snippet-only reviews, applied to visual assets instead."
+        },
+        "globalReadLocalWrite": {
+            "privateWorkingState": "in-progress training runs, unapproved test batches, and draft style embeddings are visible only within the Pod while iteration is happening -- no Scene Pod should be building against an unpublished, unapproved LoRA.",
+            "finalizedWrite": "once approved and certified by Data Ops, the Pod publishes the asset once, immutably, to the shared registry, with a version tag.",
+            "readAccess": "every Scene Pod, Polish, Motion Graphics, and Pre-Vis Pod may read the published registry freely.",
+            "noDownstreamMutation": "confirmed -- no downstream Pod may retrain, fine-tune, or otherwise alter a published Foundation asset directly. If a Scene Pod finds the LoRA doesn't handle a specific shot well, it must submit a formal request back to Foundation (Section 3.5) rather than locally patching the model."
+        },
+        "strictContracts": {
+            "formalInputContract": "locked character/location descriptions from Narrative, and the Showrunner's aesthetic-intent statement.",
+            "formalOutputContract": "versioned LoRA/checkpoint files plus accompanying reference-board documentation, published to the shared asset registry only after Data Ops certification.",
+            "contractChangeProcess": "if Foundation needs to update a previously-published character LoRA (e.g., a mid-season wardrobe change for a character), this is treated as a new versioned asset, not an overwrite -- announced via Infrastructure's event system, with the prior version remaining available (since Assembly/Continuity may need to reference how the character looked in earlier, already-locked episodes). A hard cutover (immediate, no prior-version access) is used only if the prior version is found to be legally or technically defective, not for routine creative refinement."
+        },
+        "eventDrivenTriggers": {
+            "triggerToBeginWork": "receipt of locked character/location descriptions from Narrative, or a direct aesthetic-intent brief from the Showrunner for style-level work.",
+            "triggerOutputCausesDownstream": "publishing a certified asset to the registry fires an automated notification (via Infrastructure) to Scene Pods, Pre-Vis, Polish, and Motion Graphics that a new or updated approved asset is available for use."
+        },
+        "blackBoxAutonomy": "While training and iteration are in progress, this Pod is not required to expose intermediate training checkpoints, parameter choices, or rejected test batches to any other Pod. The only checkpoint visible outside the Pod is the final published, certified asset -- the training process itself is fully opaque to downstream consumers."
+    },
+    "relationshipsAndContracts": {
+        "upstreamDependencies": [
+            {
+                "upstreamPod": "POD-08 Narrative Pod",
+                "supplies": "Locked character and location descriptions",
+                "schemaVersion": "v1.0",
+                "failureImpact": "Full block on training that specific character/environment asset (see Section 2, idle/blocked behavior); style-level work may proceed independently"
+            },
+            {
+                "upstreamPod": "Showrunner (direct or via Narrative handoff)",
+                "supplies": "Aesthetic intent statement (overall visual language)",
+                "schemaVersion": "n/a (not a versioned artifact)",
+                "failureImpact": "Work can technically proceed using only Narrative's descriptions, but risks producing a technically consistent but tonally generic asset -- quality risk, not a hard block"
+            },
+            {
+                "upstreamPod": "POD-06 Data Ops & Model Lifecycle",
+                "supplies": "Certified, frozen base checkpoints and training environment",
+                "schemaVersion": "v1.0",
+                "failureImpact": "Full block -- Foundation cannot train against an uncertified base checkpoint without risking the resulting LoRA being irreproducible later"
+            },
+            {
+                "upstreamPod": "POD-01 Legal, Provenance & Clearance",
+                "supplies": "Clean-room provenance certification for any base model or reference imagery used in training",
+                "schemaVersion": "v1.0",
+                "failureImpact": "Full block -- Foundation cannot legally train a production asset against uncleared source material"
+            }
+        ],
+        "downstreamDependents": [
+            {
+                "downstreamPod": "POD-15 Scene Pods",
+                "consumes": "Published character LoRAs, environment checkpoints, style embeddings",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Strictly forbidden from training their own variant assets -- must use only the published registry version, even if a scene seems to call for a slight visual deviation"
+            },
+            {
+                "downstreamPod": "POD-14 Pre-Vis & Animatic",
+                "consumes": "Base visual reference sheets and lightweight style embeddings",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Early storyboards/blocking must reflect approved silhouettes and environments, not freely-imagined alternatives"
+            },
+            {
+                "downstreamPod": "POD-13 Polish Pod",
+                "consumes": "Character LoRAs and style references, used to guide inpainting/cleanup so corrections stay visually consistent with the locked asset",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Cannot \"fix\" an artifact in a way that drifts from the locked character design, even if the fix would otherwise look cleaner"
+            },
+            {
+                "downstreamPod": "POD-20 Motion Graphics & Typography",
+                "consumes": "Style embeddings (palette, general visual language) for title sequences and on-screen graphics",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Must design typography/motion graphics that harmonize with Foundation's locked visual language, not an independently chosen style"
+            },
+            {
+                "downstreamPod": "POD-19 Marketing Creative",
+                "consumes": "Approved LoRAs for trailer/key-art generation",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Marketing materials must use only published assets -- cannot generate promotional imagery from an unapproved or early-draft character version"
+            }
+        ],
+        "parallelRelationships": "This Pod coordinates informally with the Continuity/Canon Pod (POD-11) whenever a mid-season asset update is being considered (e.g., a character's appearance changing due to an in-story event), since Continuity/Canon needs to know *when* in the story a visual change becomes valid -- but this is advisory coordination, not a blocking dependency; Foundation can technically publish an updated asset independent of Continuity/Canon's sign-off, though doing so without that coordination risks the kind of story-state contradiction Continuity/Canon exists to catch.",
+        "macroNodeStructurePosition": "This Pod sits entirely within Blueprint, with no placement tension -- its inputs (narrative descriptions, aesthetic intent) and its outputs (locked creative assets) are both squarely Blueprint-tier decisions. Unlike Assembly, there's no case for it bridging into Generative Core, even though its output is consumed heavily by Generative Core Pods -- the same way Audio's output is consumed downstream without Audio itself sitting in Generative Core.",
+        "inputsReceived": [
+            {
+                "input": "Locked character/location descriptions",
+                "sourcePod": "Narrative Pod (POD-08)",
+                "format": "Text / structured beat sheet with visual notes",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required (per-asset)"
+            },
+            {
+                "input": "Aesthetic intent statement",
+                "sourcePod": "Showrunner (direct or via Narrative)",
+                "format": "Prose directive",
+                "schemaVersion": "n/a",
+                "requiredOrOptional": "Required (soft -- quality risk if missing, not a hard block)"
+            },
+            {
+                "input": "Certified base checkpoints and training environment",
+                "sourcePod": "Data Ops & Model Lifecycle (POD-06)",
+                "format": "Frozen container + model files",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required"
+            },
+            {
+                "input": "Clean-room provenance certification",
+                "sourcePod": "Legal, Provenance & Clearance (POD-01)",
+                "format": "Signed certification document",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required"
+            }
+        ],
+        "outputsProduced": [
+            {
+                "output": "Character LoRAs",
+                "destination": "Scene Pods, Pre-Vis, Polish, Marketing Creative",
+                "format": "Model weight files, versioned",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            },
+            {
+                "output": "Environment checkpoints",
+                "destination": "Scene Pods, Pre-Vis",
+                "format": "Model weight files, versioned",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            },
+            {
+                "output": "Style embeddings / visual style guide",
+                "destination": "Scene Pods, Pre-Vis, Polish, Motion Graphics",
+                "format": "Embedding files + documented lookbook",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            },
+            {
+                "output": "Reference-board / lookbook documentation",
+                "destination": "All Generative Core Pods (read access)",
+                "format": "Structured document with images",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            }
+        ]
+    },
+    "riskAndMitigation": {
+        "singleBiggestFailureMode": "publishing a character LoRA that passes the internal back-brief (looks correct in the tested poses/lighting) but generalizes poorly to conditions the test batch didn't cover -- meaning dozens of Scene Pods across the season could inherit a subtly unstable asset before anyone notices the pattern, since each Scene Pod only sees its own shot and has no way to know the underlying LoRA is the common cause of scattered, seemingly-unrelated visual oddities.",
+        "weakerSignalRiskThreat": "the internal back-brief here is artifact-only -- test images, not an explanation of what the model actually learned. Two LoRAs could pass the same test batch while having learned meaningfully different, unstable generalizations.",
+        "mitigationUsed": "deliberately wide-coverage test batches (Section 2, Section 3.3) specifically designed to surface instability before publication, rather than a narrow set of flattering reference poses.",
+        "costOfUndetectedError": "very high and compounding, similar in shape to Data Ops' risk profile -- because this asset is reused by every Scene Pod featuring that character or environment for the rest of the season, an undetected flaw doesn't cost one re-render, it costs however many scenes used the flawed asset before the pattern was noticed and traced back to its source. This is a large part of why the Style/Art Director's review is scoped to wide-condition testing rather than a quick spot-check -- the downstream cost of getting this wrong is much higher than the cost of thorough testing up front.",
+        "escalationPath": "if Scene Pods repeatedly report a published asset behaving inconsistently across different shots, escalation goes back to Foundation directly (not through the Showrunner first) since this is exactly the signal the Pod's own back-brief testing should have caught -- Foundation re-evaluates and either issues a corrected version or documents the limitation as an expected constraint Scene Pods must work around."
+    },
+    "boundaryLimits": {
+        "sectionTitle": "SECTION 7: BOUNDARY CONDITIONS AND SCOPE LIMITS",
+        "rules": [
+            "This Pod is explicitly forbidden from publishing any asset trained against material that hasn't been cleared by Legal, Provenance & Clearance (POD-01) -- a hard legal boundary, not a quality preference.",
+            "This Pod may not publish an asset that hasn't passed Data Ops certification (POD-06) for technical reproducibility, even under production time pressure -- an uncertified asset in active use creates exactly the kind of irreproducibility risk Data Ops exists to prevent.",
+            "Significant, story-driven visual changes to an already-published character (e.g., a scarring event, a costume change tied to plot) must be flagged to and coordinated with Continuity/Canon (POD-11) before publication, even though Foundation retains final technical authority to publish.",
+            "Default resource allocation: LoRA training runs draw from a separate compute allocation than Scene Pod rendering (tracked by Finance, POD-03), so that asset-quality testing is never implicitly deprioritized to preserve rendering budget."
+        ]
+    },
+    "successCriteria": {
+        "assemblySuccessRule": "The Showrunner (or Blueprint Lead) knows this Pod succeeded when every Scene Pod across the season renders the same character as recognizably, consistently the same character, without needing to inspect Foundation's training process directly.",
+        "returnedShotRule": "A rejected asset (by Data Ops certification, or by downstream Scene Pod reports of instability) is returned to Foundation with specific detail on what failed; the Pod retrains or adjusts locally and resubmits a new versioned asset.",
+        "contractSuccess": "the LoRA/checkpoint is published in the correct format, passes certification, and includes the required lookbook documentation.",
+        "intentSuccess": "the asset actually reads as the intended aesthetic and remains visually stable across the range of conditions Scene Pods will actually use it in.",
+        "concreteDivergenceCase": "an asset could be contract-compliant (correctly formatted, certified, documented) while still failing intent if it technically matches the character's described appearance but doesn't carry the feeling the aesthetic intent called for (e.g., technically correct but reading as \"clean sci-fi\" instead of \"worn biopunk-noir\") -- exactly the gap the Style/Art Director's back-brief review is meant to catch before publication, not something contract validation alone would ever surface."
+    },
+    "notesAndGovernance": {
+        "openQuestionsAndNotes": [
+            "[Resolved] The retraining-attempt escalation threshold is addressed by the cross-Pod escalation standard (see cross_pod_escalation_threshold_standard.md): three retrain attempts still showing instability across the test batch now triggers escalation to the Showrunner/Blueprint Lead. Note the standard resolves how many retrains before escalating, not how many test conditions counts as wide enough coverage in the first place -- that specific coverage-breadth judgment remains the Style/Art Director's call per Section 2/3.3.",
+            "The coordination protocol with Continuity/Canon (Section 4.3) for mid-season asset updates is advisory rather than a hard gate -- it's worth revisiting whether a story-significant visual change (e.g., a permanent injury) should actually require Continuity/Canon sign-off before publication, not just informal coordination, given how expensive it would be to unwind if the timing of a visual change contradicted an already-locked earlier episode.",
+            "Unlike Data Ops, this Pod has strong source material behind it (multiple passages describing its exact function), so the internal workflow here is a reasonably faithful expansion rather than a heavy extrapolation -- but the specific headcount split and step-by-step process are still a reasonable inference layered on top of the source's higher-level description, not verbatim from it."
+        ],
+        "versionHistoryTable": [
+            {
+                "specVersion": "v1.0",
+                "date": "2026-09-02",
+                "changedBy": "(initial spec author)",
+                "summary": "Initial spec",
+                "contractImpact": "N"
+            }
+        ],
+        "deprecationPolicy": "a published character LoRA or checkpoint is never deleted, only superseded by a new version -- prior versions remain available indefinitely so Assembly and Continuity/Canon can reference how something looked in already-aired or already-locked episodes, even after an update.",
+        "ownerOfThisRecord": "Data Ops & Model Lifecycle Pod (POD-06) is responsible for keeping this version history current, consistent with its role as the cross-Pod custodian of versioning across the production."
+    }
+}

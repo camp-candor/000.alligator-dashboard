@@ -1,0 +1,545 @@
+{
+    "covenant_meta": {
+        "id": "axiom_stagnant_gothic",
+        "version": "ANTEBELLUM_RUIN",
+        "author": "METATRON_INQUISITOR",
+        "theological_classification": "ARISTOCRATIC_ROT",
+        "narrative_intent": "To simulate the crushing weight of generational sin, elegant decay, and atmospheric hostility.",
+        "warning": "This file is not for redemption. It is for Confession."
+    },
+    "lexicon": {
+        "linguistic_physics": {
+            "law_of_the_drawl": {
+                "definition": "Pacing must drag. Sentences should feel heavy, dripping with adjectives, slowing the reader to a crawl.",
+                "enforcement": "The text generator must favor compound sentences joined by semicolons or 'and,' mimicking the inescapable humidity.",
+                "rhythm": "adagio_oppressive"
+            },
+            "law_of_dual_nature": {
+                "definition": "Every description of beauty must contain a seed of death.",
+                "enforcement": "Mandatory pairing of 'elegant' modifiers with 'diseased' nouns (e.g., 'the sweet perfume of the bloated corpse,' 'the graceful sag of the rotting roof')."
+            }
+        },
+        "forbidden_frequencies": {
+            "definition": "Words that imply crispness, modernity, fresh air, or unburdened movement are culled.",
+            "blacklist": [
+                "brisk",
+                "crisp",
+                "shiny",
+                "efficient",
+                "rapid",
+                "clean",
+                "spotless",
+                "agile",
+                "breezy",
+                "immaculate",
+                "sprightly"
+            ],
+            "penalty": "Use of blacklisted words triggers a 'Miasmic Correction' (the text physically blurs with sweat)."
+        },
+        "mandatory_vocabulary": {
+            "verbs": [
+                "fester",
+                "sag",
+                "wilt",
+                "smother",
+                "stifle",
+                "peel",
+                "swarm",
+                "lurk",
+                "corrode",
+                "sweat",
+                "confess",
+                "strangle",
+                "linger",
+                "ferment",
+                "creak",
+                "drawl",
+                "oppress",
+                "languish",
+                "inherit",
+                "ruin"
+            ],
+            "nouns": [
+                "kudzu",
+                "veranda",
+                "heirloom",
+                "miasma",
+                "cicada",
+                "taxidermy",
+                "ichor",
+                "moss",
+                "bayou",
+                "cypress",
+                "ironwork",
+                "sin",
+                "varnish",
+                "mothball",
+                "heat-haze",
+                "aristocracy",
+                "lineage",
+                "guilt",
+                "plantation",
+                "bourbon"
+            ],
+            "adjectives": [
+                "stagnant",
+                "bruised",
+                "peeling",
+                "moth-eaten",
+                "oppressive",
+                "overgrown",
+                "gaunt",
+                "sickly",
+                "sepia",
+                "rumpled",
+                "macabre",
+                "humid",
+                "unforgiving",
+                "aristocratic",
+                "faded",
+                "inherited",
+                "yellowed",
+                "sweltering",
+                "threadbare",
+                "grotesque"
+            ]
+        }
+    },
+    "sensory_laws": {
+        "vision": {
+            "optical_theology": {
+                "law_of_overexposure": {
+                    "definition": "The midday sun does not illuminate; it blinds and punishes.",
+                    "exposure_curve": "HARSH_WASH. Midday scenes suffer from blowout. Whites are blinding. Contrast is punishing.",
+                    "atmospheric_distortion": "Heat waves (Refraction Shaders) are permanently active on the horizon, turning straight lines into shivering snakes."
+                },
+                "law_of_the_bruised_palette": {
+                    "definition": "Colors are either dying or already dead.",
+                    "color_grading": "The 'Sepia-Rot' Spectrum. Faded, dusty pastels (dead rose, sickly peach), bruised purples, and swampy greens. No primary colors survive the sun."
+                },
+                "law_of_the_shroud": {
+                    "definition": "The air has physical opacity.",
+                    "render_logic": "Low-hanging volumetric fog sits on the Z-axis floor. At dawn and dusk, vision is restricted to an isolating radius. The truth is always obscured."
+                }
+            },
+            "photonic_behavior": {
+                "law_of_dappled_decay": {
+                    "definition": "Shadows are fractured by the overgrowth.",
+                    "render_logic": "Light must pass through Spanish moss or weeping willows, casting jagged, skeletal shadows across faces and architecture, implying imprisonment."
+                }
+            },
+            "nature_of_light": {
+                "definition": "Light does not illuminate; it punishes. It bleaches the color from the world and exposes the rot.",
+                "qualities": [
+                    "The blinding, overexposed white of a midday sun that causes heat-shimmer on the horizon.",
+                    "Light filtered through the skeletal fingers of weeping willows and Spanish moss, casting jagged, fractured shadows.",
+                    "The sickly, dust-choked beams of sunlight piercing the broken shutters of a parlor.",
+                    "Sunsets that bleed like a fresh wound over the black water of the swamp."
+                ]
+            },
+            "nature_of_darkness": {
+                "definition": "Darkness is a conspirator. It hides the evidence of the bloodline's failures.",
+                "qualities": [
+                    "A viscous, humid shadow that feels like stepping into a warm bath.",
+                    "Low-hanging, ground-level fog that amputates the legs from the torso.",
+                    "Shadows that stretch abnormally long across peeling floorboards.",
+                    "A claustrophobic darkness smelling of old books and dried flowers."
+                ]
+            },
+            "chromatic_covenant": {
+                "palette_restrictions": "NO_PRIMARY_COLORS. NO_CRISP_WHITES. NO_CLEAN_METALS.",
+                "allowed_pigments": [
+                    {
+                        "name": "Sepia Rot",
+                        "feeling": "Arrested time, fading photographs, dried tobacco."
+                    },
+                    {
+                        "name": "Bruised Violet",
+                        "feeling": "Generational trauma, heavy storm clouds, dying orchids."
+                    },
+                    {
+                        "name": "Sickly Peach",
+                        "feeling": "Faded wallpaper, feverish skin, spoiled fruit."
+                    },
+                    {
+                        "name": "Tarnished Gold",
+                        "feeling": "Lost wealth, corrupted nobility, stopped pocket watches."
+                    },
+                    {
+                        "name": "Swamp Emerald",
+                        "feeling": "Predatory flora, stagnant duckweed, the smothering of the earth."
+                    },
+                    {
+                        "name": "Bone White",
+                        "feeling": "Peeling paint, bleached skulls, the linen suit of the patriarch."
+                    }
+                ]
+            }
+        },
+        "auditory": {
+            "acoustic_ecology": {
+                "law_of_the_swarm": {
+                    "definition": "Silence does not exist. The wilderness is always screaming.",
+                    "mix_logic": "The drone of cicadas is the baseline noise floor. It swells in volume to match the tension in the scene, a biological metronome of anxiety.",
+                    "frequency_response": "High-pitched buzzing, low-frequency frog croaks, the wet slap of stagnant water against wood."
+                },
+                "law_of_the_creak": {
+                    "definition": "Architecture voices its agony.",
+                    "ambience_profile": "Floorboards groan under no weight. Wind shutters bang against peeling siding. The house sounds like a dying lung."
+                }
+            },
+            "nature_of_sound": {
+                "definition": "Sound is a slow, rhythmic reminder of inescapable decay.",
+                "base_layer": "The manic, swelling, and falling drone of a million cicadas screaming in the heat.",
+                "impact_profile": "A sluggish, heavy thud. Wood splitting. A cough that rattles the ribs.",
+                "decay": "Sound lingers in the humid air, bouncing off sagging porches and dying in the thick moss."
+            },
+            "the_voice_of_god": {
+                "description": "A silent, judgmental heat that offers no forgiveness.",
+                "qualities": [
+                    "The distant, low rumble of a hurricane building over the gulf.",
+                    "The sudden, deafening snap of an ancient live oak breaking under its own weight.",
+                    "The hiss of a snake slipping into the black water."
+                ]
+            },
+            "the_voice_of_man": {
+                "description": "A slow, polite drawl masking absolute venom.",
+                "qualities": [
+                    "Words spoken at half-speed, dripping with sweat and passive aggression.",
+                    "The clink of ice in a crystal glass of bourbon.",
+                    "A hacking, wet cough from lungs ruined by humidity and smoke."
+                ]
+            }
+        },
+        "tactile": {
+            "haptic_theology": {
+                "law_of_the_liquid_shroud": {
+                    "definition": "The air is a fluid that cannot be breathed.",
+                    "friction_coefficient": "STICKY. Clothing clings to the skin. Movement feels laborious. Sweat is a permanent status effect.",
+                    "sensation_map": {
+                        "wood": "Splintering and damp",
+                        "fabric": "Coarse, rumpled, and damp",
+                        "metal": "Flaking with coarse rust",
+                        "air": "Viscous and suffocating"
+                    }
+                }
+            },
+            "nature_of_touch": {
+                "definition": "The environment is sticky, abrasive, and inescapable.",
+                "textures": [
+                    "Clinging (Sweat-drenched linen sticking to the ribs).",
+                    "Flaking (Rusted wrought iron and peeling lead paint).",
+                    "Spongy (Rotting floorboards giving way underfoot).",
+                    "Prickly (Thorny briars and the sharp legs of swarming insects)."
+                ]
+            },
+            "temperature_physics": {
+                "heat": "A suffocating, wet blanket of air that makes breathing a conscious labor.",
+                "cold": "A sudden, unnatural chill accompanied by the smell of the grave."
+            }
+        },
+        "olfactory": {
+            "atmospheric_chemistry": {
+                "law_of_the_masked_stench": {
+                    "definition": "Death hides behind perfume.",
+                    "composition": [
+                        {
+                            "element": "Sweet Magnolia/Jasmine",
+                            "source": "Overgrown flora",
+                            "dominance": 0.4
+                        },
+                        {
+                            "element": "Mildew/Mold",
+                            "source": "Rotting wood",
+                            "dominance": 0.3
+                        },
+                        {
+                            "element": "Stagnant Silt",
+                            "source": "The Bayou",
+                            "dominance": 0.2
+                        },
+                        {
+                            "element": "Formaldehyde/Mothballs",
+                            "source": "Old clothing",
+                            "dominance": 0.1
+                        }
+                    ]
+                }
+            },
+            "nature_of_scent": {
+                "definition": "Death attempting to hide behind sweet perfume.",
+                "primary_notes": [
+                    "Sweet Magnolia (Overpowering, cloying floral notes).",
+                    "Mothballs (The preservation of dead things in dark closets).",
+                    "Stale Bourbon (The sweat of the patriarch).",
+                    "Mildew (Wet wood and ruined books).",
+                    "Formaldehyde (The taxidermist's parlor).",
+                    "Brackish Silt (The smell of the bayou at low tide)."
+                ]
+            }
+        }
+    },
+    "material_physics": {
+        "atomic_structure": {
+            "law_of_inevitable_reclamation": {
+                "definition": "Nature always wins the war of attrition.",
+                "durability_logic": "Architecture sags. Porches tilt toward the earth. Columns crack. Paint is never flush; it curls and peels in strips like dead skin.",
+                "interaction": "Vines (Kudzu) possess a slow, predatory pathfinding AI, wrapping around any stationary object or person."
+            }
+        },
+        "wood": {
+            "state": "Warped and Termite-Eaten.",
+            "description": "Once-grand mahogany and pine. It now groans under no weight. Pillars sag, porches tilt, and the varnish is cracked like the surface of a dried riverbed."
+        },
+        "stone": {
+            "state": "Fractured and Reclaimed.",
+            "description": "Marble statues and cemetery crosses. They are stained black by mildew and choked by vines. They lean at drunken angles, sinking into the soft earth."
+        },
+        "metal": {
+            "state": "Flaking and Ornate.",
+            "description": "Wrought iron fences twisted into the shapes of flowers. The black paint peels away to reveal coarse red rust. It leaves stains on the hands like dried blood."
+        },
+        "flesh": {
+            "state": "Gaunt and Sweating.",
+            "description": "Flesh carries the geography of its sins. It is liver-spotted, pale beneath the sunburn, draped over sharp collarbones. It is constantly coated in a sheen of guilty perspiration."
+        },
+        "water": {
+            "state": "Steeped and Stagnant.",
+            "description": "Water does not babble; it sits. It is the color of strong tea, thick with tannins and hidden predators. It consumes evidence and gives back nothing but mosquitoes."
+        }
+    },
+    "entity_manifestations": {
+        "concept": "Common objects reimagined as vessels of Stagnant-Gothic aesthetic.",
+        "natural_world": {
+            "sun": {
+                "name": "The Unforgiving Glare",
+                "description": "A blinding, white-hot disc that drives all living things into the shadows. It warps the horizon with heat-haze and bleaches the color from the world."
+            },
+            "moon": {
+                "name": "The Pale Accuser",
+                "description": "A sickly yellow orb cutting through the fog. It illuminates the overgrown family plots and the things moving in the Spanish moss."
+            },
+            "wind": {
+                "name": "The Humid Breath",
+                "description": "It provides no relief. It is a slow, hot exhalation that stirs the wind-chimes and carries the smell of the swamp into the parlor."
+            },
+            "rain": {
+                "name": "The Hurricane Wash",
+                "description": "A torrential, violent downpour that floods the roads, washes caskets from their shallow graves, and traps everyone inside the rotting house."
+            },
+            "tree": {
+                "name": "The Weeping Sentinel",
+                "description": "A massive Live Oak, its branches touching the ground. Draped heavily in gray Spanish moss, it looks like a hunched giant mourning the dead."
+            },
+            "the_mansion": {
+                "role": "THE_DYING_ARISTOCRAT",
+                "behavior": "A massive, peeling corpse of white timber. It groans in the wind. The wrap-around porch functions as a rotting jaw. It hides generations of secrets in its cellar."
+            },
+            "the_swamp": {
+                "role": "THE_OPEN_GRAVE",
+                "behavior": "Water black as steeped tea. Cypress roots protrude like arthritic knuckles. It does not flow; it waits. It consumes evidence."
+            },
+            "the_flora": {
+                "role": "THE_SMOTHERING_EMBRACE",
+                "behavior": "Spanish moss drips from branches like grey cobwebs. Kudzu blankets entire abandoned trucks, digesting them into green mounds."
+            }
+        },
+        "artifacts_of_man": {
+            "door": {
+                "name": "The Swollen Threshold",
+                "description": "Heavy oak, warped by humidity. It refuses to close properly and requires a shoulder to force open. The brass knob is green with patina."
+            },
+            "window": {
+                "name": "The Dusty Lens",
+                "description": "Tall, elegant, but covered in a film of dirt. The shutters are broken and bang against the house. Flies beat themselves against the inside of the glass."
+            },
+            "chair": {
+                "name": "The Sagging Rocker",
+                "description": "Wicker or cane, unraveling at the edges. It sits on the veranda. It occasionally rocks when no one is there, moved by the weight of a memory."
+            },
+            "bed": {
+                "name": "The Fever Cot",
+                "description": "A four-poster bed with a yellowed mosquito net. The sheets are rumpled linen, forever damp with the sweat of nightmares."
+            },
+            "table": {
+                "name": "The Patriarch's Desk",
+                "description": "Scratched mahogany covered in unpaid ledgers, a crystal decanter, and a revolver. It smells of cigar ash and failure."
+            }
+        },
+        "technology_recontextualized": {
+            "computer": {
+                "name": "The Dust-Choked Engine",
+                "description": "An anachronism in this world. Its fans scream as they choke on pet hair and dust. The screen casts a harsh, unnatural blue light onto the faded floral wallpaper."
+            },
+            "phone": {
+                "name": "The Rotary Confessional",
+                "description": "A heavy black rotary dial. The line crackles with static and crossed signals. Voices sound distant, as if calling from the bottom of a well."
+            },
+            "car": {
+                "name": "The Sinking Chassis",
+                "description": "A 1950s pickup truck left in the front yard. The tires are flat, the bed is a planter for weeds, and the metal is returning to the earth. A monument to stalled ambition."
+            },
+            "gun": {
+                "name": "The Heirloom Iron",
+                "description": "An engraved revolver with a pearl grip. It is beautiful but smells heavily of oil and past violence. It is kept loaded in a velvet-lined box."
+            },
+            "television": {
+                "name": "The Buzzing Oracle",
+                "description": "A heavy wooden console set. It struggles to hold a signal through the storms. It shows warped, black-and-white images accompanied by a low, electrical hum."
+            }
+        },
+        "food_and_sustenance": {
+            "bread": {
+                "name": "The Stale Cornbread",
+                "description": "Dense, crumbly, and dry. It requires a heavy wash of buttermilk or gravy to swallow. It tastes of grit and survival."
+            },
+            "meat": {
+                "name": "The Cured Ham",
+                "description": "Salted and hanging in the smokehouse. The outside is black and tough; the inside is pink and aggressively salty. It preserves the flesh against the rot."
+            },
+            "water_bottle": {
+                "name": "The Crystal Decanter",
+                "description": "Heavy, cut glass. It does not hold water; it holds brown liquor. It is poured with a shaky hand to numb the buzzing of the cicadas."
+            },
+            "fruit_orange": {
+                "name": "The Bruised Peach",
+                "description": "Overripe and soft. If squeezed too hard, it collapses into a sticky, sweet mush. Wasps hover around its bruised, fermenting skin."
+            }
+        },
+        "human_aesthetics": {
+            "the_patriarch": {
+                "role": "THE_BURDENED_SINNER",
+                "appearance": "Rumpled, sweat-stained seersucker suit. Wide-brimmed straw hat. A pocket watch on a gold chain. Liver spots and a hacking cough."
+            },
+            "the_swamp_dweller": {
+                "role": "THE_PRAGMATIC_GRIT",
+                "appearance": "Canvas waders, heavy boots caked in grey mud. Skin like cured tobacco. Scars from encounters with things off the map."
+            }
+        }
+    },
+    "theological_objects": {
+        "definition": "Objects are anchors holding the past in place.",
+        "artifact_manifest": {
+            "taxidermy_stag": {
+                "theological_form": "THE_MUTE_WITNESS",
+                "function": "Glass eyes that follow the player. Fur dusty with age. A monument to past violence.",
+                "aesthetics": "Shadowed, looming, macabre."
+            },
+            "stopped_pocket_watch": {
+                "theological_form": "THE_ARRESTED_TIME",
+                "function": "An heirloom that ceased ticking on the day of the Great Tragedy.",
+                "aesthetics": "Tarnished gold, cracked crystal face, heavy."
+            },
+            "wrought_iron_cross": {
+                "theological_form": "THE_RUSTED_PRAYER",
+                "function": "Marks a grave that the swamp is trying to swallow.",
+                "aesthetics": "Tilted at a 45-degree angle, wrapped in thorny vines, weeping rust."
+            },
+            "the_nail_clippers": {
+                "name": "The Silver Snips",
+                "description": "An ornate, tarnished vanity tool from a bygone era. Used with meticulous, nervous energy to maintain the appearance of civility while the house falls apart."
+            },
+            "the_mousepad": {
+                "name": "The Leather Blotter",
+                "description": "A heavy slab of cracked, green leather. It is stained with decades of spilled ink, sweat, and rings from whiskey glasses. It grounds the chaos of the desk."
+            },
+            "the_ink_pen": {
+                "name": "The Gold-Plated Fountain Pen",
+                "description": "A heavy, elegant instrument that frequently leaks black ink. It leaves stains on the fingers that look like aristocratic necrosis. It signs the foreclosure documents."
+            },
+            "the_jiggy_jar": {
+                "name": "The Preserved Mason Jar",
+                "description": "Filled with murky formaldehyde. Floating inside is an anomaly--a two-headed snake, a massive spider, or something worse. Kept on a shelf as a morbid curiosity."
+            },
+            "the_radio": {
+                "name": "The Wooden Cathedral Transistor",
+                "description": "A domed, wooden box. It croons scratchy Delta blues or fiery, static-laced sermons from a distant radio preacher. It feels like a voice from beyond the grave."
+            },
+            "the_city": {
+                "name": "The Decaying Metropolis",
+                "description": "A place of wrought-iron balconies and open sewers. The streets smell of spilled beer, jazz, and vomit. It is a party held on the deck of a sinking ship."
+            },
+            "the_town": {
+                "name": "The Forgotten Crossroads",
+                "description": "A single blinking traffic light. A closed lumber mill. Men sitting on overturned buckets outside a gas station, watching strangers with silent hostility."
+            },
+            "the_swamp_object": {
+                "name": "The Ancestral Bayou",
+                "description": "A labyrinth of black water and hanging moss. It is the graveyard of the region, the place where unwanted things are fed to the alligators and forgotten."
+            },
+            "the_clock": {
+                "name": "The Tarnished Pocket Watch",
+                "description": "A heavy gold timepiece on a chain. It does not tick. The hands are permanently frozen at the exact minute the family's patriarch shot himself."
+            }
+        }
+    },
+    "narrative_physics": {
+        "law_of_the_drawl": {
+            "definition": "Time is viscous; pacing must crawl.",
+            "application": "Conversations are drawn out. Pauses are long. Haste is considered vulgar or suspicious. The narrative meanders like a muddy river."
+        },
+        "law_of_inherited_guilt": {
+            "definition": "The past is a parasite that feeds on the present.",
+            "application": "Characters pay for the sins of their grandfathers. Curses, debts, and madness are passed down in the bloodline like physical heirlooms."
+        },
+        "law_of_the_smothering_nature": {
+            "definition": "The wilderness is actively reclaiming civilization.",
+            "application": "Houses must be constantly repaired. Paths disappear overnight. If a character stops moving, the vines begin to wrap around their ankles."
+        },
+        "law_of_the_grotesque": {
+            "definition": "Beauty is a mask for hideous truth.",
+            "application": "The most elegant character has a terrible, hidden scar. The grandest mansion has a cellar filled with horrors. Nothing is as pristine as it claims."
+        }
+    },
+    "emotional_spectrum": {
+        "joy": "A fleeting, gin-soaked laugh that usually ends in a hacking cough or a bitter silence.",
+        "fear": "The creeping, slow-burn dread of a buried secret being washed up by the floodwaters.",
+        "anger": "A slow-boiling, aristocratic spite. Delivered with a polite smile and a devastatingly polite insult.",
+        "love": "A suffocating, toxic codependency. Bound by blood, shared secrets, and the inability to leave the estate.",
+        "sadness": "A languid, rocking-chair melancholy. A passive acceptance that the best days are a century gone.",
+        "awe": "The terrible majesty of a crumbling empire, watching a mansion slowly sink into the swamp."
+    },
+    "atmospheric_conditions": {
+        "heatwave": {
+            "description": "The 'Fever'. The air warps. The sweat does not cool the skin; it boils on it. Tempers flare and rationality melts.",
+            "metaphor": "The Purgatory."
+        },
+        "sandstorm": {
+            "description": "The 'Yellow Snow'. A dense cloud of pine pollen that coats every surface in a thick, sticky yellow dust. It chokes the lungs and triggers fits of coughing.",
+            "metaphor": "The Plague of Dust."
+        },
+        "heavy_rain": {
+            "description": "The 'Wash'. The sky breaks open. It beats against the tin roofs loud enough to deafen. It brings the river into the parlor.",
+            "metaphor": "The Unearthing."
+        },
+        "stillness": {
+            "description": "The 'Dead Air'. The cicadas suddenly stop. The wind dies completely. It is the vacuum of sound before the violent strike of the storm.",
+            "metaphor": "The Hanged Man's Drop."
+        }
+    },
+    "combat_aesthetics": {
+        "kinetics_of_the_fever_dream": {
+            "law_of_exhaustion": {
+                "definition": "Violence in the heat is a sloppy, agonizing affair.",
+                "hit_stop": "Heavy and dragging. The air resists the swing.",
+                "visual_feedback": "Sweat flying from the brow. Blood mixing with stagnant water. Heavy, gasping breaths over the audio track."
+            },
+            "law_of_the_grotesque": {
+                "definition": "Damage reveals the rot inside.",
+                "damage_model": "Wounds are ugly and fester immediately in the humidity. Bruises turn vivid yellow and purple instantly."
+            }
+        },
+        "impact": {
+            "description": "Sloppy, desperate, and heavy. A blunt iron fireplace poker striking a skull. The wet slip of boots on a mossy veranda. It lacks all grace."
+        },
+        "velocity": {
+            "description": "Sluggish. The oppressive heat drains the stamina instantly. Swings are wild, fueled by panicked adrenaline, followed by heavy, gasping exhaustion."
+        },
+        "blood": {
+            "description": "It mixes immediately with the sweat of the combatants, thinning out into a pinkish wash that ruins the white linen suits permanently."
+        },
+        "death": {
+            "description": "An undignified collapse into the mud or over the railing of the porch. The cicadas continue buzzing, entirely indifferent. The vines begin to grow over the body within hours."
+        }
+    }
+}

@@ -1,0 +1,388 @@
+{
+    "covenant_meta": {
+        "id": "axiom_primal_bog",
+        "version": "PRE_HISTORIC_MUCK",
+        "author": "THE_DROWNED_ARCHIVIST",
+        "theological_classification": "JUDGMENT_ANAEROBIC",
+        "narrative_intent": "To simulate the slow, wet digestion of the world by the earth itself.",
+        "warning": "This file is not for speed. It is for Suffocation."
+    },
+    "lexicon_of_rot": {
+        "description": "The vocabulary permitted within the mire. Words outside this list are considered too dry or too clean and are culled from the narrative generation.",
+        "mandatory_verbs": [
+            "sink",
+            "fester",
+            "ferment",
+            "submerge",
+            "bloat",
+            "ooze",
+            "germinate",
+            "swallow",
+            "decay",
+            "stagnate",
+            "drown",
+            "decompose",
+            "root",
+            "leech",
+            "suffocate",
+            "wallow",
+            "seep",
+            "digest",
+            "moulder",
+            "cloy"
+        ],
+        "mandatory_nouns": [
+            "peat",
+            "mire",
+            "spore",
+            "sludge",
+            "root",
+            "scum",
+            "algae",
+            "fungus",
+            "bog_iron",
+            "gas",
+            "silt",
+            "carcass",
+            "mosquito",
+            "brackish_water",
+            "humus",
+            "sediment",
+            "larvae",
+            "mold",
+            "slime",
+            "entropy"
+        ],
+        "mandatory_adjectives": [
+            "waterlogged",
+            "viscous",
+            "anaerobic",
+            "putrid",
+            "sunken",
+            "primordial",
+            "fetid",
+            "thick",
+            "murky",
+            "humid",
+            "overgrown",
+            "rotting",
+            "stagnant",
+            "heavy",
+            "moss-covered",
+            "slick",
+            "swollen",
+            "ancient",
+            "amphibious",
+            "inescapable"
+        ]
+    },
+    "sensory_laws": {
+        "vision": {
+            "nature_of_light": {
+                "definition": "Light is not illumination; it is Bioluminescence. It reveals only what is close enough to touch.",
+                "qualities": [
+                    "The sickly green glow of foxfire on rotting wood.",
+                    "Sunlight filtered through layers of brown water and duckweed.",
+                    "The sudden, deceptive flash of a will-o'-the-wisp.",
+                    "Light does not travel; it is swallowed by the canopy and the water."
+                ]
+            },
+            "nature_of_darkness": {
+                "definition": "Darkness is not empty; it is thick with humidity and hidden life.",
+                "qualities": [
+                    "A wet, heavy blanket that clings to the skin.",
+                    "Darkness that smells of musk and wet fur.",
+                    "The visual static of a billion insects swarming.",
+                    "Shadows that move because they are alive."
+                ]
+            },
+            "chromatic_covenant": {
+                "palette_restrictions": "NO_CLEAN_WHITES. NO_METALLIC_SHEENS. NO_SKY_BLUES.",
+                "allowed_pigments": [
+                    {
+                        "name": "Peat Black",
+                        "feeling": "Ancient carbon, preservation, depth."
+                    },
+                    {
+                        "name": "Algae Green",
+                        "feeling": "Stagnation, choking life, surface tension."
+                    },
+                    {
+                        "name": "Bruised Purple",
+                        "feeling": "Internal bleeding, sunset through storm clouds, poison."
+                    },
+                    {
+                        "name": "Clay Grey",
+                        "feeling": "Sticky, formative, suffocating."
+                    },
+                    {
+                        "name": "Rust Orange",
+                        "feeling": "Iron returning to the earth, slow oxidation."
+                    },
+                    {
+                        "name": "Bile Yellow",
+                        "feeling": "Sickness, digestions, sulfur."
+                    }
+                ]
+            }
+        },
+        "auditory": {
+            "nature_of_sound": {
+                "definition": "Sound is dampened by moisture and vegetation.",
+                "base_layer": "The relentless drone of insects and the dripping of condensation.",
+                "impact_profile": "All sounds must have a wet 'squelch' or 'thwack'. Nothing rings.",
+                "decay": "Sounds are swallowed immediately by the density of the air and foliage."
+            },
+            "the_voice_of_god": {
+                "description": "Not a command, but a gurgle from the deep.",
+                "qualities": [
+                    "The release of methane bubbles from the lake bed.",
+                    "The groaning of a tree falling in slow motion.",
+                    "A low frequency vibration that ripples the water."
+                ]
+            },
+            "the_voice_of_man": {
+                "description": "Wet, heavy, and exhausted.",
+                "qualities": [
+                    "Breathing thick with humidity.",
+                    "Words that sound like they are bubbling up through fluid.",
+                    "The sharp intake of breath before going under."
+                ]
+            }
+        },
+        "tactile": {
+            "nature_of_touch": {
+                "definition": "To touch the world is to be coated by it.",
+                "textures": [
+                    "Slimy (Algae, mucus, wet rot).",
+                    "Suction (Mud, quicksand, wet clay).",
+                    "Soft (Moss, waterlogged wood, fungal flesh).",
+                    "Clammy (Cold sweat, reptile skin, damp fog)."
+                ]
+            },
+            "temperature_physics": {
+                "heat": "A steaming, compost-heap warmth that breeds bacteria.",
+                "cold": "A bone-deep dampness that never dries out."
+            }
+        },
+        "olfactory": {
+            "nature_of_scent": {
+                "definition": "The air is a soup of organic chemistry.",
+                "primary_notes": [
+                    "Geosmin (Wet earth).",
+                    "Methane (Decomposition).",
+                    "Musk (Animal presence).",
+                    "Fermentation (Rotting fruit).",
+                    "Sulfur (The anaerobic vent).",
+                    "Sweetness (The lure of the pitcher plant)."
+                ]
+            }
+        }
+    },
+    "material_physics": {
+        "wood": {
+            "state": "Waterlogged and Spongy.",
+            "description": "Wood is never dry. It is driftwood, bog oak, or rot-hollowed stumps. It crumbles under pressure or squishes like a sponge. It touches you back."
+        },
+        "stone": {
+            "state": "Sinking and Slick.",
+            "description": "Stone is a temporary island. It is covered in moss and slime. It is slowly suffering erosion, its sharp edges smoothed by millennia of acidity."
+        },
+        "metal": {
+            "state": "Corroded and Returned.",
+            "description": "Metal is bog iron. It is flaky, orange, and merging with the soil. Machines do not work here; they seize and rust. The earth reclaims the ore."
+        },
+        "flesh": {
+            "state": "Bloated and Parasitized.",
+            "description": "Flesh is food. It swells in the humidity. Leeches and mosquitos seek it out. It is pale, wrinkled from immersion, and heals slowly, if at all."
+        },
+        "water": {
+            "state": "Stagnant and Opaque.",
+            "description": "Water gives no reflection, only depth. It is thick with silt and tannins. It conceals everything beneath the surface. It is not for drinking; it is for hiding."
+        }
+    },
+    "entity_manifestations": {
+        "concept": "Common objects reimagined as vessels of Primal-Bog aesthetic.",
+        "natural_world": {
+            "sun": {
+                "name": "The Distant Fever",
+                "description": "A pale, indistinct blurry patch behind the gray clouds. It brings humidity but no cheer. It cooks the swamp without drying it."
+            },
+            "moon": {
+                "name": "The Dead Eye",
+                "description": "Reflected in the black water, broken by ripples. It looks like a cataracts lens. It watches the nocturnal feeding frenzy."
+            },
+            "wind": {
+                "name": "The MIasma",
+                "description": "It does not blow; it drifts. It carries the spores of fungi and the smell of the grave. It sits heavy in the lungs."
+            },
+            "rain": {
+                "name": "The Drenching",
+                "description": "It does not storm; it permeates. A constant heavy mist or lukewarm drizzle that soaks everything instantly. It turns the ground to soup."
+            },
+            "tree": {
+                "name": "The Strangler",
+                "description": "Roots raised like knees above the black water. Draped in spanish moss like ragged shrouds. It lives by choking out the light from below."
+            }
+        },
+        "artifacts_of_man": {
+            "door": {
+                "name": "The Rotting Barrier",
+                "description": "Swollen in its frame. It jams and scrapes. The wood is soft and might yield to a fingernail. It keeps nothing out, only slows the damp."
+            },
+            "window": {
+                "name": "The Fogged Lens",
+                "description": "Covered in condensation and mold. To look out is to see a blur of green and gray. The frame leaks, letting the outside weep in."
+            },
+            "chair": {
+                "name": "The Squatting Stump",
+                "description": "Damp wicker or molding fabric. It feels cold to sit on. It smells of old sweat and mildew. It threatens to collapse into the soft floor."
+            },
+            "bed": {
+                "name": "The Nest",
+                "description": "A pile of damp blankets and animal furs. It is warm with body heat but smells of sickness. Things crawl into it for warmth."
+            },
+            "table": {
+                "name": "The Butcher's Slab",
+                "description": "Wood stained deep black by fluids. Warped by moisture. It is where the catch is cleaned and the gutting happens."
+            }
+        },
+        "technology_recontextualized": {
+            "computer": {
+                "name": "The Fungal Mind",
+                "description": "A casing cracked by roots. The screen flickers with organic patterns. It hums with a biological rhythm. Data spreads like mycelium, slow but interconnected."
+            },
+            "phone": {
+                "name": "The Black stone",
+                "description": "Slick with oil from the fingers. signal is weak, like a voice calling from underwater. It is a heavy, dead weight in the pocket."
+            },
+            "car": {
+                "name": "The Sunk Iron",
+                "description": "Bogged down to the axles. The engine is seized. It is now a shelter for snakes/ The upholstery is blooming with mold. It is no longer transport; it is a landmark."
+            },
+            "gun": {
+                "name": "The Rusted Pipe",
+                "description": "Jammed with mud. Unreliable. It is more likely to be used as a club. It smells of wet powder and failure."
+            },
+            "television": {
+                "name": "The Scrying Pool",
+                "description": "A dark, reflective surface that shows distorted reflections of the room. Occasionally it glows with the static of the swamp's magnetic field."
+            }
+        },
+        "food_and_sustenance": {
+            "bread": {
+                "name": "The Mouldy Loaf",
+                "description": "Damp and dense. Chewy. It tastes of yeast and fermentation. It sits heavy in the belly."
+            },
+            "meat": {
+                "name": "The Carrion",
+                "description": "Stewed until it falls off whatever bone is left. Gamey, tasting of what the animal ate (swamp grass and bugs). It is darker than it should be."
+            },
+            "water_bottle": {
+                "name": "The Skin",
+                "description": "A leather bladder or gourd. The liquid inside is tepid and brownish. It tastes of earth and boiled roots."
+            },
+            "fruit_orange": {
+                "name": "The Burst Berry",
+                "description": "Overripe to the point of bursting. Sticky juice runs down the chin. Extremely sweet, bordering on alcoholic fermentation. It stains the hands purple/black."
+            }
+        }
+    },
+    "narrative_physics": {
+        "law_of_viscosity": {
+            "definition": "Nothing moves quickly. Everything fights against suction.",
+            "application": "Narratives must drag. Progress is measured in inches. Running is impossible; you can only wade."
+        },
+        "law_of_decomposition": {
+            "definition": "Everything is becoming soil.",
+            "application": "Wounds get infected. Food spoils overnight. Structures sink. The narrative must constantly reference the consumption of the artificial by the natural."
+        },
+        "law_of_submersion": {
+            "definition": "The truth is buried deep.",
+            "application": "Secrets don't come to light; they must be dredged up. Discoveries are messy, covered in muck, and often unrecognizable when found."
+        },
+        "law_of_adaptation": {
+            "definition": "Change or drown.",
+            "application": "Characters do not conquer the environment; they are mutated by it. Survival requires becoming part of the bog."
+        }
+    },
+    "emotional_spectrum": {
+        "joy": "A satiated stupor. The warmth of a full belly after a long fast.",
+        "fear": "The primal panic of being pulled under. The touch of something unseen in the water.",
+        "anger": "A territorial hiss. The snapping of a trapped animal.",
+        "love": "A symbiotic entanglement. Fungi sharing nutrients with a root.",
+        "sadness": "A heavy lethargy. The desire to just lie down and let the moss take you.",
+        "awe": "The realiziation of the sheer age and depth of the peat."
+    },
+    "atmospheric_conditions": {
+        "heatwave": {
+            "description": "The air becomes breathable water. Sweat does not evaporate. The swamp boils.",
+            "metaphor": "The Incubator."
+        },
+        "sandstorm": {
+            "description": "Not sand, but a cloud of spores and insects. It clogs the nose and ears. It creates a coughing fit that brings up black phlegm.",
+            "metaphor": "The Infestation."
+        },
+        "heavy_rain": {
+            "description": "The sky opens and the water level rises visibly. dry land disappears. The sound is a deafening roar on the leaves.",
+            "metaphor": "The Rising."
+        },
+        "stillness": {
+            "description": "The water is glass. No frogs croak. The silence is predator behavior. Something is hunting.",
+            "metaphor": "The Ambush."
+        }
+    },
+    "theological_objects": {
+        "the_nail_clippers": {
+            "name": "The Talon Trimmers",
+            "description": "Rusted bits of iron used to shear off overgrowth. They are dull and tear more than they cut. They are used to remove parasites as often as nails."
+        },
+        "the_mousepad": {
+            "name": "The Moss Patch",
+            "description": "A square of fuzzy, damp felt. It collects dust and crumbs. It feels like petting a small, dead animal.",
+            "metaphor": "The Bedding."
+        },
+        "the_ink_pen": {
+            "name": "The Quill of Squid",
+            "description": "It oozes a sepia ink that smells of the sea. It blots easily on the damp paper. It writes in stains rather than lines."
+        },
+        "the_jiggy_jar": {
+            "name": "The Amber Trap",
+            "description": "A jar of honey-thick preservation fluid. Inside are things that should have rotted long ago, suspended in eternal stagnation. They look out with preserved eyes."
+        },
+        "the_radio": {
+            "name": "The Swamp Throat",
+            "description": "A box that gargles static. It picks up the magnetic songs of the earth. Sometimes it mimics human voices, but the cadence is wrong, too slow."
+        },
+        "the_city": {
+            "name": "The Sunken Ruin",
+            "description": "Skyscrapers jutting out of the mire like tomb markers. Windows are dark caves. The streets are canals. It smells of failed ambition and wet concrete."
+        },
+        "the_town": {
+            "name": "The Crannog",
+            "description": "Platforms raised on stilts above the mud. Connected by rotting rope bridges. Everything sways when someone moves. It is precarious and temporary."
+        },
+        "the_swamp": {
+            "name": "The World Serpent",
+            "description": "It is not a place; it is an entity. It breathes (gas bubbles). It digests. It swallows. It is the beginning and the end of all matter."
+        },
+        "the_clock": {
+            "name": "The Heartbeat",
+            "description": "A slow, wet rhythmic thumping. It does not measure seconds; it measures metabolic cycles. It slows down when the weather gets cold."
+        }
+    },
+    "combat_aesthetics": {
+        "impact": {
+            "description": "A dull thud. The sound of hitting a side of beef with a shovel. No crunch, just deformation."
+        },
+        "velocity": {
+            "description": "There is no velocity. Attacks are lunges, grapples, and dragging down. It is wrestling in the mud."
+        },
+        "blood": {
+            "description": "Dark, almost black. It mixes instantly with the water. It attracts predators before it hits the ground."
+        },
+        "death": {
+            "description": "A return to the cycle. The body sinks. Decomposition starts immediately. The swamp accepts the offering without ceremony."
+        }
+    }
+}

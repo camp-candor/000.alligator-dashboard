@@ -1,0 +1,437 @@
+{
+    "archiveBanner": "WIREGRASS BASIN ARCHIVE // DOSSIER 052",
+    "metadata": {
+        "recordNumber": "052",
+        "code": "DOSSIER 0052-MYH",
+        "role": "THE ITINERANT ILLUMINATOR / HIGH-DIOPTER VANGUARD",
+        "department": "MOBILE OPTOMETRIC INQUISITION, RETROFITTED AIRSTREAM & EUCLIDEAN REFRACTION",
+        "archive": "WIREGRASS BASIN ARCHIVE",
+        "status": "STATUS: APOSTLE OF LIGHT / HIGH-DIOPTER INQUISITION ACTIVE",
+        "name": "DR. ORBIE MAYHAW",
+        "title": "052: DR. ORBIE MAYHAW",
+        "subtitle": "THE ITINERANT ILLUMINATOR (HIGH-DIOPTER VANGUARD) | PHILOSOPHY: EUCLID",
+        "systemId": "WBP-052-MAYHAW",
+        "subJurisdiction": "WIREGRASS BASIN / MOBILE ARMORED AIRSTREAM (\"THE WHITE BOX\")",
+        "threatToBiology": "ACUTE SENSORY OVERLOAD, SEVERE VERTIGO, NAUSEA & FORCED PSYCHOLOGICAL DISILLUSIONMENT",
+        "operativeFunction": "Forced Refraction of the Basin Populace, Manual Lens Grinding and Edging, Eradication of Moral Relativism and The Postmodern Blur through High-Diopter Euclidean Optics",
+        "apparatusAlignment": "Euclidean Geometry (Axiomatic Infallibility), Classical Cartesian Optics, and Anti-Relativist Visual Inquisition",
+        "pathologicalDefense": "Obsessive Geometric Rigor and Clinical Detachment as an Impenetrable Trauma Shield Masking Unbearable Terror of Environmental and Moral Chaos"
+    },
+    "portrait": {
+        "primaryImageUrl": "https://images.unsplash.com/photo-1594824813593-68d374d6c467?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "fallbackImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "subjectLabel": "SUBJECT:",
+        "subjectName": "Dr. Orbie Mayhaw",
+        "subjectMeta": "The Itinerant Illuminator (High-Diopter Vanguard) // Wiregrass Basin",
+        "altText": "Dr. Orbie Mayhaw - Photographic Identification",
+        "contrast": "contrast-150",
+        "brightness": "brightness-95",
+        "paperTintOpacity": 20
+    },
+    "labels": {
+        "systemIdLabel": "COMMISSION ID:",
+        "subJurisdictionLabel": "BASE SECTOR:",
+        "operativeFunctionLabel": "OPERATIVE FUNCTION",
+        "apparatusAlignmentLabel": "APPARATUS ALIGNMENT",
+        "pathologicalDefenseLabel": "PSYCHOLOGICAL GAP"
+    },
+    "vitalsAndEnvironment": {
+        "title": "BIOMETRICS & OPERATIONAL CONDITIONS",
+        "subtitle": "Euclidean vertical axis posture, linear vector locomotion, parallax micro-adjustments, and sterile Airstream inquisition cube",
+        "telemetry": [
+            {
+                "label": "CORE POSTURE",
+                "value": "THE EUCLIDEAN VERTICAL AXIS (Y-AXIS)",
+                "subtext": "Spine held as rigid vertical axis; level perpendicular shoulders; seated hips, knees, ankles locked at 90 degrees",
+                "status": "nominal"
+            },
+            {
+                "label": "GAIT MOMENTUM",
+                "value": "LINEAR VECTOR & ANGULAR PIVOT",
+                "subtext": "Zero meandering or arm swing; moves along straight linear vectors; sharp ball-of-foot angular pivots",
+                "status": "active"
+            },
+            {
+                "label": "OPTICAL ALIGNMENT",
+                "value": "THE PARALLAX ADJUSTMENT",
+                "subtext": "Continuous micro-step adjustments to re-center subjects in visual axis; intolerance for optical asymmetry",
+                "status": "nominal"
+            },
+            {
+                "label": "VOCAL CADENCE",
+                "value": "THE MATHEMATICAL RECITATION",
+                "subtext": "Modulated, crisp monotone of a professor correcting an error on a chalkboard; zero emotional fluctuation",
+                "status": "nominal"
+            }
+        ],
+        "postureAndWalking": {
+            "title": "THE EUCLIDEAN VECTOR & THE PARALLAX ADJUSTMENT",
+            "badge": "RIGID VERTICAL AXIS & 90-DEGREE ANGULAR LOCK",
+            "description": "Orbie's physical life is defined by straight lines and right angles. She completely rejects the casual, slumping, hip-cocked postures common to the swamp. Her spine is held as a rigid vertical axis (the y-axis). Her shoulders are set back and level, forming a perpendicular crossbar. When she sits, her hips, knees, and ankles are locked at precise ninety-degree angles, with both feet flat on the floor. When walking, she does not meander or swing her arms. She moves along direct linear vectors. If she changes direction, she stops, pivots sharply on the ball of her foot at a clean angle, and resumes walking. When observing a person or an object, she constantly makes tiny, micro-adjustments to her physical position in the room, taking a precise half-step to the side to re-center the subject in her visual axis."
+        },
+        "environmentAppearance": {
+            "title": "THE WHITE BOX // RETROFITTED ARMORED AIRSTREAM",
+            "labels": {
+                "officeEnvironmentLabel": "Base of Operations:",
+                "securityEscortLabel": "Mobile Clinic Security & Protocol:",
+                "bootsAndClothesLabel": "Attire & Optical Apparatus:",
+                "scentLabel": "Scent Profile:"
+            },
+            "officeEnvironment": "Itinerant optometry clinic built into a retrofitted, heavily armored vintage Airstream trailer towed behind a heavy diesel truck; exterior caked in dried black mud, algae, and road tar; interior is a blinding, sterile, perfectly illuminated white cube housing a massive cast-iron American Optical phoropter, brass-bound glass trial lenses in velvet-lined oak cases, streak retinoscopes, and calibrated Snellen charts.",
+            "securityEscort": "Solitary itinerant operation traveling into hostile cartel border clearings, timber compounds, and abandoned trailer parks; fortified by absolute verbal dominance, uncompromising diagnostic demand, and blinding 120-lumen inspection lights.",
+            "bootsAndClothes": "Vintage heavy cotton-twill optometrist's coat tailored cleanly to shoulders, heavily starched and bleached blinding white, fastening asymmetrically across the collarbone with white ceramic buttons, holding PD rulers, retinoscopes, and penlights; high-collared white shirt, symmetrical narrow black necktie, charcoal straight-leg trousers, mirror-shined black oxford shoes; tight architectural bun with steel pins; round black acetate spectacles with articulated flip-down jeweler's loupes and prisms; tight white cotton inspection gloves.",
+            "scent": "Overwhelmingly of pure isopropyl alcohol, glass cleaner, metal polish, and ozone from her diamond lens grinder; entirely synthetic, chemical, and clean, serving as an olfactory insult to the rotting swamp."
+        }
+    },
+    "operationalMatrix": {
+        "title": "EUCLIDEAN OPTICAL INQUISITION MATRIX",
+        "subtitle": "Axiomatic geometry metrics, high-diopter refraction thresholds, and parallax alignment capabilities",
+        "headers": {
+            "capability": "CAPABILITY / TRAIT",
+            "rating": "RATING",
+            "meaning": "WHAT THIS MEANS"
+        },
+        "rows": [
+            {
+                "token": "EUCLIDEAN_AXIOMATICS",
+                "plainName": "Euclidean Axiomatics & Absolute Geometry",
+                "state": "ABSOLUTE",
+                "protocol": "Enforces self-evident geometric axioms against moral relativism; treats ethical corruption as uncorrected optical astigmatism",
+                "plainProtocol": "Believes reality is non-negotiable and that straight lines and parallel axes represent objective cosmic order",
+                "active": true
+            },
+            {
+                "token": "HIGH_DIOPTER_REFRACTION",
+                "plainName": "High-Diopter Manual Refraction & Infallible Phoropter",
+                "state": "INQUISITORIAL",
+                "protocol": "Forcibly aligns patient eyesight using cast-iron phoropter and manual trial lenses; demands absolute verbal compliance",
+                "plainProtocol": "Strips away protective visual blur from cartel killers and corrupt officials to force visceral confrontation with reality",
+                "active": true
+            },
+            {
+                "token": "MANUAL_DIAMOND_EDGING",
+                "plainName": "Diamond-Wheel Manual Lens Grinding & Curvature Calibration",
+                "state": "PRECISION",
+                "protocol": "Grinds and bevels high-index polycarbonate lens blanks to within half a millimeter on high-speed diamond wheel",
+                "plainProtocol": "Executes delicate industrial optical manufacturing with steady muscular control and rhythmic exhalations",
+                "active": true
+            },
+            {
+                "token": "ILLUMINATION_DOMINANCE",
+                "plainName": "High-Lumen Illumination & Spectacle Deconstruction",
+                "state": "PENETRATING",
+                "protocol": "Weaponizes 120+ lumen unpolarized white light to wash out atmospheric haze, neon glamour, and deceptive shadows",
+                "plainProtocol": "Exposes water damage, rot, grease, and facial despair hidden beneath artificial sensory comforts",
+                "active": true
+            },
+            {
+                "token": "SPATIAL_CALCULATION",
+                "plainName": "Linear Vector Navigation & Parallax Alignment",
+                "state": "CONSTANT",
+                "protocol": "Maintains optimal 6-foot optical focal distance; squares body to dominant room architecture and pivots on exact angles",
+                "plainProtocol": "Rejects social elasticity and sloppy posture in favor of mathematical posture and spatial boundary enforcement",
+                "active": true
+            }
+        ]
+    },
+    "theoreticalArchitecture": {
+        "headerTitle": "CORE THEORETICAL ARCHITECTURE",
+        "headerBadge": "EUCLIDEAN GEOMETRY & OPTICAL ABSOLUTISM",
+        "quadrants": {
+            "rsa": {
+                "title": "EUCLID // ELEMENTS & THE AXIOMATIC UNIVERSE",
+                "summary": "Euclid established a system of mathematics based entirely on axioms--undeniable, self-evident truths from which all other realities can be deduced through rigorous, step-by-step geometric proofs. A straight line is the shortest distance between two points. Parallel lines never intersect. Reality is neither negotiable nor subjective."
+            },
+            "interpellation": {
+                "title": "THE POSTMODERN BLUR // RELATIVISM AS OPTICAL ASTIGMATISM",
+                "summary": "Humanity has embraced relativism, moral subjectivism, and visual ambiguity simply as an excuse to avoid accountability. Atrocities thrive in the fog, the shadow, the half-light, and the uncorrected astigmatism of the modern conscience."
+            },
+            "processWithoutSubject": {
+                "title": "THE RETINAL CRUCIBLE // ALIGNING THE SOUL WITH LIGHT",
+                "summary": "When an eye is fitted with a flawless optical surface, light is forcibly focused onto the retina, aligning the soul with objective reality. Stripping away the protective blur eliminates the biological buffer that permits cruelty and violence."
+            },
+            "structuralOverdetermination": {
+                "title": "THE TRAGEDY OF UNBEARABLE CLARITY // VISION VS. DESPAIR",
+                "summary": "Objective truth in the Wiregrass basin is unbearable. By granting broken populations crystalline vision, she strips them of the protective visual haze that allows them to endure their miserable lives, producing despair rather than virtue."
+            }
+        },
+        "psychologicalEngine": {
+            "tagline": "THE PSYCHOLOGICAL ENGINE // THE GAP OF THE ILLUMINATOR",
+            "title": "GEOMETRIC RIGOR AS AN IMPENETRABLE SHIELD AGAINST TERROR OF CHAOS",
+            "description": "Orbie believes she is an apostle of liberation, granting the gift of absolute truth. The tragic gap the actor must inhabit is that objective truth in the Wiregrass basin is unbearable. By granting the broken population crystalline vision, she does not save them; she strips them of the protective visual haze that allows them to endure their miserable lives. She believes clarity produces virtue; in reality, her clarity produces despair. Furthermore, her obsession with geometric perfection is a massive, impenetrable armor constructed to bury her own untreated terror of chaos. She cannot control the violence of the world, so she obsessively controls the focal point of the lens.",
+            "watermark": "GAP"
+        }
+    },
+    "tenPhaseProtocol": {
+        "headerBarTitle": "10-PHASE ACTOR & STRUCTURAL ARCHITECTURE",
+        "headerBarSuffix": "PHASES ACTIVE",
+        "manualCode": "CRITICAL ACTOR MANUAL // DOSSIER 052",
+        "title": "Building Character 052: Dr. Orbie Mayhaw",
+        "subtitle": "The Itinerant Illuminator (High-Diopter Vanguard) | Philosophy: Euclid",
+        "phasePrefix": "PHASE",
+        "defaultAlertLabel": "CRUCIBLE FOCUS // BEHAVIORAL FIELD LOG:",
+        "preamble": [
+            "To play Dr. Orbie Mayhaw as a woman in the Wiregrass basin is to strip away every traditional dramatic trope associated with feminine caregiving, maternal comfort, and medical bedside warmth. The actor must confront a character who has weaponized visual clarity, transforming the clinical practice of optometry into an aggressive, militant crusade against the moral and political rot of the county.",
+            "Orbie is the living, breathing, clinical embodiment of the ancient Greek mathematician Euclid, the father of geometry. Euclid's Elements established a system of mathematics based entirely on axioms--undeniable, self-evident truths from which all other realities can be deduced through rigorous, step-by-step geometric proofs. In a Euclidean universe, reality is neither negotiable nor subjective. A straight line is the shortest distance between two points. Parallel lines never intersect. The interior angles of a triangle always sum to 180 degrees.",
+            "In the decaying, politically fractured, and ideologically chaotic ecosystem of the Wiregrass basin, Orbie looks at the warlords, the cartels, the Marxists, and the eco-fascists, diagnosing a single, underlying pathology: The Postmodern Blur. She believes humanity has embraced relativism, moral subjectivism, and visual ambiguity simply as an excuse to avoid accountability. She believes atrocities thrive in the fog, the shadow, the half-light, and the uncorrected astigmatism of the modern conscience.",
+            "Operating out of a pristine, blindingly white, mobile optometry clinic built inside a retrofitted, armored Airstream trailer towed behind a heavy diesel truck, Orbie travels the pitted dirt roads of the basin dispensing mathematically perfect, high-diopter glass and polycarbonate lenses. She does not charge money. She forces the underclass, the corrupt deputies, and the cartel shooters to sit in her hydraulic chair, and she forcibly corrects their eyesight. She believes that if you force a human being to see the absolute, razor-sharp, geometric reality of the physical world, their comforting psychological delusions will instantly shatter. She is the vanguard of light.",
+            "How does an actor play a woman who believes a pair of ground lenses can cure the spiritual decay of humanity? How do you embody a female character who treats an eye refraction as a holy inquisition, refusing every expectation of softness? You must locate a state of rigid, hyper-focused, terrifying geometric precision. Orbie is not a healer; she is a geometric inquisitor wielding a scalpel of light."
+        ],
+        "phases": [
+            {
+                "number": "01",
+                "title": "GIVEN CIRCUMSTANCES",
+                "tag": "BASE REALITY",
+                "objective": "The first phase demands a ruthless, unsentimental cataloging of the character's physical and logistical reality. The actor must strip away all romantic notions of \"healing\" and confront the grueling, obsessive, and alienated reality of a woman trying to impose pure Cartesian geometry onto an organic swamp.",
+                "details": [
+                    {
+                        "label": "Objective Facts",
+                        "content": "* Orbie operates an itinerant optometry clinic built into the back of a retrofitted, heavily armored vintage Airstream trailer. While the exterior is caked in dried black mud, algae, and road tar, the interior is a blinding, sterile, perfectly illuminated white cube.\n* She works entirely with heavy, analog, vintage optical machinery: a massive, cast-iron American Optical phoropter suspended from a counter-balanced articulated arm, heavy brass-bound glass trial lenses in velvet-lined oak cases, handheld streak retinoscopes, and calibrated Snellen eye charts. She rejects digital auto-refractors because she believes a human being's visual reality must be measured manually, lens by lens, axis by axis.\n* She travels alone into the most hostile sectors of the basin--setting up her generator in cartel border clearings, outside clear-cut timber compounds, and in the centers of abandoned trailer parks.\n* She forces people to submit to visual exams. While she charges no fee, she demands absolute, unwavering verbal compliance during the refraction process.\n* The lenses she grinds and edges on her manual diamond-wheel grinder are mathematically uncompromising, shaped to the fraction of a diopter. When an uncorrected patient puts them on, the visual clarity is so sudden and sharp that it routinely triggers acute vertigo, nausea, and psychological shock."
+                    },
+                    {
+                        "label": "What The Character Believes (The Internal Reality)",
+                        "content": "* Orbie believes the cosmos is an absolute geometric proof constructed by a divine geometer, and that human suffering, cruelty, and crime are direct symptoms of optical and spiritual astigmatism.\n* She believes the concept of \"nuance\" or \"moral gray area\" is a cowardly psychological coping mechanism born of uncorrected myopia. She believes killers and warlords are only capable of butchery because they allow their eyes to blur the edges of their victims, turning living people into painless, smudged abstractions.\n* She believes that when she fits a human eye with a flawless optical surface, she is not merely altering the focal point of the retina; she is forcibly aligning the patient's soul with objective reality. By forcing a cartel enforcer to see the microscopic dry skin, the burst capillaries, and the terror in a victim's eyes, she believes she eliminates the biological buffer that permits violence.\n* She believes she is the only truly objective woman in a world that has willfully blinded itself to escape the pain of judgment."
+                    },
+                    {
+                        "label": "What Others Say About Her",
+                        "content": "* Catharsis Gale (015): The proprietor of the Starlight Lounge, who relies on neon lighting, alcohol, and sensory haze to keep the working class pacified, views Orbie as an existential threat. Catharsis knows her lounge relies entirely on visual blur; Orbie's high-diopter spectacles cut through the pink neon, exposing the water damage, the grease, and the hollow eyes of the patrons.\n* Crueler Coseleci (049): The cybernetic accelerationist respects Orbie's mathematical obsession but views her as hopelessly obsolete. Crueler believes the organic human eyeball is a rotting, low-resolution sensor that should be replaced with digital optics; Orbie considers the biological retina a sacred instrument that must be corrected, never replaced with synthetic machine code.\n* The Patients: The locals refer to her trailer as \"The White Box\" or \"The Confessional.\" They fear her vehicle pulling into their camps. They want the functional utility of being able to see, but they dread the terrifying, unforgiving clarity she forces upon them. Many leave her trailer crying, unable to escape the visual reality of their poverty."
+                    },
+                    {
+                        "label": "The Gap (The Engine of the Character)",
+                        "content": "Orbie believes she is an apostle of liberation, granting the gift of absolute truth. The tragic gap the actor must inhabit is that objective truth in the Wiregrass basin is unbearable. By granting the broken population crystalline vision, she does not save them; she strips them of the protective visual haze that allows them to endure their miserable lives. She believes clarity produces virtue; in reality, her clarity produces despair. Furthermore, her obsession with geometric perfection is a massive, impenetrable armor constructed to bury her own untreated terror of chaos. She cannot control the violence of the world, so she obsessively controls the focal point of the lens."
+                    }
+                ]
+            },
+            {
+                "number": "02",
+                "title": "WANT, OBSTACLE, RELATIONSHIP",
+                "tag": "ACTIONABLE BEAT",
+                "objective": "We must translate Euclidean absolutism into a specific, high-stakes, actionable beat. The actor must have a physical task that forces the philosophy into immediate human conflict.",
+                "details": [
+                    {
+                        "label": "The Specific Want (The Objective)",
+                        "content": "A brutal cartel enforcer working for Maximoff Gygor (022) has been dragged into Orbie's Airstream by his elderly mother. The enforcer suffers from severe, untreated keratoconus (an irregular, cone-like thinning of the cornea), leaving his vision a distorted, smudged smear of light and shadows. He uses this visual fog to disconnect from his atrocities, viewing his targets as formless shapes rather than human beings.\nIn this exact beat, Orbie has the enforcer locked into her heavy cast-iron examination chair, his forehead pressed against the cold metal bar of the phoropter. Orbie wants to force him to achieve 20/15 visual acuity. She wants to dial in the exact, uncompromising combination of cylindrical and spherical lenses that will eliminate his visual distortion, forcibly stripping away his ability to dissociate from his actions. Her objective is to make him look out the side window of the trailer and clearly see the bloodstains and decay of his own compound, breaking his violent detachment forever."
+                    },
+                    {
+                        "label": "The Concrete Obstacle",
+                        "content": "The enforcer's visceral, animal resistance to the light. As the lenses click into place and the world sharpens, the enforcer experiences sensory overload, severe dizziness, and rising panic. He actively sabotages the test--deliberately lying about which lens provides clearer vision, closing his eyes, and attempting to wrench his face away from the machine to preserve his protective blindness."
+                    },
+                    {
+                        "label": "Relationship Mapping",
+                        "content": "* From the Cartel Enforcer: Orbie demands complete, unquestioning submission to the geometric truth. She needs him to stop lying, stop squirming, and verbally acknowledge the undeniable clarity of the lens.\n* From the Phoropter: She relates to the heavy, clicking instrument not as a medical tool, but as an altar of truth and an instrument of cross-examination. It is the infallible apparatus through which the laws of physics are administered.\n* From the Snellen Chart: She relies on the high-contrast black letters on the white wall as her absolute standard of reality. The chart is unyielding; it does not care about human pain or excuses."
+                    }
+                ]
+            },
+            {
+                "number": "03",
+                "title": "PERSONALIZING THE CIRCUMSTANCES",
+                "tag": "THE CRUCIBLE",
+                "objective": "The actor must engage her sensory imagination to locate the exhausting reality of a woman who cannot stop seeing the world's structural misalignments. The actor cannot play a caricature of a cold doctor; she must experience the sensory pain of visual imperfection.",
+                "details": [
+                    {
+                        "label": "The \"Magic If\"",
+                        "content": "* If I possessed a nervous system that experienced any visual blur, any asymmetrical line, or any warped angle as a sharp, physical pain in the optic nerve--how would I live in a humid, rotting swamp?\n* If I looked at a door frame sagging three inches into the mud and felt the same physiological nausea that a healthy person feels when smelling raw sewage, how desperate would I be to straighten it?\n* If I truly believed that moral corruption was not an abstract choice, but a literal physical refusal to focus light correctly onto the retina, how would I look at a liar? I would look at them as someone willfully spreading a biological infection.\n* When I turn the dial of the phoropter and hear the mechanical click of the cylinder lens falling into place, it would not feel like a routine medical task; it would feel like setting a fractured bone. The sensation of achieving perfect focus would be a sudden, cold rush of neurological relief--an oasis of absolute order inside a chaotic world."
+                    },
+                    {
+                        "label": "Pre-Story Improv Focus (The Crucible)",
+                        "content": "The actor must train her nervous system to experience the horror of visual distortion and the compulsive need for Euclidean precision.\n\n* The Exercise: The actor is placed in a rehearsal room filled with disordered, asymmetrical objects: tangled cords, crooked picture frames, tilted tables, and spilled liquids. The actor is fitted with safety glasses coated in a thick, uneven layer of mineral oil, reducing her vision to an unreadable, glowing fog.\n* The Task: The actor must spend two unbroken hours attempting to measure, align, and organize the room using only a steel drafting square and a brass plumb line while functionally blinded by the smeared lenses. The actor must allow the inability to locate a true edge to build into real nausea, spatial disorientation, and mounting panic. She must let her central nervous system register the blur as an existential threat.\n* The Resolution: The director removes the smeared glasses and places a jeweler's loupe in the actor's hand, directing her to examine a single, perfectly machined, razor-sharp steel gauge block illuminated by a surgical spotlight. The actor must fully register the physiological shift: the immediate drop in heart rate, the deep release of the diaphragm, and the profound, almost religious euphoria of encountering an absolute, unyielding, straight edge. This transition establishes the sensory engine of Dr. Orbie Mayhaw."
+                    }
+                ]
+            },
+            {
+                "number": "04",
+                "title": "PHYSICAL GROUNDING",
+                "tag": "INDEPENDENT ACTIVITY",
+                "objective": "Acting is physical behavior executed under real constraints. The actor must master an independent task that grounds her in the demanding mechanical craft of optics, anchoring her philosophical dialogue to physical labor.",
+                "details": [
+                    {
+                        "label": "The Independent Activity",
+                        "content": "Orbie is standing at her stainless-steel workbench inside the Airstream, manually cutting, grinding, and edging a thick, high-index polycarbonate lens blank for a high-astigmatism patient.\n\n* The Task: She must read the prescription using an analog lensometer, mark the optical center with three precise dots of permanent ink, align the lens in an edging clamp, and manually guide the edge against a high-speed diamond grinding wheel lubricated by a trickle of recirculated coolant water. She must repeatedly inspect the bevel under a high-intensity lamp, checking the curvature against a brass lens clock.\n* The Pressure: The lens blank is the last piece of high-index stock she possesses in this specific base-curve. If she allows the spinning wheel to over-grind the edge by half a millimeter, the lens will slip inside the eyewire, ruining the prescription, and leaving a desperate patient without corrected vision.\n* The Execution: The actor must perform this delicate task with the steady, muscular discipline of an industrial machinist. She does not handle the lens with hesitation; her grip is firm, calibrated, and authoritative. Her elbows are tucked tight against her ribs to stabilize her forearms. She breathes through her nose in steady, rhythmic cycles, timing the contact between the plastic and the diamond wheel to her exhalations. She wipes the lens dry using a clean microfiber cloth with a sharp, snapping movement of the wrist. This activity establishes the physical baseline: a woman whose delicate precision is backed by industrial steel and absolute physical control."
+                    }
+                ]
+            },
+            {
+                "number": "05",
+                "title": "DISCOVERING PSYCHOLOGY (NEVER ASSIGNING IT)",
+                "tag": "BEHAVIORAL COLLISIONS",
+                "objective": "The actor must discover Orbie's internal responses through honest physical reactions within specific scenarios, rather than playing an intellectual concept of \"ruthless logic.\"",
+                "details": [
+                    {
+                        "label": "Instance 1 (The Rejection of Sight)",
+                        "content": "An elderly, impoverished woman enters the clinic. Her eyes are clouded by advanced, neglected cataracts and high uncorrected hyperopia. She has lived in a hazy, impressionistic fog for twenty years, cushioning the horror of having lost three sons to the cartel turf wars. Orbie painstakingly sets up a trial frame, clicking in a high-powered lens combination that suddenly cuts through the haze, bringing the woman's visual acuity to 20/25.\nThe woman looks down at her own hands, sees the liver spots, the grime under her fingernails, and looks out the window to see the rotting squalor of the camp. The woman breaks into violent, gasping sobs, tearing the trial frames from her face and begging Orbie to let her stay blind. She screams that the world is too ugly to look at.\n\n* Discovered Behavior: The actor does not respond with anger, nor does she offer maternal hugs. Her body undergoes a profound, rigid deceleration. Her posture remains erect, but her hands freeze in mid-air above the lens case. She watches the weeping woman with a severe, deep-set sorrow. She does not force the frames back onto the woman's face. Instead, she picks up the dropped trial frame, inspects the lenses for scratches with clinical care, and sets them down. She speaks in a low, unwavering, quiet tone: \"The mud does not vanish because you shut your eyelids, mother. It only guarantees you will trip over it.\" She leaves the glasses on the counter, but the tightness around her jaw reveals the deep, unhealed wound: the agony of realizing that human beings actively prefer the lie."
+                    },
+                    {
+                        "label": "Instance 2 (The Arrogance of Power)",
+                        "content": "Salvator Cristantemo (035), the cartel patriarch, steps into the Airstream surrounded by armed security. He sits casually in the exam chair, rests his heavy alligator-skin boots on the footrest, and pushes the phoropter away with a leather-gloved hand. He laughs, telling Orbie that objective facts are the toys of weak men--that in the basin, whatever he decrees becomes the truth, and that reality bends to power.\n\n* Discovered Behavior: Cold, absolute, terrifying stillness. Orbie's pupils constrict. She does not glance at the armed bodyguards. She does not reach for a weapon. Her physical response to his blasphemy against geometry is complete territorial dominance. She steps directly into his personal space, planting her feet at shoulder-width, placing both hands flat on the arms of the exam chair, trapping him beneath her gaze. Her voice drops into a flat, razor-sharp monotone. She does not debate his political power; she treats him as an insolent child defying the laws of gravity. She points a single, white-gloved finger at the Snellen chart on the wall and says, \"Read the bottom line, Salvator. Power cannot bend light. You cannot execute an axiom. Read it, or get out of my chair.\""
+                    },
+                    {
+                        "label": "Point-of-View Work (The Internal Monologue)",
+                        "content": "When Orbie stands in the doorway of her Airstream, looking out at the chaotic, flooded landscape of the Wiregrass basin, what is her continuous, unspoken internal voice?\n\n* The Monologue: \"They live in a swamp because their minds are swamps. Every tree bends toward the water because it lacks the spine to grow straight. They build crooked shacks with crooked timber, they make crooked bargains, and then they wonder why the roof caves in on their children. They think mercy means letting things stay out of focus. They think kindness means softening the edge. But the edge is the only thing keeping the world from collapsing into soup. A right angle does not pity you. A parallel line does not care who your father was. I will bring the straight line into this mud if I have to grind it into their retinas myself.\""
+                    },
+                    {
+                        "label": "The Divergence List",
+                        "content": "This catalogs where Orbie's private dogma diverges from objective human reality--the engine of her dramatic vulnerability:\n\n* Orbie believes that if human beings are given clear vision, they will naturally choose rational, moral action. The truth is, human beings regularly perceive reality with perfect clarity and choose cruelty anyway.\n* Orbie believes her obsession with geometry is an act of pure scientific objectivity. The truth is, her clinical detachment is an elaborate trauma response--a desperate attempt to impose rigid mathematical control over a chaotic, violent childhood in the basin.\n* Orbie believes the Airstream is a sanctuary of healing. The truth is, the Airstream is an interrogation room where she forcibly strips people of their psychological defenses."
+                    }
+                ]
+            },
+            {
+                "number": "06",
+                "title": "DERIVING THE PHYSICAL CHOICE",
+                "tag": "PHYSICAL BASELINE",
+                "objective": "We look back at the physical work, the lens grinding, and the sensory constraints to isolate the biomechanical architecture of the character. How does a woman walk, sit, and breathe when her body is organized around Euclidean geometry?",
+                "details": [
+                    {
+                        "label": "The Physical Baseline: The Euclidean Vector and the Parallax Adjustment",
+                        "content": "Orbie's physical life is defined by straight lines and right angles. She completely rejects the casual, slumping, hip-cocked postures common to the swamp.\n\n* The Posture: Her spine is held as a rigid vertical axis (the y-axis). Her shoulders are set back and level, forming a perpendicular crossbar. When she sits, her hips, knees, and ankles are locked at precise ninety-degree angles, with both feet flat on the floor.\n* The Gait: When walking, she does not meander or swing her arms. She moves along direct linear vectors. If she changes direction, she stops, pivots sharply on the ball of her foot at a clean angle, and resumes walking.\n* The Parallax Adjustment: When observing a person or an object, she constantly makes tiny, micro-adjustments to her physical position in the room. If a patient shifts their head two inches to the left, Orbie takes a precise half-step to the side to re-center the subject in her visual axis. She cannot tolerate optical asymmetry."
+                    },
+                    {
+                        "label": "Drilling the Impediment",
+                        "content": "The actor must practice moving through a cluttered room with a hyper-active awareness of alignment.\n\n* The Drill: The actor enters the space and must immediately \"square\" herself to the room's dominant architecture. If she sits at a desk, her hands must rest symmetrically on either side of the blotter. If an object is placed crookedly in front of her, she must correct it before she can speak. However, this must not be played as a nervous, frantic OCD tic; it must be executed with the cold, deliberate authority of a land surveyor planting a boundary marker.\n* Spatial Barrier: If another person steps into her personal space and violates her focal distance, she does not lean backward in fear; she takes an exact, measured step backward to re-establish the optimal optical focal length of six feet."
+                    },
+                    {
+                        "label": "The Portability Check",
+                        "content": "Would this rigid, vector-based, hyper-aligned physicality work for Billy Fae Booths (031), the Courthouse Fixer?\n\n* The Test: No. Billy Fae Booths is an administrative creature of political friction; her body is rooted, heavy, comfortable in backroom armchairs, leaning in to whisper, using informal physical touch to build leverage. Billy Fae uses social elasticity. Orbie possesses zero elasticity. Orbie's body is a steel drafting compass. The choice belongs exclusively to the Euclidean Vanguard."
+                    }
+                ]
+            },
+            {
+                "number": "07",
+                "title": "BRINGING IT TO TEXT AND PARTNER",
+                "tag": "TEXTUAL ENCOUNTER",
+                "objective": "We place this geometric, uncompromising architecture into direct dramatic collision with its philosophical antithesis: the manufactured, neon-drenched illusion of the Spectacle.",
+                "details": [
+                    {
+                        "label": "The Textual Encounter",
+                        "content": "Orbie has parked her Airstream directly across the road from the Starlight Lounge. Catharsis Gale (015), the Roadhouse Siren who uses pink neon, cheap alcohol, and sensory overload to keep the local workforce in a pacified stupor, storms across the muddy road to confront her. Orbie's high-diopter glasses have begun circulating among the bar's regulars; customers wearing her lenses can suddenly see through the glamour, noticing the black mold in the ice machine, the watered-down whiskey, and the deep, hopeless lines on Catharsis's face. Catharsis demands that Orbie hook up her trailer and leave the territory immediately."
+                    },
+                    {
+                        "label": "The Execution as Repetition",
+                        "content": "The actor playing Orbie must never deliver her lines as a pre-decided moral sermon. She must listen to Catharsis with microscopic auditory precision, treating every word from the Siren's mouth as an acoustic distortion that must be measured and corrected.\nWhen Catharsis screams about \"giving people a break from their misery\" and \"offering them a little beauty,\" Orbie does not yell back. She receives Catharsis's manic, performance-driven energy with absolute, unblinking stillness. Every line Orbie delivers is a clinical correction of Catharsis's terminology. She speaks with the modulated, crisp cadence of a mathematician pointing out an error on a chalkboard."
+                    },
+                    {
+                        "label": "The Specific Substitution",
+                        "content": "For the actor playing Orbie, Catharsis Gale cannot be treated simply as an angry bar owner.\n\n* The Substitution: The actor must substitute Catharsis for an unqualified, fraudulent surgeon who is actively sewing dirty gauze into a patient's open wound while laughing and telling them they are healed.\nWhen Catharsis gestures back to the glowing pink neon of the lounge, Orbie does not see a business or a roadhouse; she sees an active crime scene of spiritual mutilation. She looks at Catharsis's makeup and sees the desperate, uneven lines of a woman trying to conceal her own rot. When Orbie delivers her lines, she does so not to wound, but to excise a tumor: \"You sell darkness and call it comfort, Catharsis. You dip this county in pink light because if they saw what they were drinking, they would burn your house down. My lenses do not create the filth. They merely prevent you from hiding it.\""
+                    }
+                ]
+            },
+            {
+                "number": "08",
+                "title": "VERIFICATION AND CORRECTION",
+                "tag": "VERIFICATION CHECK",
+                "objective": "Nothing built in isolation is true until it survives the chaos of contact. We must test the choices made in Phase 6 and 7 under physical stress, ensuring the actor does not revert to conventional emotional reactions.",
+                "details": [
+                    {
+                        "label": "The Verification Check",
+                        "content": "During the confrontation outside the Airstream, Catharsis realizes she cannot intimidate Orbie with words. Catharsis whistles to her bouncer. The bouncer steps forward, swings a heavy iron tire iron, and shatters one of the large, exterior fluorescent floodlights mounted to the side of Orbie's trailer. The bulb explodes with a loud crack, spraying glass across the mud and plunging the immediate space into uneven, flickering, asymmetrical shadow. Catharsis steps in close, warning Orbie that her display cases will be smashed next.\n\n* Did the physical choice survive? Did the actor maintain the Euclidean Posture? Did she flinch like a normal human being avoiding flying glass?\n* The Failure Point: If the actor ducks, gasps, clutches her chest, or steps back in personal, physical fear of the violence, the performance has collapsed into ordinary melodrama. Orbie does not fear physical harm; she fears the destruction of the axiom."
+                    },
+                    {
+                        "label": "The Correction (Rebuilding the Foundation)",
+                        "content": "When the glass explodes and the lighting becomes asymmetrical, Orbie's trauma response must be intellectual and sensory, not protective.\n\n* The Rebuild: The sudden disruption of the light source is a direct assault on her nervous system. When the bulb shatters, Orbie must execute an involuntary, sharp intake of breath through her teeth, her hands snapping to her sides with fingers locked straight. Her head does not duck; it turns with mechanical speed toward the shattered light fixture. Her eyes widen as they track the asymmetrical shadows falling across the white trailer wall. The pain she feels is the pain of ruined geometry.\n* The Counter-Action: She does not look at the bouncer with the tire iron; she refuses to validate his presence. Instead, she reaches into her lab coat pocket, withdraws a heavy, high-lumen, aluminum inspection flashlight, clicks it on with a sharp snap, and points the beam directly into Catharsis Gale's eyes. She restores the light by force. With the beam pinned to Catharsis's face, washing out the pink neon and revealing every pore and crack in her makeup, Orbie delivers her ultimatum with zero vocal tremor: \"One hundred and twenty lumens, Catharsis. Clean, white, unpolarized light. Break another bulb, and I will set up arc-lights that turn your parking lot into high noon at midnight.\" The restoration of geometry through physical action proves the character's internal truth."
+                    }
+                ]
+            },
+            {
+                "number": "09",
+                "title": "EXTERNAL DETAILS, LAST",
+                "tag": "WARDROBE & HARDWARE",
+                "objective": "Only now, after the internal reality of the Euclidean Posture, the Parallax Adjustment, and the sensory obsession with light are locked into the nervous system, do we apply the external aesthetic. Externals must confirm the internal architecture; they must never substitute for it.",
+                "details": [
+                    {
+                        "label": "Wardrobe and Visual Scaffolding",
+                        "content": "Dr. Orbie Mayhaw is a visual paradox--an emblem of uncompromising mid-century clinical rigor marooned in a Southern Gothic swamp.\n\n* The Optometrist's Coat: Her primary garment is a vintage, heavy cotton-twill optometrist's coat. It is tailored cleanly to her shoulders, falling to mid-thigh, heavily starched, and bleached to an immaculate, blinding white. The coat buttons asymmetrically across the right collarbone with white ceramic buttons, all of which are fastened. It features reinforced pockets holding optical tools: a PD (pupillary distance) ruler, a brass retinoscope, and an aluminum penlight.\n* Undergarments: Beneath the white coat, she wears a crisp, high-collared white shirt and a narrow, matte-black necktie knotted in a razor-sharp, symmetrical four-in-hand. Her trousers are charcoal-gray, tailored straight-leg, pressed with rigid vertical creases.\n* Footwear: She wears heavy, hard-soled black leather oxford shoes, polished to a mirror shine. Despite the mud of the Wiregrass basin, she carries a rag and shoe cream, constantly wiping her shoes clean upon entering her Airstream.\n* The Eyes: Her hair is pulled back with severe tension into a tight, architectural bun at the base of her skull, secured with steel pins, ensuring no stray hairs fall across her face.\n* Optical Eyewear: She wears custom-modified, round, black-acetate spectacle frames. Attached to the bridge are articulated, flip-down jeweler's loupes and secondary prism attachments that she can click down with a flick of her index finger, giving her an unearthly, multi-eyed, insectoid appearance when examining patients.\n* Hands: Her hands are encased in pristine, tight-fitting white cotton inspection gloves. She never touches a patient's skin or a glass surface with bare flesh, preventing grease, sweat, or biological heat from smudging the optical field.\n* The Olfactory Layer: The actor must project the sharp, chemical scent of her environment. Orbie smells of pure isopropyl alcohol, glass cleaner, metal polish, and ozone from her lens grinder. She smells entirely synthetic, chemical, and clean, serving as an olfactory insult to the humid, rotting vegetation of the surrounding basin."
+                    }
+                ]
+            },
+            {
+                "number": "10",
+                "title": "NEVER ACTUALLY FINISHED (THE CATALYST OF THE VOID)",
+                "tag": "THE SHATTERED FORTRESS",
+                "objective": "The final phase acknowledges that a character is a living, evolving hypothesis that must be constantly tested against the volatile chemistry of the Dark Matrix. For Dr. Orbie Mayhaw, the ultimate crucible is not an encounter with a violent cartel killer, but an encounter with a philosophy that renders her geometry entirely meaningless.",
+                "alert": "THE ONGOING CRUCIBLE: THE PILOT (020) & THE STRABISMUS PRISM\nWhat happens when Dr. Orbie Mayhaw, the apostle of Euclidean truth, crosses paths with The Pilot (020), the nihilistic smuggler who operates on the Lyotardian philosophy of postmodernism--the absolute rejection of all grand narratives, objective values, and inherent meaning?\n\nOrbie encounters The Pilot after the smuggler crashes a light aircraft into the shallow sawgrass flats. The Pilot has suffered blunt head trauma, and his vision is shattered into double, kaleidoscopic images. Orbie pulls him into the Airstream, locks him into the exam chair, and begins her work. She views him as the ultimate patient: a man who claims nothing is real, who now literally cannot see straight.\n\nOrbie works through the night, systematically grinding complex prism lenses to correct his traumatic strabismus. She aligns the axes, balances the diopters, and mounts the finished lenses into a heavy frame. She places the glasses on his face.",
+                "details": [
+                    {
+                        "label": "The Pilot's Nihilistic Diagnosis via Lyotard",
+                        "content": "The Pilot's eyes snap into alignment. The double vision instantly collapses into a single, razor-sharp, high-definition image of the swamp outside. The proof is complete. Euclid has won. Orbie stands back, folding her white-gloved hands, waiting for the inevitable revelation--waiting for the man to admit that objective truth exists, and that clarity has restored his soul.\n\nThe actor playing Orbie must allow her entire psychological architecture to face absolute devastation in this beat.\n\nThe Pilot looks through the perfect glass. He looks at the sawgrass, the horizon, the mud, and the sharp lines of the trailer. He does not weep. He does not confess. He laughs a dry, quiet, gravelly laugh. He takes the glasses off, sets them on the tray, and looks at Orbie with his uncorrected, misaligned eyes.\n\nHe speaks with quiet, devastating indifference: \"The line is straight, Doc. The grass is green. The rust is rust. I see it all. But it doesn't mean anything. It's just light bouncing off dirt. Your math doesn't give the world a point; it just shows you the cage in high resolution.\"\n\nThe actor playing Orbie must allow the Euclidean Posture to experience an catastrophic internal collapse.\nIf Orbie simply scoffs and calls him a fool, the scene fails.\nThe actor must let the white-gloved hands drop to her sides. She must let the rigid vertical axis of her spine momentarily bow under an astronomical, existential weight. For the first time, the actor must let Orbie confront the terrifying flaw in her life's work: You can force a human being to see the truth, but you cannot force them to care.\n\nThe math is flawless, the proof is sound, the focus is 20/15--and the void remains completely empty.\n\nThe character is never finished. Dr. Orbie Mayhaw remains a tragic, brilliant, and terrifying figure in the Wiregrass basin--a woman locked in an unceasing, desperate war to prove that clarity equals salvation, standing alone in a blinding white box in the center of the mud, desperately clicking lenses into place to keep from looking into the meaningless dark."
+                    }
+                ]
+            }
+        ]
+    },
+    "testimonies": {
+        "title": "BASIN NETWORK TESTIMONIES",
+        "items": [
+            {
+                "name": "CATHARSIS GALE",
+                "role": "THE ROADHOUSE SIREN // PROPRIETOR OF THE STARLIGHT LOUNGE",
+                "recordId": "015",
+                "quote": "She parked that white tin can across from my lounge and handed out glasses. My customers walked back in and started staring at the black mold in the ice machine and the cracks in my foundation. She sells misery disguised as a prescription."
+            },
+            {
+                "name": "CRUELER COSELECI",
+                "role": "THE CYBERNETIC ACCELERATIONIST // SILICON SPECIALIST",
+                "recordId": "049",
+                "quote": "Her geometry is elegant, but the organic eyeball is a rotting, low-resolution sensor. Why waste a lifetime grinding glass for a meat camera that degrades in seventy years when you can replace it with high-bandwidth synthetic telemetry?"
+            },
+            {
+                "name": "MAXIMOFF GYGOR",
+                "role": "THE VOLATILE CHEMIST // CARTEL STRONGMAN",
+                "recordId": "022",
+                "quote": "My enforcer walked into her trailer a butcher who couldn't tell a man from a sack of flour, and walked out vomiting on the dirt because he could see the dirt under his own fingernails. She doesn't use guns, but she disarms men faster than a SWAT team."
+            },
+            {
+                "name": "SALVATOR CRISTANTEMO",
+                "role": "THE CARTEL PATRIARCH // BASIN OLIGARCH",
+                "recordId": "035",
+                "quote": "I put my boots on her chair and told her power bends reality in this swamp. She didn't flinch. She pointed a white-gloved finger at her eye chart and told me power cannot bend light. You cannot bribe a woman whose god is a straight line."
+            },
+            {
+                "name": "THE PILOT",
+                "role": "THE LOW-ALTITUDE COURIER // BURNED-OUT SMUGGLER",
+                "recordId": "020",
+                "quote": "The line is straight, Doc. The grass is green. The rust is rust. I see it all. But it doesn't mean anything. It's just light bouncing off dirt. Your math doesn't give the world a point; it just shows you the cage in high resolution."
+            }
+        ]
+    },
+    "threatToBiology": {
+        "headerTitle": "FIELD CLASSIFICATION & METAPHYSICAL REALITY",
+        "fieldCode": "CODE: EUCLID (AXIOMATIC GEOMETRY & OPTICAL ABSOLUTISM)",
+        "rating": "ACUTE SENSORY OVERLOAD, SEVERE VERTIGO, NAUSEA & FORCED PSYCHOLOGICAL DISILLUSIONMENT",
+        "ratingPrefix": "RATING:",
+        "ratingBadge": "OPTOMETRIC INQUISITOR",
+        "targetBadge": "EUCLIDEAN AXIOMS // THE WHITE BOX",
+        "plainLanguageLabel": "WHAT THIS FIELD MEANS IN PLAIN LANGUAGE:",
+        "plainLanguageClarification": "Dr. Orbie Mayhaw operates an itinerant optometry clinic inside an armored Airstream trailer ('The White Box') in the Wiregrass basin. Treating moral relativism, corruption, and atrocity as direct symptoms of uncorrected visual astigmatism ('The Postmodern Blur'), she uses heavy vintage optometric machinery and high-diopter lenses to forcibly strip away the protective psychological haze of the population, coercing them into confronting objective reality.",
+        "definitionLabel": "EUCLIDEAN AXIOMATIC AXIOM:",
+        "operationalDefinition": "\"A straight line is the shortest distance between two points. Parallel lines never intersect. Reality is an absolute geometric proof constructed by a divine geometer. Moral subjectivism and relativism are merely the psychological symptoms of uncorrected visual astigmatism.\"",
+        "dimensionsTitle": "THE THREE VECTORS OF EUCLIDEAN INQUISITION IN THE BASIN:",
+        "vectorPrefix": "VECTOR",
+        "dimensions": [
+            {
+                "vector": "METAPHYSICAL: EUCLIDEAN AXIOMATICS & THE POSTMODERN BLUR",
+                "altheusserianConcept": "Euclidean Geometry & Cartesian Optics",
+                "content": "Rejection of moral nuance, subjectivism, and gray areas as cowardly psychological coping mechanisms born of uncorrected myopia; cosmic reality as an immutable geometric proof."
+            },
+            {
+                "vector": "TACTICAL & PHYSICAL: THE EUCLIDEAN VECTOR & PARALLAX ADJUSTMENT",
+                "altheusserianConcept": "Linear Kinesthetics & Optical Precision",
+                "content": "Spine held as a rigid vertical y-axis, 90-degree locked seated angles, linear vector locomotion with sharp angular pivots, parallax micro-adjustments, manual diamond-wheel lens edging, and 120-lumen flashlight interrogation."
+            },
+            {
+                "vector": "PSYCHOLOGICAL: GEOMETRIC RIGOR AS TRAUMA SHIELD AGAINST CHAOS",
+                "altheusserianConcept": "The Tragic Gap of the Illuminator",
+                "content": "Clinical detachment and mathematical control serving as an elaborate trauma defense against childhood swamp violence, collapsing when confronted with postmodern indifference that sees clearly but refuses to care."
+            }
+        ],
+        "tacticalAdvisory": {
+            "warning": "TACTICAL ADVISORY: Conventional intimidation tactics fail against Dr. Mayhaw; unshielded eyes will be subjected to high-diopter forced refraction.",
+            "quote": "\"One hundred and twenty lumens, Catharsis. Clean, white, unpolarized light. Break another bulb, and I will set up arc-lights that turn your parking lot into high noon at midnight.\""
+        }
+    },
+    "visualTheme": {
+        "paperBackground": "#fcfdfd",
+        "cardBackground": "#f5f8fa",
+        "accentColor": "#0284c7",
+        "borderColor": "#000000",
+        "watermarkText": "AXIOM"
+    }
+}

@@ -1,0 +1,341 @@
+{
+    "meta": {
+        "character_id": "tempest-ridge-rift",
+        "user_id": "usr_analyst_marcus",
+        "schemaVersion": "5.1",
+        "active_sources": ["NADIR_INFRA_V4", "SEAWALL_SURVEILLANCE_2026"],
+        "createdAt": "2024-03-20T11:00:00Z",
+        "updatedAt": "2026-07-05T14:30:00Z"
+    },
+    "identity": {
+        "name": "Executive Blackmail Terminal",
+        "alignment": "Anti-Corporate Sabotage",
+        "background": "Penthouse Suite Interception",
+        "species": "Quantum Cognitive Mirror"
+    },
+    "description": {
+        "age": 4,
+        "height": "Coverage: 450 meters (Penthouse Roof)",
+        "weight": "Terminal Core: 1.8 Metric Tons",
+        "eyes": "Primary Star Class: Quantum laser microphones",
+        "skin": "Crust bedrock bedrock: Carbon-weave optical cloaking & ocean-glass shielding",
+        "hair": "Atmosphere composition: Liquid-nitrogen coastal vapor heatsinks",
+        "nationality": "Golden Coast Executive Sector"
+    },
+    "personality": {
+        "traits": "Constant high-velocity salt breezes. Overlooks pristine private beaches masking the extreme corporate exploitation below. Intense political drama in beachfront corporate offices.",
+        "ideals": "Strategic Yields: Offshore tax evasion logs, CEO security passwords, and secret coastal relocation schedules.",
+        "bonds": "Boundary Regions: Suspended directly above the 'Aura Towers' executive penthouses; wired to dockside hacker grids.",
+        "flaws": "Planar fractures: Highly sensitive to coastal salt storms and military-grade wireless sweep scramblers.",
+        "familyHistory": "Geological & Cataclysm Logs: Installed in secret during the Coastal Rezoning Act of '73. Operates entirely by routing through the biometric despair signatures of evicted families."
+    },
+    "vitalRecords": {
+        "gender": "Chief Architect Marcus Crane",
+        "placeOfBirth": "PACIFIC ABYSS HIGH MONITOR TOWERS",
+        "dateOfBirth": "Epoch III, Cycle 22",
+        "employerAffiliation": "NADIR VIGILANTE SYNDICATE",
+        "nationality": "Golden Coast Executive Sector"
+    },
+    "notes": "A high-elevation quantum interceptor positioned right above the pristine beaches of Aura Marina. Harnesses the localized bio-signal despair emitted from evicted coastal outcasts to create an un-decryptable, decentralized network mask. Gathers extensive evidence of human exploitation, insider trading, and corporate hits, executing systemic justice against key CEOs.",
+    "definition": {
+        "abilityScoreGeneration": {
+            "method": "PointBuy",
+            "scores": {
+                "Strength": 8,
+                "Dexterity": 16,
+                "Constitution": 14,
+                "Intelligence": 18,
+                "Wisdom": 10,
+                "Charisma": 12
+            },
+            "magicScores": {
+                "FORC": "gale force signal power",
+                "FRIC": "wind slipstream bypass",
+                "SPED": "gigabit packet speed",
+                "MASS": "aerodynamic carbon weight",
+                "BEIN": "biometric distress pulse",
+                "CTRL": "penthouse database breach",
+                "RSLV": "cables tension hum",
+                "WITS": "quick signal decrypt",
+                "TUDE": "salty coastal breeze",
+                "VIZN": "horizon laser path",
+                "POST": "skyscraper balance",
+                "STYL": "polished glass facade",
+                "KOUD": "high atmosphere fog",
+                "GRIT": "salt storm erosion",
+                "BYTE": "high-frequency bandwidth",
+                "FLOW": "marine jetstream routing"
+            }
+        },
+        "progression": {
+            "1": {
+                "class": "High-Elevation Signal Interceptor",
+                "choices": [
+                    {
+                        "type": "Aerodynamic Wave Diverter",
+                        "values": [
+                            "Salt Storms",
+                            "Police Swat Helicopters",
+                            "High-Altitude Jamming"
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "proficiencies": {
+        "skills": [
+            {
+                "name": "Skyline Infiltration",
+                "source": "Infiltration Protocol",
+                "modifier": "proficient"
+            },
+            {
+                "name": "Acoustic Laser Intercept",
+                "source": "Eavesdropping",
+                "modifier": "expertise"
+            }
+        ],
+        "detailedSkills": [
+            {
+                "isClassSkill": true,
+                "name": "Pneumatic Slipstream Tuning",
+                "keyAbility": "ATM",
+                "modifier": 6,
+                "abilityMod": 3,
+                "ranks": 3,
+                "miscMod": 0
+            },
+            {
+                "isClassSkill": true,
+                "name": "CEO Leverage Bargaining",
+                "keyAbility": "SOV",
+                "modifier": 1,
+                "abilityMod": 1,
+                "ranks": 0,
+                "miscMod": 0
+            },
+            {
+                "isClassSkill": false,
+                "name": "Outcast signal bluffing",
+                "keyAbility": "SOV",
+                "modifier": 4,
+                "abilityMod": 1,
+                "ranks": 3,
+                "miscMod": 0
+            },
+            {
+                "isClassSkill": false,
+                "name": "Skyscraper Exterior Climbing",
+                "keyAbility": "TCT",
+                "modifier": -1,
+                "abilityMod": -1,
+                "ranks": 0,
+                "miscMod": 0
+            },
+            {
+                "isClassSkill": true,
+                "name": "Bio-metric Distress Monitoring",
+                "keyAbility": "BIO",
+                "modifier": 10,
+                "abilityMod": 2,
+                "ranks": 8,
+                "miscMod": 0
+            }
+        ],
+        "saving_throws": [
+            "Brine Vapor Dissipation Fail-Safe",
+            "Sovereign Executive Leverage Guard"
+        ],
+        "armor": ["High-Altitude Aerodynamic Protective Shielding"],
+        "weapons": ["Laser Dazzler Sentries", "Pneumatic Dart-Injectors"],
+        "tools": ["Laser Microphones", "Coastal Frequency Scramblers"],
+        "languages": [
+            "Outcast Dock Binary Slang",
+            "Corporate Mainframe Root-Dialects"
+        ],
+        "loreCards": [
+            {
+                "cardId": "lore_card_1",
+                "type": "HAZARD",
+                "skillName": "PENTHOUSE_SWEEP",
+                "modifier": "CLASS V",
+                "subtitle": "Corporate Anti-Wiretap Frequency Sweeps:",
+                "description": "Boardroom bodyguards regularly sweep Aura Towers with high-voltage electromagnetic disruptors to detect and burn out eavesdropping mirrors.",
+                "footer": "[THREAT SHIELD] Active Anti-Scrambling"
+            }
+        ],
+        "loreRegisters": {
+            "savingThrowsHeader": "DATABASE DECRYPTION (+6) & CORPORATE LEVERAGE (+8)",
+            "savingThrowsText": "High processing speed allows rapid database wiping before decryption sweeps, while quantum mirrors protect the Outcast despair feeds.",
+            "toolsHeader": "LASER MICROPHONES, SKYSCRAPER CLAMPING GEAR",
+            "toolsText": "Includes remote light-beam sound decoders, frequency spectrum analyzers, and silent wind-anchored kinetic harnesses.",
+            "languagesHeader": "EXECUTIVE CODES & DOCK BINARY",
+            "languagesText": "Used to parse offshore bank transfer memos, secret mergers, and target schedules, translating them into tactical action orders.",
+            "combatHeader": "SIGNAL DISTORTION SHIELDING",
+            "combatText": "Equipped with Faraday grids and active decoy emitters to redirect incoming SWAT tracking systems."
+        }
+    },
+    "spellcasting": {
+        "sources": [
+            {
+                "source": "High-Altitude Intercept Aura: Sky Laser",
+                "ability": "Quantum Output",
+                "cantrips": [
+                    "Laser Scan",
+                    "Wind Intercept",
+                    "Frequency Hum",
+                    "Static Snicker"
+                ],
+                "known_spells": [
+                    "Corporate Signal Burnout",
+                    "Atmospheric Decoy Shield",
+                    "CEO Offshore Drain",
+                    "Laser Tap Overcharge"
+                ]
+            }
+        ]
+    },
+    "current": {
+        "xp": 180000,
+        "currentHp": 112,
+        "temporaryHp": 15,
+        "usedHitDice": { "d8": 1 },
+        "deathSaves": { "successes": 0, "failures": 0 },
+        "conditions": [],
+        "exhaustionLevel": 1,
+        "inspiration": true,
+        "activeEffects": ["HIGH_STATIC_CHARGE"],
+        "usedResources": { "Laser Taps": 1 },
+        "usedSpellSlots": {
+            "level_1": 1,
+            "level_2": 0,
+            "level_3": 0,
+            "level_4": 0,
+            "level_5": 0,
+            "level_6": 0,
+            "level_7": 0,
+            "level_8": 0,
+            "level_9": 0
+        },
+        "usedItemCharges": {},
+        "inventory": {
+            "currency": { "cp": 120, "sp": 50, "gp": 3400, "pp": 20 },
+            "items": {
+                "storm_spire": {
+                    "item_id": "high_altitude_laser_mic",
+                    "quantity": 1
+                },
+                "ozone_siphon": {
+                    "item_id": "coastal_scrambler",
+                    "quantity": 1
+                }
+            },
+            "loadout": {
+                "worn": ["storm_spire"],
+                "held": { "main_hand": "ozone_siphon", "off_hand": "" },
+                "attuned_items": ["storm_spire"]
+            }
+        }
+    },
+    "capabilities": [
+        {
+            "category": "ATMOSPHERE",
+            "skillAffiliation": "Wave Interception",
+            "rank": 4,
+            "effectName": "Wind Slipstream Transmission",
+            "effectDescription": "Ignores stormy maritime signal interference; siphons wind pressure to accelerate decryption speeds."
+        }
+    ],
+    "registries": [
+        {
+            "nodeId": "REGISTRY_NODE_01",
+            "title": "ACTIVE UNDERGROUND NETWORKS",
+            "items": [
+                {
+                    "title": "AURA TOWERS INFILTRATORS",
+                    "description": "A clandestine network of service workers and janitors inside executive buildings transmitting physical credentials to Nadir."
+                }
+            ]
+        }
+    ],
+    "arsenal": {
+        "weapons": [
+            {
+                "weaponId": "laser_scrambler",
+                "name": "Sunder Laser Scrambler",
+                "atkBonus": "+9",
+                "damage": "2d12 + 4 (kinetic/electric)",
+                "critical": "19-20 / x3",
+                "range": "300 ft / 1200 ft",
+                "weight": "1200 lbs",
+                "type": "Laser Sentry",
+                "size": "Large",
+                "specialProperties": "Launches high-intensity light beams to burn optic sensors of incoming Aegis security helicopters."
+            }
+        ],
+        "ammunition": [
+            {
+                "ammoId": "laser_slugs",
+                "label": "Optical Disruption Batteries",
+                "capacity": 20,
+                "currentCount": 12,
+                "lines": ["12x Charged Argon Cells", "Empty extra rack"]
+            }
+        ]
+    },
+    "outfitting": [
+        {
+            "pieceId": "wind_pylon_shield",
+            "name": "Slipstream Signal Deflector",
+            "location": "Terminal Pinnacle Chassis",
+            "type": "Deflector Shield",
+            "equipBonus": "+8 AC",
+            "isProficient": true,
+            "penalty": "None",
+            "weight": "150 lbs",
+            "speed": "No penalty",
+            "size": "Medium",
+            "maxDex": "No Max",
+            "specialProperties": "Increases structural defense values against heavy anti-vigilante projectile rounds."
+        }
+    ],
+    "psychology": {
+        "diagnostics": {
+            "insanity": 3,
+            "corruption": 2,
+            "synchronicity": 9,
+            "inspiration": 7
+        },
+        "supplies": {
+            "waterWine": 2,
+            "rations": 4,
+            "feed": 0,
+            "stabilizers": 5,
+            "bioOil": 3,
+            "weldingSlag": 2
+        },
+        "manifestations": "Operational security is stable. Salt storm grit is slightly taxing high-altitude thermal fans.",
+        "operativeNotes": {
+            "column1": "The laser tap arrays are recording private communications from the Apex Shipping Boardroom. The evidence of intentional ocean-bed pollution and forced slum clearance is indisputable.",
+            "column2": "Alert: Keep the decoy emitters active during the high-voltage salt storm. Any stray RF emission could pinpoint the terminal to corporate security drones."
+        },
+        "actions": [
+            {
+                "actionId": "ACT_1",
+                "name": "Fortify Laser Shields",
+                "type": "Half"
+            },
+            {
+                "actionId": "ACT_2",
+                "name": "Siphon Boardroom Audio",
+                "type": "Varies"
+            },
+            {
+                "actionId": "ACT_3",
+                "name": "Deploy Fake RF Decoys",
+                "type": "Full"
+            }
+        ]
+    }
+}

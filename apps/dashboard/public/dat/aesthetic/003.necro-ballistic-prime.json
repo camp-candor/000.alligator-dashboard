@@ -1,0 +1,358 @@
+{
+    "$schema": "./schemas/aesthetic_sovereignty_v4.schema.json",
+    "meta": {
+        "id": "aes_necro_ballistic_prime",
+        "name": "The Necro-Ballistic Covenant",
+        "version": "6.6.6",
+        "author": "METATRON_ARCHITECT_01",
+        "description": "A universe defined by the collision of biological decay and high-velocity kinetic energy. The dead do not rest; they accelerate.",
+        "strict_mode": true,
+        "inheritance": "PRESET_INDUSTRIAL_HARDCORE",
+        "hash": "0xDEADBEEF_KINETIC_KILL"
+    },
+
+    "__COMMENT_ALETHIC": "THE LAWS OF THE POSSIBLE. PHYSICS AS PUNISHMENT.",
+    "alethic": {
+        "physics_engine": {
+            "gravity": {
+                "vector": [0, -14.5, 0],
+                "description": "Gravity is heavier here. It drags the soul down. Jumping feels like lifting a coffin.",
+                "drag_coefficient": "LOW_ATMOSPHERE",
+                "terminal_velocity": "UNCAPPED"
+            },
+            "material_interactions": {
+                "flesh_on_concrete": {
+                    "friction": 0.8,
+                    "sound_event": "AUDIO_WET_SLAP_HEAVY",
+                    "particle_effect": "PARTICLE_BLOOD_SMEAR_DIRECTIONAL",
+                    "decal_persistence": "PERMANENT"
+                },
+                "metal_on_bone": {
+                    "friction": 0.2,
+                    "sound_event": "AUDIO_BONE_SNAP_REVERB",
+                    "spark_color": "#FFFFCC",
+                    "impact_response": "SHATTER"
+                }
+            },
+            "fluid_dynamics": {
+                "blood_viscosity": "COAGULATED_OIL",
+                "water_nature": "STAGNANT_POISON",
+                "splash_physics": "HIGH_VELOCITY_DROPLET"
+            },
+            "ballistics": {
+                "bullet_time": "NEVER",
+                "projectile_penetration": "ALWAYS_OVERPENETRATE",
+                "ricochet_chance": 0.4,
+                "tracers": "RADIOACTIVE_GREEN"
+            }
+        },
+
+        "rendering_pipeline": {
+            "geometry": {
+                "tessellation_mode": "JAGGED_EDGE",
+                "smoothing_groups": "DISABLED",
+                "micro_geometry": "RUST_FLAKING"
+            },
+            "lighting": {
+                "global_illumination": "NONE",
+                "ambient_occlusion": "GTAO_HEAVY",
+                "light_sources": [
+                    {
+                        "type": "STROBE",
+                        "decay": "INVERSE_SQUARE_RAPID",
+                        "color_temperature": "SODIUM_VAPOR_SICKNESS"
+                    },
+                    {
+                        "type": "MUZZLE_FLASH",
+                        "intensity": 5000.0,
+                        "duration": "1_FRAME"
+                    }
+                ],
+                "shadows": {
+                    "resolution": "4096_HARD",
+                    "softness": 0.0,
+                    "color": "#050000"
+                }
+            },
+            "materials": {
+                "flesh_shader": {
+                    "subsurface_scattering": {
+                        "enabled": true,
+                        "color": "#4A0000",
+                        "depth": "DEEP_BRUISE"
+                    },
+                    "roughness": "WET_SLIME",
+                    "normal_map_intensity": 2.0
+                },
+                "metal_shader": {
+                    "type": "ANISOTROPIC_BRUSHED",
+                    "patina": "RUST_LAYER_3",
+                    "reflectivity": "DULL_LEAD"
+                }
+            }
+        }
+    },
+
+    "__COMMENT_DEONTIC": "THE LAWS OF THE INTERFACE. THE HUD AS A SCAR.",
+    "deontic": {
+        "interface_paradigm": {
+            "style": "DIEGETIC_MALFUNCTION",
+            "surface_material": "CRACKED_GLASS_VISOR",
+            "refresh_rate": "59_HZ_DESYNC",
+            "boot_sequence": "BIOS_FAILURE_LOOP"
+        },
+        "typography": {
+            "primary_font": {
+                "family": "OCR_A_EXTENDED",
+                "weight": "HEAVY_BLEED",
+                "kerning": "ERRATIC",
+                "color": "#00FF00_PHOSPHOR_BURN"
+            },
+            "secondary_font": {
+                "family": "STENCIL_MILITARY_DECAY",
+                "texture": "SPRAY_PAINT_DRIP"
+            },
+            "error_text": {
+                "family": "HEX_DUMP",
+                "animation": "SCRAMBLE_ON_HOVER"
+            }
+        },
+        "hud_elements": {
+            "health_display": {
+                "type": "BIOMETRIC_WAVEFORM",
+                "state_healthy": "RHYTHMIC_PULSE",
+                "state_critical": "FIBRILLATION_CHAOS",
+                "color_logic": "GRADIENT_GREEN_TO_BLACK"
+            },
+            "ammo_counter": {
+                "type": "PHYSICAL_DIGIT_WHEEL",
+                "jam_probability": 0.05,
+                "low_ammo_warning": "AUDITORY_CLICK_ONLY"
+            },
+            "crosshair": {
+                "style": "LASER_DOT_JITTER",
+                "bloom_on_fire": "EXPAND_VIOLENTLY",
+                "color": "#FF0000_LASER"
+            },
+            "minimap": {
+                "status": "BANNED_BY_COVENANT",
+                "replacement": "AUDIO_SONAR_PING"
+            }
+        },
+        "feedback_systems": {
+            "damage_received": {
+                "screen_effect": "DIGITAL_ARTIFACT_TEAR",
+                "chromatic_aberration": 1.0,
+                "lense_distortion": "FISHEYE_IMPACT",
+                "color_inversion_duration": 0.1
+            },
+            "kill_confirmation": {
+                "sound": "AUDIO_CRUNCH_WET",
+                "visual": "BLOOD_SPLATTER_ON_LENS",
+                "persistence": 5.0
+            }
+        }
+    },
+
+    "__COMMENT_AXIOLOGICAL": "THE LAWS OF VALUE. THE TONE OF THE GRAVE.",
+    "axiological": {
+        "color_grading": {
+            "lookup_table": "LUT_NECRO_BALLISTIC_V2",
+            "white_point": "#D4D4D4",
+            "black_point": "#020202",
+            "saturation": {
+                "global": 0.4,
+                "red_channel": 1.5,
+                "green_channel": 0.8,
+                "blue_channel": 0.6
+            },
+            "contrast": "HIGH_CRUSH",
+            "tint": "SICKLY_GREEN_SHADOWS"
+        },
+        "post_processing": {
+            "grain": {
+                "enabled": true,
+                "type": "ISO_NOISE_DIGITAL",
+                "intensity": 0.35,
+                "size": "COARSE"
+            },
+            "bloom": {
+                "enabled": true,
+                "threshold": 0.8,
+                "intensity": 0.2,
+                "color": "#FFCC00_SODIUM"
+            },
+            "vignette": {
+                "color": "#000000",
+                "intensity": 0.6,
+                "smoothness": 0.2,
+                "pulsate_on_low_health": true
+            },
+            "motion_blur": {
+                "enabled": true,
+                "type": "PER_OBJECT",
+                "shutter_angle": 180,
+                "sample_count": 12
+            }
+        },
+        "audio_landscape": {
+            "mix_bias": "IMPACT_DOMINANT",
+            "dynamic_range": "COMPRESSED_LIMITER",
+            "ambient_bed": {
+                "layer_1": "LOW_FREQUENCY_HUM_60HZ",
+                "layer_2": "DISTANT_ARTILLERY",
+                "layer_3": "WET_DRIPPING_ECHO"
+            },
+            "foley_profile": {
+                "footsteps": "HEAVY_BOOT_ON_GRATING",
+                "fabric": "CORDURA_RUBBING",
+                "breathing": "GASPING_THROUGH_MASK"
+            },
+            "music_system": {
+                "genre": "INDUSTRIAL_NOISE_DOOM",
+                "instruments": [
+                    "DISTORTED_CELLO",
+                    "HYDRAULIC_PRESS",
+                    "SINE_WAVE_SUB"
+                ],
+                "tempo": "ARRHYTHMIC"
+            }
+        }
+    },
+
+    "__COMMENT_EPISTEMIC": "THE LAWS OF THE UNKNOWN. THE GLITCH AS TRUTH.",
+    "epistemic": {
+        "visibility": {
+            "fog_system": {
+                "type": "VOLUMETRIC_PARTICULATE",
+                "color": "#1A1A1A",
+                "density": "THICK",
+                "texture": "ROTTING_SPORES",
+                "light_scattering": 0.8
+            },
+            "draw_distance": {
+                "method": "HARD_CUTOFF",
+                "distance": "SHORT_RANGE",
+                "silhouette_mode": "ALWAYS_ON"
+            }
+        },
+        "glitch_architecture": {
+            "trigger_events": ["DAMAGE", "HIGH_SPEED", "DEATH"],
+            "visual_artifacts": [
+                "MACROBLOCKING",
+                "COLOR_CHANNEL_SHIFT",
+                "FRAME_TEARING",
+                "PIXEL_SORTING"
+            ],
+            "narrative_corruption": {
+                "text_replacement": "GARBAGE_CHARS",
+                "audio_stutter": "BUFFER_UNDERRUN"
+            }
+        },
+        "truth_filter": {
+            "mode": "UNRELIABLE_SENSOR",
+            "hallucination_chance": 0.1,
+            "description_bias": "PARANOID"
+        }
+    },
+
+    "__COMMENT_BESTIARY_AESTHETICS": "SPECIFIC RENDER RULES FOR ENTITIES",
+    "entity_overrides": {
+        "creature_alligator": {
+            "mesh_profile": "ARMORED_DREDGE",
+            "skin_texture": "CALCIFIED_ROT",
+            "movement_anim": "VIOLENT_TORQUE_SNAP",
+            "sound_profile": "HYDRAULIC_JAW_SLAM",
+            "eye_emission": "RADIOACTIVE_YELLOW"
+        },
+        "creature_dog": {
+            "mesh_profile": "STARVING_WIRE_FRAME",
+            "fur_shader": "MATTED_OIL_WIRE",
+            "movement_anim": "SKITTER_PANIC",
+            "sound_profile": "WET_COUGH_BARK"
+        },
+        "object_tv": {
+            "screen_shader": "CRT_RADIATION_LEAK",
+            "hum_volume": 0.8,
+            "static_texture": "NOISE_PATTERN_VOLATILE"
+        },
+        "effect_electricity": {
+            "geometry": "JAGGED_LINE_STRIP",
+            "color": ["#FFFFFF", "#00FFFF"],
+            "motion": "SPASMODIC_ARC",
+            "sound": "TEARING_CANVAS"
+        },
+        "object_christmas_lights": {
+            "wire_texture": "EXPOSED_COPPER_OXIDE",
+            "bulb_emission": "DYING_EMBER_PULSE",
+            "flicker_pattern": "SHORT_CIRCUIT_LOOP"
+        }
+    },
+
+    "__COMMENT_PARTICLE_LIBRARY": "THE DUST OF THE WORLD",
+    "particle_definitions": {
+        "blood_mist": {
+            "physics": "AEROSOL",
+            "color": "#880000",
+            "drag": 0.1,
+            "collision": true
+        },
+        "concrete_dust": {
+            "physics": "HEAVY_PARTICULATE",
+            "color": "#AAAAAA",
+            "count": "HIGH"
+        },
+        "sparks_impact": {
+            "physics": "BOUNCE_HIGH_VELOCITY",
+            "color": "GRADIENT_WHITE_TO_ORANGE",
+            "lifetime": 0.5
+        },
+        "necro_slime": {
+            "physics": "VISCOUS_DRIP",
+            "color": "#112200",
+            "stickiness": 1.0
+        }
+    },
+
+    "__COMMENT_DIRECTOR_INSTRUCTIONS": "AI NARRATION OVERRIDES",
+    "narrative_voice": {
+        "tone": ["CLINICAL", "VIOLENT", "DECAY_FOCUSED"],
+        "forbidden_words": [
+            "HOPE",
+            "SHINE",
+            "SMOOTH",
+            "GENTLE",
+            "FLOW",
+            "ELEGANT",
+            "HERO",
+            "VICTORY",
+            "SAFE",
+            "WARM",
+            "CLEAN"
+        ],
+        "mandatory_vocabulary": [
+            "IMPACT",
+            "SHRAPNEL",
+            "ROT",
+            "TORQUE",
+            "SLUDGE",
+            "GRIND",
+            "TEAR",
+            "VISCERA",
+            "BALLISTIC",
+            "TERMINAL",
+            "COAGULATE"
+        ],
+        "sentence_structure": "STACCATO_IMPACT"
+    },
+
+    "__COMMENT_WORLD_STATE": "GLOBAL VARIABLES FOR THE SHADER",
+    "global_uniforms": {
+        "u_TimeScale": 1.0,
+        "u_DecayFactor": 0.85,
+        "u_DirtLevel": 0.9,
+        "u_BloodSaturation": 1.2,
+        "u_FogDensity": 0.05,
+        "u_GlitchIntensity": 0.1
+    }
+}

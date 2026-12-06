@@ -1,0 +1,1227 @@
+---
+import type { PodDatabaseSchema } from '../types.ts';
+import PodHeaderCard from './PodHeaderCard.astro';
+import MonolithContainer from './MonolithContainer.astro';
+import WorkflowStepModal from './WorkflowStepModal.astro';
+
+interface PodDossierViewProps {
+  database: PodDatabaseSchema;
+}
+
+const { database } = Astro.props;
+
+const {
+  podIdentity,
+  monolithMetadata,
+  sectionTitles,
+  purpose,
+  methodAndWorkflow,
+  humanRolesAndLabor,
+  designPrimitives,
+  relationshipsAndContracts,
+  riskAndMitigation,
+  boundaryLimits,
+  successCriteria,
+  notesAndGovernance,
+} = database;
+const m = monolithMetadata;
+const s = sectionTitles;
+---
+
+<main class="max-w-[1400px] mx-auto px-4 py-6">
+  {/* Top Header Card */}
+  <PodHeaderCard podIdentity={podIdentity} />
+
+  {/* Row 1: Monolith 01 & Monolith 02 (2 Columns) */}
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+    {/* MONOLITH 01: POD IDENTITY & REASON FOR BEING */}
+    <MonolithContainer
+      id="monolith-01"
+      monolithNumber={m.monolith01.number}
+      code={m.monolith01.code}
+      headerTitle={m.monolith01.headerTitle}
+      innerTitle={m.monolith01.innerTitle}
+      bottomLeft={m.monolith01.bottomLeft}
+      bottomRight={m.monolith01.bottomRight}
+    >
+      <div class="space-y-4">
+        {/* Section 0 Identity Specification Table */}
+        <div class="border border-black bg-[#f6f3ec] p-3">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-2 pb-1 border-b border-black/20"
+          >
+            {s.identityTableTitle}
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs font-mono-code border-collapse">
+              <tbody>
+                <tr class="border-b border-black/15">
+                  <td class="py-1.5 pr-2 font-bold text-black uppercase w-1/3"
+                    >Pod Name</td
+                  >
+                  <td class="py-1.5 text-black">{podIdentity.podName}</td>
+                </tr>
+                <tr class="border-b border-black/15">
+                  <td class="py-1.5 pr-2 font-bold text-black uppercase"
+                    >Alternate / Node Name</td
+                  >
+                  <td class="py-1.5 text-black"
+                    >{podIdentity.alternateNodeName}</td
+                  >
+                </tr>
+                <tr class="border-b border-black/15">
+                  <td class="py-1.5 pr-2 font-bold text-black uppercase"
+                    >Macro-Node / Tier</td
+                  >
+                  <td class="py-1.5 text-black">
+                    {podIdentity.macroNode} ({podIdentity.tier})
+                  </td>
+                </tr>
+                <tr class="border-b border-black/15">
+                  <td class="py-1.5 pr-2 font-bold text-black uppercase"
+                    >Headcount (Human)</td
+                  >
+                  <td class="py-1.5 text-black">{podIdentity.headcount}</td>
+                </tr>
+                <tr class="border-b border-black/15">
+                  <td class="py-1.5 pr-2 font-bold text-black uppercase"
+                    >Pod Lead / Owner</td
+                  >
+                  <td class="py-1.5 text-black"
+                    >{podIdentity.podLeadAccountableOwner}</td
+                  >
+                </tr>
+                <tr class="border-b border-black/15">
+                  <td class="py-1.5 pr-2 font-bold text-black uppercase"
+                    >Primary AI / Compute Tooling</td
+                  >
+                  <td class="py-1.5 text-black"
+                    >{podIdentity.primaryAiComputeTooling}</td
+                  >
+                </tr>
+                <tr class="border-b border-black/15">
+                  <td class="py-1.5 pr-2 font-bold text-black uppercase"
+                    >One-Sentence Mission</td
+                  >
+                  <td
+                    class="py-1.5 text-black font-narrative text-[13px] leading-snug"
+                  >
+                    {podIdentity.oneSentenceMission}
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-1.5 pr-2 font-bold text-black uppercase"
+                    >Spec Version &amp; Date</td
+                  >
+                  <td class="py-1.5 text-black">
+                    {podIdentity.specVersion} (Last Updated: {
+                      podIdentity.lastUpdated
+                    })
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* Why it exists separately */}
+        <div
+          class="border-l-2 border-black pl-3.5 py-1 bg-white p-3 border border-black/20"
+        >
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5"
+          >
+            {s.whyPodExistsTitle}
+          </div>
+          <p class="font-narrative text-sm leading-relaxed text-black/90">
+            {purpose.whyThisPodExists}
+          </p>
+        </div>
+
+        {/* Accountable outcome */}
+        <div
+          class="border-l-2 border-black pl-3.5 py-1 bg-white p-3 border border-black/20"
+        >
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5"
+          >
+            {s.accountableOutcomeTitle}
+          </div>
+          <p class="font-narrative text-sm leading-relaxed text-black/90">
+            {purpose.accountableOutcome}
+          </p>
+        </div>
+      </div>
+    </MonolithContainer>
+
+    {/* MONOLITH 02: EXPLICIT SCOPE BOUNDARIES */}
+    <MonolithContainer
+      id="monolith-02"
+      monolithNumber={m.monolith02.number}
+      code={m.monolith02.code}
+      headerTitle={m.monolith02.headerTitle}
+      innerTitle={m.monolith02.innerTitle}
+      bottomLeft={m.monolith02.bottomLeft}
+      bottomRight={m.monolith02.bottomRight}
+    >
+      <div class="space-y-3.5">
+        <div
+          class="text-xs font-mono-code font-bold uppercase tracking-wider text-black pb-1 border-b border-black/20"
+        >
+          {s.outsidePurposeTitle}
+        </div>
+
+        {/* Explicit Outside Purposes Mapped Dynamically */}
+        {
+          purpose.explicitlyOutsidePurpose.map((item, idx) => (
+            <div class="border border-black p-3.5 bg-[#f6f3ec]">
+              <div class="flex items-start justify-between gap-2 mb-1.5">
+                <span class="font-mono-code font-bold text-xs uppercase tracking-tight text-black">
+                  {item.name}
+                </span>
+                <span class="border border-black bg-black text-[#fcf9f2] text-[10px] font-mono-code font-bold px-1.5 py-0.2 tracking-wider shrink-0">
+                  {item.scopeTag}
+                </span>
+              </div>
+              <p class="font-narrative text-xs md:text-sm leading-relaxed text-black/90">
+                {item.description}
+              </p>
+            </div>
+          ))
+        }
+
+        {/* Section 7 Boundary Conditions */}
+        <div class="border border-black p-3.5 bg-white space-y-2">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black pb-1 border-b border-black/20"
+          >
+            {boundaryLimits.sectionTitle || s.boundaryConditionsTitle}
+          </div>
+          <ul class="space-y-2 text-xs md:text-sm font-narrative text-black/90">
+            {
+              boundaryLimits.rules.map((rule, idx) => (
+                <li class="flex items-start gap-2">
+                  <span class="font-bold select-none">*</span>
+                  <span>{rule}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+    </MonolithContainer>
+  </div>
+
+  {
+    /* Row 2: MONOLITH 03 // 8-STEP SYSTEMIC WORKFLOW PROTOCOL & INTERNAL OPERATION (Full width) */
+  }
+  <div class="mb-6">
+    <MonolithContainer
+      id="monolith-03"
+      monolithNumber={m.monolith03.number}
+      code={m.monolith03.code}
+      headerTitle={m.monolith03.headerTitle}
+      innerTitle={m.monolith03.innerTitle}
+      bottomLeft={m.monolith03.bottomLeft}
+      bottomRight={m.monolith03.bottomRight}
+    >
+      {/* Full-width Stacked Steps */}
+      <div class="flex flex-col space-y-3.5 w-full mb-6">
+        {
+          methodAndWorkflow.steps.map((sStep, idx) => (
+            <button
+              type="button"
+              class="workflow-step-btn w-full text-left border border-black bg-white hover:bg-[#f6f3ec] p-4 transition-all duration-150 cursor-pointer shadow-[2px_2px_0px_0px_#000000] focus:outline-hidden"
+              data-step={JSON.stringify(sStep)}
+            >
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2 pb-2 border-b border-black/20">
+                <div class="flex items-center gap-2">
+                  <span class="bg-black text-[#fcf9f2] font-mono-code text-xs px-2 py-0.5 font-bold tracking-wider">
+                    STEP {sStep.step}
+                  </span>
+                  <span class="font-mono-code font-bold text-xs uppercase text-black/70">
+                    {sStep.protocol}
+                  </span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="text-[11px] font-mono-code text-black/70 font-semibold uppercase">
+                    {sStep.assignedRole}
+                  </span>
+                  <span class="border border-black bg-[#f6f3ec] text-black text-[10px] font-mono-code font-bold px-1.5 py-0.5 uppercase">
+                    {sStep.slaMinutes}m SLA
+                  </span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="w-4 h-4 text-black shrink-0"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <>
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="font-display font-black text-base md:text-lg uppercase tracking-tight text-black mb-1">
+                {sStep.title}
+              </div>
+
+              <p class="font-narrative text-xs md:text-sm text-black/90 leading-relaxed">
+                {sStep.description}
+              </p>
+
+              {sStep.checklist && sStep.checklist.length > 0 && (
+                <div class="mt-2.5 pt-2 border-t border-black/10 flex flex-wrap gap-2">
+                  {sStep.checklist.map((check, cIdx) => (
+                    <span class="inline-flex items-center gap-1 text-[11px] font-mono-code bg-[#f6f3ec] border border-black/20 px-2 py-0.5 text-black/80">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="w-3 h-3 text-black/70 shrink-0"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="m9 12 2 2 4-4" />
+                      </svg>
+                      <span>{check}</span>
+                    </span>
+                  ))}
+                </div>
+              )}
+            </button>
+          ))
+        }
+      </div>
+
+      {/* Section 2 Supplementary Documentation */}
+      <div
+        class="grid grid-cols-1 md:grid-cols-3 gap-4 border-t-2 border-black pt-4"
+      >
+        <div class="border border-black bg-[#f6f3ec] p-3.5">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5"
+          >
+            {s.toolingSpecificsTitle}
+          </div>
+          <p
+            class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+          >
+            {methodAndWorkflow.toolingSpecifics}
+          </p>
+        </div>
+
+        <div class="border border-black bg-[#f6f3ec] p-3.5">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5"
+          >
+            {s.failureModesTitle}
+          </div>
+          <ul class="space-y-2 text-xs md:text-sm font-narrative text-black/90">
+            {
+              methodAndWorkflow.knownFailureModes.map((item, idx) => (
+                <li class="flex items-start gap-1.5">
+                  <span class="font-bold select-none">*</span>
+                  <span>
+                    <strong>{item.failureMode}</strong> -- {item.mitigation}
+                  </span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+
+        <div class="border border-black bg-[#f6f3ec] p-3.5">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5"
+          >
+            {s.idleBlockedTitle}
+          </div>
+          <p
+            class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+          >
+            {methodAndWorkflow.idleBlockedBehavior}
+          </p>
+        </div>
+      </div>
+    </MonolithContainer>
+  </div>
+
+  {/* Row 3: MONOLITH 04 (Full width): HUMAN ROLES & DIVISION OF LABOR */}
+  <div class="mb-6">
+    <MonolithContainer
+      id="monolith-04"
+      monolithNumber={m.monolith04.number}
+      code={m.monolith04.code}
+      headerTitle={m.monolith04.headerTitle}
+      innerTitle={m.monolith04.innerTitle}
+      bottomLeft={m.monolith04.bottomLeft}
+      bottomRight={m.monolith04.bottomRight}
+    >
+      <div class="space-y-5">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {
+            humanRolesAndLabor.roles.map((role) => (
+              <div class="border border-black p-4 bg-white shadow-[2px_2px_0px_0px_#000]">
+                <div class="flex items-start justify-between gap-2 mb-2 pb-2 border-b border-black/20">
+                  <div>
+                    <span class="font-mono-code font-bold text-xs bg-black text-[#fcf9f2] px-2 py-0.5 uppercase tracking-wider">
+                      {role.roleCode}
+                    </span>
+                    <h4 class="font-display font-black text-lg uppercase tracking-tight text-black mt-1">
+                      {role.title}
+                    </h4>
+                  </div>
+                  <span class="border border-black bg-[#f6f3ec] text-black text-[10px] font-mono-code font-bold px-1.5 py-0.5 uppercase tracking-wider text-right">
+                    {role.tag}
+                  </span>
+                </div>
+
+                <div class="text-xs font-mono-code font-bold uppercase text-black/80 mb-2">
+                  {role.accountableType}
+                </div>
+
+                <p class="font-narrative text-xs md:text-sm text-black/90 leading-relaxed mb-3">
+                  {role.description}
+                </p>
+
+                <div class="border-t border-black/20 pt-2 mb-3">
+                  <div class="text-xs font-mono-code font-bold uppercase text-black mb-1">
+                    SIGN-OFF AUTHORITY
+                  </div>
+                  <p class="font-narrative text-xs md:text-sm text-black/90 leading-snug">
+                    {role.signOffAuthority}
+                  </p>
+                </div>
+
+                <div>
+                  <div class="text-xs font-mono-code font-bold uppercase text-black mb-1.5">
+                    CORE RESPONSIBILITIES:
+                  </div>
+                  <ul class="space-y-1">
+                    {role.responsibilities.map((resp, idx) => (
+                      <li class="flex items-start gap-1.5 text-xs font-mono-code text-black/90">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          class="w-3.5 h-3.5 text-black/70 shrink-0 mt-0.5"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <circle cx="12" cy="12" r="10" />
+                          <path d="m9 12 2 2 4-4" />
+                        </svg>
+                        <span>{resp}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+
+        {/* Why detection and correction are split */}
+        <div class="border border-black p-4 bg-[#f6f3ec]">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5 pb-1 border-b border-black/20"
+          >
+            {s.whySplitRolesTitle}
+          </div>
+          <p
+            class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+          >
+            {humanRolesAndLabor.whySplitRatherThanCombined}
+          </p>
+        </div>
+
+        {/* Tooling Summary */}
+        <div class="border border-black p-3 bg-white flex items-start gap-2">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-4 h-4 text-black shrink-0 mt-0.5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            ><path
+              d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+            ></path></svg
+          >
+          <div class="text-xs font-mono-code text-black/90">
+            <span class="font-bold uppercase"
+              >{s.primaryAiToolingSummaryTitle}
+            </span>
+            {humanRolesAndLabor.primaryAiComputeTooling}
+          </div>
+        </div>
+      </div>
+    </MonolithContainer>
+  </div>
+
+  {/* Row 4: MONOLITH 05: DESIGN PRIMITIVES MAPPING (Full width) */}
+  <div class="mb-6">
+    <MonolithContainer
+      id="monolith-05"
+      monolithNumber={m.monolith05.number}
+      code={m.monolith05.code}
+      headerTitle={m.monolith05.headerTitle}
+      innerTitle={m.monolith05.innerTitle}
+      bottomLeft={m.monolith05.bottomLeft}
+      bottomRight={m.monolith05.bottomRight}
+    >
+      <div class="space-y-4">
+        {/* 3.1 Intent */}
+        <div class="border border-black p-3.5 bg-white">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5 pb-1 border-b border-black/20"
+          >
+            3.1 INTENT
+          </div>
+          <p
+            class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+          >
+            {designPrimitives.intent}
+          </p>
+        </div>
+
+        {/* 3.2 Values as Boundary Conditions */}
+        <div class="border border-black p-3.5 bg-[#f6f3ec]">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-2 pb-1 border-b border-black/20"
+          >
+            3.2 VALUES AS BOUNDARY CONDITIONS
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            {
+              designPrimitives.valuesAsBoundaryConditions.map((val, idx) => (
+                <div class="border border-black bg-white p-3">
+                  <div class="text-xs font-mono-code font-bold uppercase text-black mb-1">
+                    {val.label}
+                  </div>
+                  <p class="font-narrative text-xs leading-relaxed text-black/90">
+                    {val.text}
+                  </p>
+                </div>
+              ))
+            }
+          </div>
+        </div>
+
+        {/* 3.3 Back-Brief & Weaker-Signal Risk Mitigation */}
+        <div
+          class={`grid grid-cols-1 ${designPrimitives.backBrief.podToShowrunnerBackBrief || designPrimitives.backBrief.externalBackBrief ? 'md:grid-cols-3' : 'md:grid-cols-2'} gap-4`}
+        >
+          <div class="border border-black p-3.5 bg-white">
+            <div
+              class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5 pb-1 border-b border-black/20"
+            >
+              3.3 INTERNAL BACK-BRIEF PASS
+            </div>
+            <p
+              class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+            >
+              {designPrimitives.backBrief.internalBackBrief}
+            </p>
+          </div>
+
+          {
+            designPrimitives.backBrief.podToShowrunnerBackBrief && (
+              <div class="border border-black p-3.5 bg-white">
+                <div class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5 pb-1 border-b border-black/20">
+                  POD-TO-SHOWRUNNER BACK-BRIEF (TITLES & END CRAWLS)
+                </div>
+                <p class="font-narrative text-xs md:text-sm leading-relaxed text-black/90">
+                  {designPrimitives.backBrief.podToShowrunnerBackBrief}
+                </p>
+              </div>
+            )
+          }
+
+          {
+            designPrimitives.backBrief.externalBackBrief && (
+              <div class="border border-black p-3.5 bg-white">
+                <div class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5 pb-1 border-b border-black/20">
+                  EXTERNAL / INTER-POD BACK-BRIEF
+                </div>
+                <p class="font-narrative text-xs md:text-sm leading-relaxed text-black/90">
+                  {designPrimitives.backBrief.externalBackBrief}
+                </p>
+              </div>
+            )
+          }
+
+          <div class="border border-black p-3.5 bg-white">
+            <div
+              class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5 pb-1 border-b border-black/20"
+            >
+              WEAKER-SIGNAL RISK MITIGATION
+            </div>
+            <p
+              class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+            >
+              {designPrimitives.backBrief.weakerSignalRiskMitigation}
+            </p>
+          </div>
+        </div>
+
+        {/* 3.4 Global Read / Local Write */}
+        <div class="border border-black p-3.5 bg-[#f6f3ec]">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-2 pb-1 border-b border-black/20"
+          >
+            3.4 GLOBAL READ / LOCAL WRITE
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <div class="border border-black bg-white p-2.5">
+              <span
+                class="font-mono-code font-bold text-[11px] uppercase block mb-1"
+              >
+                Private Working State
+              </span>
+              <p class="font-narrative text-xs text-black/90">
+                {designPrimitives.globalReadLocalWrite.privateWorkingState}
+              </p>
+            </div>
+            <div class="border border-black bg-white p-2.5">
+              <span
+                class="font-mono-code font-bold text-[11px] uppercase block mb-1"
+              >
+                Finalized Write
+              </span>
+              <p class="font-narrative text-xs text-black/90">
+                {designPrimitives.globalReadLocalWrite.finalizedWrite}
+              </p>
+            </div>
+            <div class="border border-black bg-white p-2.5">
+              <span
+                class="font-mono-code font-bold text-[11px] uppercase block mb-1"
+              >
+                Read Access
+              </span>
+              <p class="font-narrative text-xs text-black/90">
+                {designPrimitives.globalReadLocalWrite.readAccess}
+              </p>
+            </div>
+            <div class="border border-black bg-white p-2.5">
+              <span
+                class="font-mono-code font-bold text-[11px] uppercase block mb-1"
+              >
+                No Downstream Mutation
+              </span>
+              <p class="font-narrative text-xs text-black/90">
+                {designPrimitives.globalReadLocalWrite.noDownstreamMutation}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* 3.5 Strict Contracts */}
+        <div class="border border-black p-3.5 bg-white">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-2 pb-1 border-b border-black/20"
+          >
+            3.5 STRICT CONTRACTS
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <div class="border border-black bg-[#f6f3ec] p-2.5">
+              <span
+                class="font-mono-code font-bold text-xs uppercase block mb-1"
+              >
+                Formal Input Contract
+              </span>
+              <p class="font-narrative text-xs leading-relaxed text-black/90">
+                {designPrimitives.strictContracts.formalInputContract}
+              </p>
+            </div>
+            <div class="border border-black bg-[#f6f3ec] p-2.5">
+              <span
+                class="font-mono-code font-bold text-xs uppercase block mb-1"
+              >
+                Formal Output Contract
+              </span>
+              <p class="font-narrative text-xs leading-relaxed text-black/90">
+                {designPrimitives.strictContracts.formalOutputContract}
+              </p>
+            </div>
+            <div class="border border-black bg-[#f6f3ec] p-2.5">
+              <span
+                class="font-mono-code font-bold text-xs uppercase block mb-1"
+              >
+                Contract Change Process
+              </span>
+              <p class="font-narrative text-xs leading-relaxed text-black/90">
+                {designPrimitives.strictContracts.contractChangeProcess}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* 3.6 Event-Driven Triggers & 3.7 Black-Box Autonomy */}
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="border border-black p-3.5 bg-white">
+            <div
+              class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5 pb-1 border-b border-black/20"
+            >
+              3.6 EVENT-DRIVEN TRIGGERS
+            </div>
+            <ul class="space-y-1.5 text-xs font-mono-code text-black/90">
+              <li>
+                <strong>TRIGGER TO BEGIN WORK: </strong>
+                {designPrimitives.eventDrivenTriggers.triggerToBeginWork}
+              </li>
+              <li>
+                <strong>TRIGGER DOWNSTREAM: </strong>
+                {
+                  designPrimitives.eventDrivenTriggers
+                    .triggerOutputCausesDownstream
+                }
+              </li>
+            </ul>
+          </div>
+
+          <div class="border border-black p-3.5 bg-white">
+            <div
+              class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5 pb-1 border-b border-black/20"
+            >
+              3.7 BLACK-BOX AUTONOMY
+            </div>
+            <p
+              class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+            >
+              {designPrimitives.blackBoxAutonomy}
+            </p>
+          </div>
+        </div>
+      </div>
+    </MonolithContainer>
+  </div>
+
+  {/* Row 5: MONOLITH 06: CROSS-POD INTERFACE & I/O CONTRACT MATRIX */}
+  <div class="mb-6">
+    <MonolithContainer
+      id="monolith-06"
+      monolithNumber={m.monolith06.number}
+      code={m.monolith06.code}
+      headerTitle={m.monolith06.headerTitle}
+      innerTitle={m.monolith06.innerTitle}
+      bottomLeft={m.monolith06.bottomLeft}
+      bottomRight={m.monolith06.bottomRight}
+    >
+      <div class="space-y-5">
+        {/* 4.1 Upstream Dependencies Table */}
+        <div>
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5"
+          >
+            4.1 UPSTREAM DEPENDENCIES (WHAT THIS POD RECEIVES)
+          </div>
+          <div class="overflow-x-auto border border-black">
+            <table
+              class="w-full text-xs font-mono-code border-collapse bg-white"
+            >
+              <thead>
+                <tr class="bg-black text-[#fcf9f2] text-left">
+                  <th class="p-2 uppercase">Upstream Pod</th>
+                  <th class="p-2 uppercase">What It Supplies</th>
+                  <th class="p-2 uppercase">Schema / Version</th>
+                  <th class="p-2 uppercase">Failure Impact</th>
+                </tr>
+              </thead>
+              <tbody>
+                {
+                  relationshipsAndContracts.upstreamDependencies.map(
+                    (dep, idx) => (
+                      <tr class="border-b border-black/15">
+                        <td class="p-2 font-bold">{dep.upstreamPod}</td>
+                        <td class="p-2">{dep.supplies}</td>
+                        <td class="p-2">{dep.schemaVersion}</td>
+                        <td class="p-2 text-black/80">{dep.failureImpact}</td>
+                      </tr>
+                    ),
+                  )
+                }
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* 4.2 Downstream Dependents Table */}
+        <div>
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5"
+          >
+            4.2 DOWNSTREAM DEPENDENTS (WHO RECEIVES FROM THIS POD)
+          </div>
+          <div class="overflow-x-auto border border-black">
+            <table
+              class="w-full text-xs font-mono-code border-collapse bg-white"
+            >
+              <thead>
+                <tr class="bg-black text-[#fcf9f2] text-left">
+                  <th class="p-2 uppercase">Downstream Pod</th>
+                  <th class="p-2 uppercase">What It Consumes</th>
+                  <th class="p-2 uppercase">Schema / Version</th>
+                  <th class="p-2 uppercase">Constraint Imposed</th>
+                </tr>
+              </thead>
+              <tbody>
+                {
+                  relationshipsAndContracts.downstreamDependents.map(
+                    (dep, idx) => (
+                      <tr class="border-b border-black/15">
+                        <td class="p-2 font-bold">{dep.downstreamPod}</td>
+                        <td class="p-2">{dep.consumes}</td>
+                        <td class="p-2">{dep.schemaVersion}</td>
+                        <td class="p-2 text-black/80">
+                          {dep.constraintImposed}
+                        </td>
+                      </tr>
+                    ),
+                  )
+                }
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        {/* 4.3 & 4.4 Narrative Details */}
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="border border-black p-3 bg-[#f6f3ec]">
+            <div
+              class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1"
+            >
+              4.3 PARALLEL / NON-DEPENDENT RELATIONSHIPS
+            </div>
+            <p
+              class="font-narrative text-xs md:text-sm text-black/90 leading-relaxed"
+            >
+              {relationshipsAndContracts.parallelRelationships}
+            </p>
+          </div>
+
+          <div class="border border-black p-3 bg-[#f6f3ec]">
+            <div
+              class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1"
+            >
+              4.4 MACRO-NODE STRUCTURE POSITION
+            </div>
+            <p
+              class="font-narrative text-xs md:text-sm text-black/90 leading-relaxed"
+            >
+              {relationshipsAndContracts.macroNodeStructurePosition}
+            </p>
+          </div>
+        </div>
+
+        {/* 5.1 & 5.2 I/O Tables */}
+        <div
+          class="grid grid-cols-1 lg:grid-cols-2 gap-4 pt-2 border-t border-black/20"
+        >
+          <div>
+            <div
+              class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5"
+            >
+              5.1 INPUTS RECEIVED
+            </div>
+            <div class="overflow-x-auto border border-black">
+              <table
+                class="w-full text-xs font-mono-code border-collapse bg-white"
+              >
+                <thead>
+                  <tr class="bg-black text-[#fcf9f2] text-left">
+                    <th class="p-2 uppercase">Input</th>
+                    <th class="p-2 uppercase">Source Pod</th>
+                    <th class="p-2 uppercase">Format</th>
+                    <th class="p-2 uppercase">Schema</th>
+                    <th class="p-2 uppercase">Req?</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {
+                    relationshipsAndContracts.inputsReceived.map((inp, idx) => (
+                      <tr class="border-b border-black/15">
+                        <td class="p-2 font-bold">{inp.input}</td>
+                        <td class="p-2">{inp.sourcePod}</td>
+                        <td class="p-2">{inp.format}</td>
+                        <td class="p-2">{inp.schemaVersion}</td>
+                        <td class="p-2 font-bold">{inp.requiredOrOptional}</td>
+                      </tr>
+                    ))
+                  }
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div>
+            <div
+              class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1.5"
+            >
+              5.2 OUTPUTS PRODUCED
+            </div>
+            <div class="overflow-x-auto border border-black">
+              <table
+                class="w-full text-xs font-mono-code border-collapse bg-white"
+              >
+                <thead>
+                  <tr class="bg-black text-[#fcf9f2] text-left">
+                    <th class="p-2 uppercase">Output</th>
+                    <th class="p-2 uppercase">Destination</th>
+                    <th class="p-2 uppercase">Format</th>
+                    <th class="p-2 uppercase">Schema</th>
+                    <th class="p-2 uppercase">Immutable</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {
+                    relationshipsAndContracts.outputsProduced.map(
+                      (outp, idx) => (
+                        <tr class="border-b border-black/15">
+                          <td class="p-2 font-bold">{outp.output}</td>
+                          <td class="p-2">{outp.destination}</td>
+                          <td class="p-2">{outp.format}</td>
+                          <td class="p-2">{outp.schemaVersion}</td>
+                          <td class="p-2 font-bold">{outp.immutable}</td>
+                        </tr>
+                      ),
+                    )
+                  }
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </MonolithContainer>
+  </div>
+
+  {/* Row 6: MONOLITH 07: RISK ARCHITECTURE & DEFECT CIRCUIT BREAKERS */}
+  <div class="mb-6">
+    <MonolithContainer
+      id="monolith-07"
+      monolithNumber={m.monolith07.number}
+      code={m.monolith07.code}
+      headerTitle={m.monolith07.headerTitle}
+      innerTitle={m.monolith07.innerTitle}
+      bottomLeft={m.monolith07.bottomLeft}
+      bottomRight={m.monolith07.bottomRight}
+    >
+      <div class="space-y-4">
+        <div class="border-2 border-black bg-white p-4">
+          <div
+            class="flex items-start gap-2 mb-2 pb-1 border-b border-black/20"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-4 h-4 text-black shrink-0 mt-0.5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              ><polygon
+                points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"
+              ></polygon><line x1="12" y1="8" x2="12" y2="12"></line><line
+                x1="12"
+                y1="16"
+                x2="12.01"
+                y2="16"></line></svg
+            >
+            <span
+              class="font-mono-code font-bold text-xs uppercase tracking-wider text-black"
+            >
+              {s.singleBiggestFailureTitle}
+            </span>
+          </div>
+          <p
+            class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+          >
+            {riskAndMitigation.singleBiggestFailureMode}
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="border border-black bg-[#f6f3ec] p-3.5">
+            <div class="flex items-center gap-2 mb-1.5">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-4 h-4 text-black shrink-0 mt-0.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                ><path
+                  d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"
+                ></path><line x1="12" y1="9" x2="12" y2="13"></line><line
+                  x1="12"
+                  y1="17"
+                  x2="12.01"
+                  y2="17"></line></svg
+              >
+              <span
+                class="font-mono-code font-bold text-xs uppercase tracking-wider text-black"
+              >
+                {s.weakerSignalTitle}
+              </span>
+            </div>
+            <p
+              class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+            >
+              {riskAndMitigation.weakerSignalRiskThreat}
+            </p>
+          </div>
+
+          <div class="border border-black bg-[#f6f3ec] p-3.5">
+            <div class="flex items-center gap-2 mb-1.5">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-4 h-4 text-black shrink-0 mt-0.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                ><path
+                  d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                ></path></svg
+              >
+              <span
+                class="font-mono-code font-bold text-xs uppercase tracking-wider text-black"
+              >
+                {s.mitigationTitle}
+              </span>
+            </div>
+            <p
+              class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+            >
+              {riskAndMitigation.mitigationUsed}
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="border border-black bg-white p-3.5">
+            <div
+              class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1"
+            >
+              {s.costErrorTitle}
+            </div>
+            <p
+              class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+            >
+              {riskAndMitigation.costOfUndetectedError}
+            </p>
+          </div>
+
+          <div class="border border-black bg-white p-3.5">
+            <div
+              class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-1"
+            >
+              {s.escalationTitle}
+            </div>
+            <p
+              class="font-narrative text-xs md:text-sm leading-relaxed text-black/90"
+            >
+              {riskAndMitigation.escalationPath}
+            </p>
+          </div>
+        </div>
+      </div>
+    </MonolithContainer>
+  </div>
+
+  {
+    /* Row 7: MONOLITH 08: SUCCESS CRITERIA, OPEN QUESTIONS & VERSION GOVERNANCE */
+  }
+  <div>
+    <MonolithContainer
+      id="monolith-08"
+      monolithNumber={m.monolith08.number}
+      code={m.monolith08.code}
+      headerTitle={m.monolith08.headerTitle}
+      innerTitle={m.monolith08.innerTitle}
+      bottomLeft={m.monolith08.bottomLeft}
+      bottomRight={m.monolith08.bottomRight}
+    >
+      <div class="space-y-5">
+        {/* Section 8 Success Criteria */}
+        <div class="border border-black p-4 bg-white">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-2 pb-1 border-b border-black/20"
+          >
+            {s.successCriteriaTitle}
+          </div>
+          <ul
+            class="space-y-2 text-xs md:text-sm font-narrative text-black/90 mb-3"
+          >
+            <li class="flex items-start gap-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-3.5 h-3.5 text-black/70 shrink-0 mt-0.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                ><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"
+                ></path></svg
+              >
+              <span>{successCriteria.assemblySuccessRule}</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-3.5 h-3.5 text-black/70 shrink-0 mt-0.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                ><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"
+                ></path></svg
+              >
+              <span>{successCriteria.returnedShotRule}</span>
+            </li>
+          </ul>
+
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2 border-t border-black/20"
+          >
+            <div class="bg-[#f6f3ec] p-2.5 border border-black">
+              <span
+                class="font-mono-code font-bold text-xs uppercase block mb-1"
+              >
+                {s.contractSuccessLabel}
+              </span>
+              <p class="font-narrative text-xs text-black/90">
+                {successCriteria.contractSuccess}
+              </p>
+            </div>
+            <div class="bg-[#f6f3ec] p-2.5 border border-black">
+              <span
+                class="font-mono-code font-bold text-xs uppercase block mb-1"
+              >
+                {s.intentSuccessLabel}
+              </span>
+              <p class="font-narrative text-xs text-black/90">
+                {successCriteria.intentSuccess}
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="mt-3 bg-[#fef2f2] border border-[#ef4444] p-3 text-xs md:text-sm font-narrative text-black"
+          >
+            <span
+              class="font-mono-code font-bold text-xs uppercase block mb-1 text-[#991b1b]"
+            >
+              {s.concreteDivergenceTitle}
+            </span>
+            {successCriteria.concreteDivergenceCase}
+          </div>
+        </div>
+
+        {/* Section 9 Open Questions / Notes */}
+        <div class="border border-black p-4 bg-[#f6f3ec]">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-2 pb-1 border-b border-black/20"
+          >
+            {s.openQuestionsTitle}
+          </div>
+          <ul class="space-y-2 text-xs md:text-sm font-narrative text-black/90">
+            {
+              notesAndGovernance.openQuestionsAndNotes.map((note, idx) => (
+                <li class="flex items-start gap-2">
+                  <span class="font-bold select-none">*</span>
+                  <span>{note}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+
+        {/* Section 10 Version History & Change Control */}
+        <div class="border border-black p-4 bg-white">
+          <div
+            class="text-xs font-mono-code font-bold uppercase tracking-wider text-black mb-2 pb-1 border-b border-black/20"
+          >
+            {s.versionControlTitle}
+          </div>
+          <div class="overflow-x-auto border border-black mb-3">
+            <table
+              class="w-full text-xs font-mono-code border-collapse bg-white"
+            >
+              <thead>
+                <tr class="bg-black text-[#fcf9f2] text-left">
+                  <th class="p-2 uppercase">Spec Version</th>
+                  <th class="p-2 uppercase">Date</th>
+                  <th class="p-2 uppercase">Changed By</th>
+                  <th class="p-2 uppercase">Summary of Changes</th>
+                  <th class="p-2 uppercase">Contract Impact (Y/N)</th>
+                </tr>
+              </thead>
+              <tbody>
+                {
+                  notesAndGovernance.versionHistoryTable.map((row, idx) => (
+                    <tr class="border-b border-black/15">
+                      <td class="p-2 font-bold">{row.specVersion}</td>
+                      <td class="p-2">{row.date}</td>
+                      <td class="p-2">{row.changedBy}</td>
+                      <td class="p-2">{row.summary}</td>
+                      <td class="p-2 font-bold">{row.contractImpact}</td>
+                    </tr>
+                  ))
+                }
+              </tbody>
+            </table>
+          </div>
+
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono-code text-black/90 pt-1"
+          >
+            <div>
+              <span class="font-bold uppercase block mb-0.5"
+                >{s.deprecationPolicyLabel}</span
+              >
+              <p class="font-narrative text-xs">
+                {notesAndGovernance.deprecationPolicy}
+              </p>
+            </div>
+            <div>
+              <span class="font-bold uppercase block mb-0.5"
+                >{s.ownerRecordLabel}</span
+              >
+              <p class="font-narrative text-xs">
+                {notesAndGovernance.ownerOfThisRecord}
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </MonolithContainer>
+  </div>
+
+  {/* Global Interactive Protocol Modal */}
+  <WorkflowStepModal />
+</main>

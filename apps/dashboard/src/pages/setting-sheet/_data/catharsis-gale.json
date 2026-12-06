@@ -1,0 +1,143 @@
+{
+    "meta": {
+        "character_id": "catharsis-gale",
+        "user_id": "usr_analyst_zephyr",
+        "schemaVersion": "5.1",
+        "active_sources": ["NADIR_INFRA_V4"],
+        "createdAt": "2024-03-21T08:00:00Z",
+        "updatedAt": "2026-07-05T14:30:00Z"
+    },
+    "identity": {
+        "name": "Beachfront Drainage Audio Tap V4",
+        "alignment": "Vigilante Acoustic Overcharge",
+        "background": "Beach Sewer Pipeline Siphon",
+        "species": "Underwater High-Gain Interceptor"
+    },
+    "description": {
+        "age": 2,
+        "height": "Length: 4.8 meters",
+        "weight": "Terminal Core: 1.5 Metric Tons",
+        "eyes": "Primary Star Class: Sub-marine sonar laser scan",
+        "skin": "Crust bedrock bedrock: Saltwater-proof titanium-composite casing",
+        "hair": "Atmosphere composition: Ammonia-cooled thermal heatsinks",
+        "nationality": "Aura Marina Beachfront Sewer Grid"
+    },
+    "personality": {
+        "traits": "Installed in secret deep within the saltwater drain conduits of seaside executive estates. Actively siphons floor vibration acoustics to rebuild high-fidelity boardroom discussions.",
+        "ideals": "Strategic Yields: Damning voice logs of executive collusion, illegal toxic dumping orders, and black-market shipping contracts.",
+        "bonds": "Boundary Regions: Suspended inside the main sewage overflow valve under the CEO's beachfront villa 'The Golden Pavilion'.",
+        "flaws": "Planar fractures: Susceptible to extreme high-tide sea flows and automatic pipeline chemical flushes."
+    },
+    "vitalRecords": {
+        "gender": "Field Operative Zephyr",
+        "placeOfBirth": "AURA MARINA SHORELINE LABS",
+        "dateOfBirth": "Epoch III, Cycle 12",
+        "employerAffiliation": "NADIR VIGILANTE SECTOR"
+    },
+    "notes": "An active underwater audio-interception tap siphoning boardroom acoustics from the coastal villas of Aura Marina's elite CEOs. Using high-frequency quantum sensor needles, it translates structural concrete vibrations back into crystal-clear conversations. It completely bypasses corporate cybersecurity scans by routing through the raw, unmonitored neural distress signatures of local slum outcasts.",
+    "definition": {
+        "abilityScoreGeneration": {
+            "method": "StandardArray",
+            "scores": {
+                "Strength": 10,
+                "Dexterity": 18,
+                "Constitution": 12,
+                "Intelligence": 14,
+                "Wisdom": 10,
+                "Charisma": 11
+            }
+        },
+        "progression": {}
+    },
+    "proficiencies": {
+        "skills": [
+            {
+                "name": "Ocean-Silt Insertion",
+                "source": "Under-Dock Infiltration",
+                "modifier": "proficient"
+            }
+        ],
+        "saving_throws": ["Brine Vapor Dissipation Fail-Safe"],
+        "armor": ["Saltwater Corrosion Resistant Deflector Shelling"],
+        "weapons": ["Acoustic Resonator Disruptors", "Brine Jet Injectors"],
+        "tools": ["Drainage Pipeline Senders", "Hydrophone Arrays"],
+        "languages": [
+            "Outcast Dock Binary Slang",
+            "Corporate Mainframe Root-Dialects"
+        ]
+    },
+    "spellcasting": {
+        "sources": [
+            {
+                "source": "Sewer Interception Grid",
+                "ability": "Quantum Output",
+                "cantrips": ["Sonic Ripple", "Silt Scan", "Gurgle", "Line Hum"],
+                "known_spells": [
+                    "Sewer Silt Overflow",
+                    "Boardroom Sound Leak",
+                    "Drainage Gate Force Lock",
+                    "Acoustic Feedback Spike"
+                ]
+            }
+        ]
+    },
+    "current": {
+        "xp": 95000,
+        "currentHp": 85,
+        "temporaryHp": 10,
+        "usedHitDice": { "d8": 0 },
+        "deathSaves": { "successes": 0, "failures": 0 },
+        "conditions": [],
+        "exhaustionLevel": 0,
+        "inspiration": true,
+        "activeEffects": ["SALTWATER_SUBMERGED"],
+        "usedResources": {},
+        "usedSpellSlots": {
+            "level_1": 0,
+            "level_2": 0,
+            "level_3": 0,
+            "level_4": 0,
+            "level_5": 0,
+            "level_6": 0,
+            "level_7": 0,
+            "level_8": 0,
+            "level_9": 0
+        },
+        "usedItemCharges": {},
+        "inventory": {
+            "currency": { "cp": 80, "sp": 30, "gp": 1100, "pp": 5 },
+            "items": {
+                "hydrophone_probe": {
+                    "item_id": "boardroom_vibration_hydrophone",
+                    "quantity": 1
+                }
+            },
+            "loadout": {
+                "worn": ["hydrophone_probe"],
+                "held": { "main_hand": "hydrophone_probe", "off_hand": "" },
+                "attuned_items": ["hydrophone_probe"]
+            }
+        }
+    },
+    "psychology": {
+        "diagnostics": {
+            "insanity": 2,
+            "corruption": 4,
+            "synchronicity": 8,
+            "inspiration": 5
+        },
+        "supplies": {
+            "waterWine": 2,
+            "rations": 3,
+            "feed": 0,
+            "stabilizers": 4,
+            "bioOil": 2,
+            "weldingSlag": 1
+        },
+        "manifestations": "Slight marine algae buildup on hydrophone needles; diagnostic acoustic siphons are transmitting perfectly clear sound.",
+        "operativeNotes": {
+            "column1": "We have intercepted private conversations regarding the cover-up of last month's under-dock toxic waste spills. The CEO of Aura Petrochemical explicitly ordered the security squads to sweep and evict the shoreline shantytown.",
+            "column2": "Acoustic signatures are crystal-clear. The target's next yacht departure is scheduled for Friday. Proceeding to synchronize blackmail delivery payload."
+        }
+    }
+}

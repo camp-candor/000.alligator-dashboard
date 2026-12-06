@@ -1,0 +1,251 @@
+---
+import { DEFAULT_DOSSIER_DATABASE } from '../data/dossierSchema';
+const database = DEFAULT_DOSSIER_DATABASE;
+const protocol = database.tenPhaseProtocol;
+---
+
+<section class="border-2 border-black bg-[#fcf9f2] text-black font-mono">
+  {/* Header Bar */}
+  <div
+    class="bg-black text-[#fcf9f2] px-3 py-2 flex items-center justify-between text-xs font-bold border-b-2 border-black"
+  >
+    <div class="flex items-center space-x-2">
+      <span class="w-2.5 h-2.5 bg-white inline-block"></span>
+      <span class="font-display font-black tracking-tight text-sm">
+        {protocol.headerBarTitle || '10-PHASE ACTOR & STRUCTURAL ARCHITECTURE'}
+      </span>
+    </div>
+    <span class="text-[10px] text-stone-400 font-mono font-normal">
+      {protocol.phases?.length || 10}
+      {protocol.headerBarSuffix || 'PHASES ACTIVE'}
+    </span>
+  </div>
+
+  <div class="p-4 md:p-6 space-y-8">
+    {/* Document Title & Philosophical Header */}
+    <div class="border-b-2 border-black pb-5">
+      <div
+        class="text-[#ba1a1a] text-xs font-black tracking-widest uppercase mb-1 flex items-center space-x-1.5"
+      >
+        <span class="w-2 h-2 bg-[#ba1a1a] inline-block"></span>
+        <span
+          >{protocol.manualCode || 'CRITICAL ACTOR MANUAL // DOSSIER 035'}</span
+        >
+      </div>
+      <h2
+        class="font-display font-black text-2xl sm:text-3xl text-black tracking-tight"
+      >
+        {
+          protocol.title ||
+            'Building Character 035: Prometheus Postmodern Daughtry'
+        }
+      </h2>
+      <h3 class="font-mono font-bold text-xs sm:text-sm text-stone-800 mt-1">
+        {
+          protocol.subtitle ||
+            'The Roadside Hustler / CEO of the Leviathan | Philosophy: Thomas Hobbes (Leviathan & The State of Nature)'
+        }
+      </h3>
+
+      {/* Core Introduction Text */}
+      <div
+        class="font-serif-reading text-xs sm:text-[13px] text-stone-900 leading-relaxed mt-4 space-y-3"
+      >
+        {
+          protocol.preamble?.map((paragraph, index) => {
+            const isLast = index === protocol.preamble.length - 1;
+            if (isLast) {
+              return (
+                <p
+                  key={index}
+                  class="border-l-2 border-black pl-3 py-1 font-mono text-xs text-black font-semibold bg-[#f6f3ec]"
+                >
+                  {paragraph}
+                </p>
+              );
+            }
+            return <p key={index}>{paragraph}</p>;
+          })
+        }
+      </div>
+    </div>
+
+    {/* Dynamic 10 Phases Rendering */}
+    <div class="space-y-6">
+      {
+        protocol.phases?.map((phase) => {
+          const isPhase10 = phase.number === '10';
+          return (
+            <div
+              key={phase.number}
+              class={`border ${
+                isPhase10 ? 'border-2 border-[#ba1a1a]' : 'border-black'
+              } p-4 bg-[#fcf9f2] space-y-4`}
+            >
+              {/* Phase Header */}
+              <div
+                class={`flex flex-wrap items-center justify-between border-b ${
+                  isPhase10 ? 'border-[#ba1a1a]' : 'border-black'
+                } pb-2 gap-2`}
+              >
+                <div class="flex items-center space-x-2">
+                  <span
+                    class={`${
+                      isPhase10 ? 'bg-[#ba1a1a]' : 'bg-black'
+                    } text-[#fcf9f2] px-2 py-0.5 text-xs font-bold font-mono`}
+                  >
+                    {protocol.phasePrefix || 'PHASE'} {phase.number}
+                  </span>
+                  <h4
+                    class={`font-display font-black text-base ${
+                      isPhase10 ? 'text-[#ba1a1a]' : 'text-black'
+                    }`}
+                  >
+                    {phase.title}
+                  </h4>
+                </div>
+                <span
+                  class={`text-[10px] font-mono font-bold uppercase tracking-tight ${
+                    isPhase10 ? 'text-[#ba1a1a]' : 'text-stone-600'
+                  }`}
+                >
+                  {phase.tag}
+                </span>
+              </div>
+
+              {/* Objective / Context Description */}
+              {phase.objective && (
+                <p class="font-serif-reading text-xs text-stone-900 leading-relaxed italic">
+                  {phase.objective}
+                </p>
+              )}
+
+              {/* Alert Box */}
+              {phase.alert && (
+                <div
+                  class={`border ${
+                    isPhase10
+                      ? 'border-[#ba1a1a] bg-red-50/20'
+                      : 'border-stone-400 bg-[#f6f3ec]'
+                  } p-3 text-xs`}
+                >
+                  <div class="font-mono font-bold text-xs text-[#ba1a1a] mb-1 flex items-center space-x-1.5">
+                    <i data-lucide="alert-triangle" class="w-3.5 h-3.5" />
+                    <span>
+                      {phase.incidentFile ||
+                        protocol.defaultAlertLabel ||
+                        'OPERATIONAL ALERT / INCIDENT LOG:'}
+                    </span>
+                  </div>
+                  <p class="font-serif-reading text-stone-900 leading-relaxed whitespace-pre-line">
+                    {phase.alert}
+                  </p>
+                </div>
+              )}
+
+              {/* Direct Quote Callout */}
+              {phase.quote && (
+                <blockquote
+                  class={`border-l-4 ${
+                    isPhase10
+                      ? 'border-[#ba1a1a] bg-red-50/30'
+                      : 'border-black bg-stone-900 text-stone-100'
+                  } p-3 text-xs leading-relaxed italic font-serif-reading`}
+                >
+                  <div class="flex items-start space-x-2">
+                    <Quote
+                      class={`w-4 h-4 flex-shrink-0 ${
+                        isPhase10 ? 'text-[#ba1a1a]' : 'text-stone-400'
+                      }`}
+                    />
+                    <span class={isPhase10 ? 'text-black' : 'text-stone-100'}>
+                      "{phase.quote}"
+                    </span>
+                  </div>
+                </blockquote>
+              )}
+
+              {/* Detail Blocks */}
+              {phase.details && phase.details.length > 0 && (
+                <div class="space-y-3 font-serif-reading text-xs">
+                  {phase.details.map((detail, dIdx) => (
+                    <div
+                      key={dIdx}
+                      class="border border-stone-400 p-3 bg-white space-y-1.5 shadow-sm"
+                    >
+                      <div class="font-mono font-bold text-xs text-black flex items-center space-x-1.5">
+                        <span class="w-1.5 h-1.5 bg-black inline-block" />
+                        <span>{detail.label}:</span>
+                      </div>
+                      <p class="text-stone-900 leading-relaxed whitespace-pre-line">
+                        {detail.content}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              {/* Instances / Case Studies (e.g. Phase 5) */}
+              {phase.instances && phase.instances.length > 0 && (
+                <div class="space-y-3 font-serif-reading text-xs">
+                  {phase.instances.map((inst) => (
+                    <div
+                      key={inst.id}
+                      class="border border-stone-400 p-3 bg-[#f6f3ec] space-y-1"
+                    >
+                      <div class="font-mono font-bold text-xs text-black mb-1 flex items-center space-x-1.5">
+                        <i
+                          data-lucide="terminal"
+                          class="w-3.5 h-3.5 text-stone-700"
+                        />
+                        <span>{inst.title}</span>
+                      </div>
+                      <p class="text-stone-900 leading-relaxed">
+                        {inst.description}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              {/* Cards Grid (e.g. Phase 9) */}
+              {phase.cards && phase.cards.length > 0 && (
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {phase.cards.map((card, cIdx) => (
+                    <div
+                      key={cIdx}
+                      class="border border-stone-400 bg-white p-3 space-y-1 shadow-sm"
+                    >
+                      <div class="font-mono text-xs font-bold text-black border-b border-stone-200 pb-1 flex items-center space-x-1.5">
+                        <span class="w-1.5 h-1.5 bg-black inline-block" />
+                        <span>{card.title}</span>
+                      </div>
+                      <p class="font-serif-reading text-xs text-stone-900 leading-relaxed pt-1">
+                        {card.content}
+                      </p>
+                      {card.subtext && (
+                        <div class="text-[10px] font-mono text-stone-500 pt-1">
+                          {card.subtext}
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>
+
+<script>
+  import { createIcons, Terminal, AlertTriangle } from 'lucide';
+  createIcons({
+    icons: {
+      Terminal,
+      AlertTriangle,
+    },
+  });
+</script>

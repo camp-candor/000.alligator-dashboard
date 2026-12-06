@@ -1,0 +1,170 @@
+---
+import {
+  ArrowLeft,
+  Layers,
+  Image as ImageIcon,
+  ExternalLink,
+  Database,
+  Cpu,
+  FileCode,
+} from 'lucide-react';
+import type { CatalogEntry, PageElementsConfig } from '../types';
+import { DEFAULT_PAGE_ELEMENTS } from '../data/dbSchema';
+
+interface Props {
+  entries: CatalogEntry[];
+  pageElements?: PageElementsConfig;
+}
+
+const { entries, pageElements } = Astro.props;
+const elements = pageElements || DEFAULT_PAGE_ELEMENTS;
+---
+
+<div
+  id="resources-view"
+  class="w-full max-w-5xl mx-auto px-3 sm:px-6 py-6 md:py-10 hidden"
+>
+  {/* Top Controls */}
+  <div class="mb-4 flex items-start gap-2">
+    <button
+      id="btn-back-to-recent"
+      class="bg-black text-white hover:bg-neutral-800 px-4 py-2.5 flex items-center justify-center transition-colors cursor-pointer"
+      title="Return to Recent Catalog"
+    >
+      <ArrowLeft className="w-5 h-5 text-white" />
+    </button>
+
+    <div class="flex flex-col">
+      <div class="flex items-center gap-1">
+        <button
+          id="btn-tab-recent-from-resources"
+          class="px-4 py-2.5 text-xs sm:text-sm font-mono font-bold tracking-widest uppercase bg-stone-300 text-black hover:bg-stone-400 transition-colors cursor-pointer"
+        >
+          {elements.tabRecentLabel}
+        </button>
+        <button
+          class="px-5 py-2.5 text-xs sm:text-sm font-mono font-bold tracking-widest uppercase bg-black text-white cursor-pointer"
+        >
+          {elements.tabResourcesLabel}
+        </button>
+      </div>
+      <div class="mt-1 pl-1">
+        <span
+          class="text-[10px] sm:text-[11px] font-mono tracking-widest uppercase text-black font-semibold underline"
+        >
+          SYSTEM_ASSETS_&_ENDPOINTS
+        </span>
+      </div>
+    </div>
+  </div>
+
+  {/* Main Container matching brutalist styling */}
+  <div class="border-2 border-black bg-[#F7F3EB] shadow-[6px_6px_0px_#000000]">
+    {/* Header */}
+    <div
+      class="border-b-2 border-black px-4 py-3 flex items-center justify-between bg-[#F7F3EB]"
+    >
+      <div class="flex items-center gap-2">
+        <Layers className="w-4 h-4 text-black" />
+        <h1
+          class="font-mono font-bold text-xs sm:text-sm tracking-wider uppercase text-black"
+        >
+          SYSTEM_RESOURCE_REGISTRY // ASTRO_MANIFEST
+        </h1>
+      </div>
+      <span class="text-xs font-mono text-stone-500"
+        >SCHEMAS_LOADED: {entries.length}</span
+      >
+    </div>
+
+    {/* Resource Categories Grid */}
+    <div class="p-4 sm:p-6 space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="border-2 border-black p-4 bg-white space-y-2">
+          <div class="flex items-center gap-2 font-mono font-bold text-xs">
+            <FileCode className="w-4 h-4 text-black" />
+            <span>STATIC_SCHEMAS</span>
+          </div>
+          <p class="font-mono text-[11px] text-stone-600">
+            Astro templates, markdown specs, and compile targets for edge
+            distribution.
+          </p>
+          <div class="text-[10px] font-mono text-stone-500 pt-1">
+            PATH: /src/layouts/* /public/*
+          </div>
+        </div>
+
+        <div class="border-2 border-black p-4 bg-white space-y-2">
+          <div class="flex items-center gap-2 font-mono font-bold text-xs">
+            <ImageIcon className="w-4 h-4 text-black" />
+            <span>HOTLINKED_ASSETS</span>
+          </div>
+          <p class="font-mono text-[11px] text-stone-600">
+            External telemetry images, spectrograph plates, and personnel ID
+            avatars.
+          </p>
+          <div class="text-[10px] font-mono text-stone-500 pt-1">
+            PROTOCOL: HTTPS_HOTLINK_CORS
+          </div>
+        </div>
+
+        <div class="border-2 border-black p-4 bg-white space-y-2">
+          <div class="flex items-center gap-2 font-mono font-bold text-xs">
+            <Cpu className="w-4 h-4 text-black" />
+            <span>RUNTIME_BUSES</span>
+          </div>
+          <p class="font-mono text-[11px] text-stone-600">
+            Deterministic kernel telemetry, phased array uplinks, and pod
+            sensors.
+          </p>
+          <div class="text-[10px] font-mono text-stone-500 pt-1">
+            RATE: 100MS_POLL_INTERVAL
+          </div>
+        </div>
+      </div>
+
+      {/* Quick Route Navigator */}
+      <div>
+        <div class="font-mono text-xs font-bold uppercase mb-2">
+          AVAILABLE_SYSTEM_ROUTES (CLICK_TO_JUMP)
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
+          {
+            entries.map((entry, index) => {
+              const targetRoute = entry.route;
+              return (
+                <a
+                  href={targetRoute}
+                  class="border border-black p-3 bg-white hover:bg-black hover:text-white cursor-pointer transition-colors group flex items-center justify-between"
+                >
+                  <div class="font-mono">
+                    <div class="font-bold text-xs tracking-wider">
+                      {entry.title}
+                    </div>
+                    <div class="text-[10px] text-stone-500 group-hover:text-stone-300">
+                      {targetRoute}
+                    </div>
+                  </div>
+                  <ExternalLink className="w-3.5 h-3.5 text-stone-400 group-hover:text-white" />
+                </a>
+              );
+            })
+          }
+        </div>
+      </div>
+    </div>
+
+    {/* Footer */}
+    <div
+      class="border-t-2 border-black px-4 py-2.5 bg-[#F7F3EB] flex items-center justify-between font-mono text-xs"
+    >
+      <span>ASTRO_RESOURCE_TREE: OK</span>
+      <button
+        id="btn-footer-back-to-recent"
+        class="hover:underline font-bold uppercase tracking-wider cursor-pointer"
+      >
+        -- RETURN_TO_RECENT
+      </button>
+    </div>
+  </div>
+</div>

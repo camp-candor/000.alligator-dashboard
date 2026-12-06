@@ -1,0 +1,459 @@
+{
+    "podIdentity": {
+        "archiveBanner": "[ POD SPECIFICATION ARCHIVE // PRODUCTION RUNTIME ARCHITECTURE ]",
+        "podId": "POD-09",
+        "podName": "Security & InfoSec Pod",
+        "alternateNodeName": "The TPN Protection Node",
+        "macroNode": "Studio Firewall",
+        "tier": "criticality Tier 2 -- Foundational",
+        "status": "OPERATIONAL",
+        "registryRef": "NODE-ID: POD-09-SECURITY",
+        "timestamp": "2026.09.02 // WORM_LOCKED",
+        "custodian": "POD-06 DATA OPS // IMMUTABLE",
+        "recordDate": "2026.09.02",
+        "version": "v1.0",
+        "headcount": "2 -- one Security Engineer (network segmentation, access control, encryption), one Forensic/Compliance Specialist (watermarking, TPN audit documentation, leak investigation)",
+        "podLeadAccountableOwner": "The Security Engineer. Holds sign-off authority on whether the production's infrastructure and access controls meet TPN standards and are safe to operate; the Forensic/Compliance Specialist owns watermarking and audit trail integrity but does not have authority to approve infrastructure changes.",
+        "primaryAiComputeTooling": "Network segmentation and MFA/identity management tooling, invisible forensic watermarking pipelines applied to work-in-progress renders, encryption-at-rest and in-transit tooling, automated access-log auditing",
+        "oneSentenceMission": "Guarantee that the production's distributed, AI-heavy pipeline meets Trusted Partner Network security standards and that any leaked asset can be traced back to its source Pod -- protecting the studio relationship from a category of risk no creative or technical Pod is positioned to manage on its own.",
+        "specVersion": "v1.0",
+        "lastUpdated": "2026-09-02",
+        "recordCustodian": "POD-06 DATA OPS // IMMUTABLE WORM REGISTRY"
+    },
+    "monolithMetadata": {
+        "monolith01": {
+            "number": "01",
+            "code": "IDENTITY_01",
+            "headerTitle": "POD IDENTITY & REASON FOR BEING",
+            "innerTitle": "0. POD IDENTITY & 1. PURPOSE",
+            "bottomLeft": "MACRO-NODE: STUDIO FIREWALL // TIER 2 -- FOUNDATIONAL",
+            "bottomRight": "OUTCOME: CONTINUOUS TPN COMPLIANCE & WATERMARKING"
+        },
+        "monolith02": {
+            "number": "02",
+            "code": "SCOPE_LIMITS_02",
+            "headerTitle": "EXPLICIT SCOPE BOUNDARIES",
+            "innerTitle": "1. SCOPE BOUNDARIES & 7. LIMITS",
+            "bottomLeft": "BOUNDARIES: TPN PROTECTION // NO INFRA OPS OR IP CLEARANCE",
+            "bottomRight": "STRICT_SEPARATION"
+        },
+        "monolith03": {
+            "number": "03",
+            "code": "PIPELINE_EXEC_03",
+            "headerTitle": "6-STEP SYSTEMIC WORKFLOW",
+            "innerTitle": "2. METHOD (INTERNAL OPERATION) -- 6-STEP SECURITY & AUDIT PROTOCOL",
+            "bottomLeft": "EXECUTION RIGOR: CONTINUOUS_MONITORING_AND_AUDIT",
+            "bottomRight": "STEP-BY-STEP INTERNAL WORKFLOW"
+        },
+        "monolith04": {
+            "number": "04",
+            "code": "HUMAN_CORE_04",
+            "headerTitle": "HUMAN ROLES & DIVISION OF LABOR",
+            "innerTitle": "4. HEADCOUNT: 2 SPECIALISTS (SECURITY ENGINEER VS FORENSIC SPECIALIST)",
+            "bottomLeft": "ALLOCATION: 2 FTE (Security Engineer + Forensic/Compliance Specialist)",
+            "bottomRight": "PREVENTION_VS_DETECTION_SPLIT"
+        },
+        "monolith05": {
+            "number": "05",
+            "code": "PRIMITIVES_05",
+            "headerTitle": "DESIGN PRIMITIVES MAPPING",
+            "innerTitle": "3. DESIGN PRIMITIVES MAPPING (3.1 THROUGH 3.7)",
+            "bottomLeft": "DISCIPLINE: TRACEABILITY OVER CONVENIENCE",
+            "bottomRight": "STRICT_CONTRACTS"
+        },
+        "monolith06": {
+            "number": "06",
+            "code": "INTERFACE_06",
+            "headerTitle": "CROSS-POD INTERFACES & CONTRACTS",
+            "innerTitle": "4. RELATIONSHIPS TO OTHER PODS & 5. INPUTS AND OUTPUTS",
+            "bottomLeft": "PROTOCOL: SECURED_REGISTRY_AUDIT",
+            "bottomRight": "I/O MATRIX"
+        },
+        "monolith07": {
+            "number": "07",
+            "code": "RISK_FAILSAFE_07",
+            "headerTitle": "RISK ARCHITECTURE & WATERMARK INTEGRITY",
+            "innerTitle": "6. RISK AND MITIGATION & 7. BOUNDARY CONDITIONS",
+            "bottomLeft": "CRITICAL HAZARD: WATERMARK DEGRADATION IN DOWNSTREAM PROCESSING",
+            "bottomRight": "RECOVERY_PROTOCOL"
+        },
+        "monolith08": {
+            "number": "08",
+            "code": "GOVERNANCE_08",
+            "headerTitle": "SUCCESS CRITERIA & VERSION GOVERNANCE",
+            "innerTitle": "8. SUCCESS CRITERIA, 9. OPEN QUESTIONS & 10. VERSION CONTROL",
+            "bottomLeft": "REGISTRY CUSTODIAN: POD-06 DATA OPS",
+            "bottomRight": "SPEC VERSION: v1.0"
+        }
+    },
+    "sectionTitles": {
+        "identityTableTitle": "0. POD IDENTITY SPECIFICATION TABLE",
+        "whyPodExistsTitle": "WHY THIS POD EXISTS AS A DISTINCT, BOUNDED UNIT",
+        "accountableOutcomeTitle": "SINGLE MOST IMPORTANT OUTCOME THIS POD IS ACCOUNTABLE FOR",
+        "outsidePurposeTitle": "EXPLICITLY OUTSIDE THIS POD'S PURPOSE",
+        "boundaryConditionsTitle": "SECTION 7: BOUNDARY CONDITIONS AND SCOPE LIMITS",
+        "toolingSpecificsTitle": "TOOLING SPECIFICS",
+        "failureModesTitle": "KNOWN FAILURE MODES & INTERNAL CATCHES",
+        "idleBlockedTitle": "IDLE / BLOCKED BEHAVIOR",
+        "whySplitRolesTitle": "WHY SPLIT RATHER THAN COMBINED",
+        "primaryAiToolingSummaryTitle": "PRIMARY AI / COMPUTE TOOLING SUMMARY:",
+        "singleBiggestFailureTitle": "6.1 SINGLE BIGGEST FAILURE MODE SPECIFIC TO THIS POD",
+        "weakerSignalTitle": "WEAKER-SIGNAL RISK (FRAMEWORK-GENERAL, APPLIED HERE)",
+        "mitigationTitle": "MITIGATION USED BY THIS POD",
+        "costErrorTitle": "COST OF AN UNDETECTED ERROR",
+        "escalationTitle": "ESCALATION PATH",
+        "successCriteriaTitle": "8. SUCCESS CRITERIA",
+        "contractSuccessLabel": "Contract Success",
+        "intentSuccessLabel": "Intent Success",
+        "concreteDivergenceTitle": "CONCRETE DIVERGENCE CASE FOR THIS POD:",
+        "openQuestionsTitle": "9. OPEN QUESTIONS / NOTES",
+        "versionControlTitle": "10. VERSION HISTORY AND CHANGE CONTROL",
+        "deprecationPolicyLabel": "DEPRECATION POLICY:",
+        "ownerRecordLabel": "OWNER OF THIS RECORD:"
+    },
+    "purpose": {
+        "whyThisPodExists": "major studios like Warner Bros. Discovery require all vendors to comply with the Trusted Partner Network standard, and will pull a contract immediately upon discovering a security failure -- unencrypted scripts passed over informal channels, proprietary character models sitting on unsecured local drives, no way to trace a leak back to its source. No individual production Pod is positioned to own this risk: Foundation cares about asset quality, Scene Pods care about rendering, Infrastructure cares about pipelines running smoothly -- none of them are structured to think adversarially about their own systems. This Pod exists specifically to hold that adversarial, \"assume something will leak or someone will attack\" perspective across the entire distributed pod network, which no single production-focused Pod would naturally maintain on its own.",
+        "accountableOutcome": "the production's infrastructure and data-handling practices remain continuously TPN-compliant, and every work-in-progress asset carries forensic watermarking sufficient to trace a leak back to its originating Pod if one occurs.",
+        "explicitlyOutsidePurpose": [
+            {
+                "name": "This Pod does not manage the compute infrastructure itself (Cloudflare Workers, GPU scheduling, R2 buckets)",
+                "scopeTag": "COMPUTE INFRASTRUCTURE BOUNDARY",
+                "description": "that's Infrastructure's (POD-12) job; Security audits and dictates *how* that infrastructure must be secured, it does not build or operate it."
+            },
+            {
+                "name": "This Pod does not handle IP clearance or copyright provenance of training data",
+                "scopeTag": "IP CLEARANCE & COPYRIGHT BOUNDARY",
+                "description": "that's Legal, Provenance & Clearance's (POD-01) job; Security protects against unauthorized *access* to assets, Legal ensures the assets themselves have clean *ownership*."
+            },
+            {
+                "name": "This Pod does not make creative or resourcing decisions",
+                "scopeTag": "CREATIVE & RESOURCING BOUNDARY",
+                "description": "it sets hard security constraints that other Pods must operate within, but does not otherwise direct their work."
+            },
+            {
+                "name": "This Pod does not itself investigate or prosecute a leak once it occurs beyond identifying its source via watermarking",
+                "scopeTag": "LEGAL & CONTRACTUAL PROSECUTION BOUNDARY",
+                "description": "actual legal/contractual response to a leak is Legal & Provenance's and Network Gateway's responsibility, informed by this Pod's forensic findings."
+            }
+        ]
+    },
+    "methodAndWorkflow": {
+        "steps": [
+            {
+                "step": "01",
+                "protocol": "PROTOCOL: BASELINE // NETWORK_SEGMENTATION_AND_MFA",
+                "title": "Establish & Continuously Maintain Baseline Security Architecture",
+                "assignedRole": "Security Engineer",
+                "slaMinutes": 60,
+                "description": "Establish and continuously maintain the baseline security architecture: network segmentation between Pods, MFA requirements for all access points, and encryption standards for data at rest and in transit -- coordinated with Infrastructure (POD-12) for implementation, but specified and audited by this Pod.",
+                "checklist": [
+                    "Define network segmentation boundaries between distributed Pod subnets",
+                    "Enforce multi-factor authentication (MFA) requirements across all pipeline endpoints",
+                    "Specify and verify AES-256 / TLS 1.3 encryption at rest and in transit"
+                ],
+                "toolsUsed": [
+                    "Network Policy Manager",
+                    "Identity & Access Management (IAM) Controller"
+                ]
+            },
+            {
+                "step": "02",
+                "protocol": "PROTOCOL: WATERMARK // INVISIBLE_FORENSIC_EMBEDDING",
+                "title": "Apply Invisible Forensic Watermarking to WIP Renders",
+                "assignedRole": "Forensic/Compliance Specialist",
+                "slaMinutes": 15,
+                "description": "Apply invisible forensic watermarking to every work-in-progress render as it's produced by Scene Pods, before it's shared even internally beyond its originating Pod -- each watermark uniquely traceable to its source Pod and, where feasible, the specific render pass.",
+                "checklist": [
+                    "Embed imperceptible forensic payload containing Source Pod ID and render pass hash",
+                    "Validate watermark survival across standard container transformations",
+                    "Log asset watermark signature to secured forensic registry"
+                ],
+                "toolsUsed": [
+                    "Invisible Forensic Watermarking Engine",
+                    "Automated Ingest Pipeline Hook"
+                ]
+            },
+            {
+                "step": "03",
+                "protocol": "PROTOCOL: LOG_MONITOR // ACCESS_ANOMALY_DETECTION",
+                "title": "Continuously Monitor Access Logs for Anomalous Access Patterns",
+                "assignedRole": "Security Engineer",
+                "slaMinutes": 30,
+                "description": "Continuously monitor access logs across the distributed pod network for anomalous access patterns (e.g., an account accessing far more assets than its role requires, access from an unexpected location).",
+                "checklist": [
+                    "Ingest real-time access logs from Infrastructure (POD-12) event bus",
+                    "Evaluate request patterns against per-Pod behavioral baselines",
+                    "Flag suspicious volume spikes or unauthorized geographical IP origins"
+                ],
+                "toolsUsed": [
+                    "SIEM Log Aggregator",
+                    "Behavioral Anomaly Detection Engine"
+                ]
+            },
+            {
+                "step": "04",
+                "protocol": "PROTOCOL: AUDIT // PERIODIC_TPN_COMPLIANCE_REVIEW",
+                "title": "Conduct Periodic TPN Compliance Audits",
+                "assignedRole": "Forensic/Compliance Specialist & Security Engineer",
+                "slaMinutes": 120,
+                "description": "Conduct periodic TPN compliance audits -- reviewing whether actual practice across all Pods still matches the required standard, not just whether it did at initial setup.",
+                "checklist": [
+                    "Audit shared storage buckets and local operator terminal security practices",
+                    "Review credential rotation and access control permissions across all Pods",
+                    "Compile formal TPN compliance documentation and gap analysis"
+                ],
+                "toolsUsed": [
+                    "TPN Compliance Audit Checklist Suite",
+                    "Permission Crawler & Configuration Scanner"
+                ]
+            },
+            {
+                "step": "05",
+                "protocol": "PROTOCOL: INCIDENT // FORENSIC_WATERMARK_EXTRACTION",
+                "title": "Extract & Analyze Forensic Watermark on Discovered Leak",
+                "assignedRole": "Forensic/Compliance Specialist",
+                "slaMinutes": 45,
+                "description": "If a leak is discovered (internally or externally, e.g., a frame appearing publicly that shouldn't have), extract and analyze the forensic watermark to identify the source Pod and render pass, and report findings to Network Gateway and Legal & Provenance for response.",
+                "checklist": [
+                    "Isolate leaked frame or video sample and execute forensic payload extraction",
+                    "Correlate recovered payload hash with immutable forensic registry records",
+                    "Dispatch incident finding report to Network Gateway (POD-02) and Legal (POD-01)"
+                ],
+                "toolsUsed": [
+                    "Forensic Watermark Decoder & Analyzer",
+                    "Cryptographic Provenance Lookup Utility"
+                ]
+            },
+            {
+                "step": "06",
+                "protocol": "PROTOCOL: REMEDIATION // NON_COMPLIANCE_DISPATCH",
+                "title": "Issue Security Findings & Required Remediations to Non-Compliant Pods",
+                "assignedRole": "Security Engineer & Forensic/Compliance Specialist",
+                "slaMinutes": 30,
+                "description": "Issue security findings and required remediations back to any Pod found non-compliant during an audit, with a defined timeline for remediation.",
+                "checklist": [
+                    "Formulate specific non-compliance finding with objective evidence",
+                    "Assign mandatory remediation window and required technical countermeasure",
+                    "Track remediation status to closure in secured audit register"
+                ],
+                "toolsUsed": [
+                    "Secured Remediation Tracker",
+                    "Compliance Notice Dispatcher"
+                ]
+            }
+        ],
+        "toolingSpecifics": "network segmentation and MFA tooling is specified by the Security Engineer and implemented in coordination with Infrastructure; forensic watermarking is applied at the point of render output (working with Scene Pods' output pipeline) so that watermarking is automatic and not an optional or forgettable extra step.",
+        "knownFailureModes": [
+            {
+                "failureMode": "Watermarking degrades or is stripped during downstream processing (e.g., Polish Pod's inpainting inadvertently removing the watermark)",
+                "mitigation": "mitigated by testing watermark survivability against the actual downstream processing pipeline, not just against the raw Scene Pod output in isolation."
+            },
+            {
+                "failureMode": "A TPN audit passes at initial setup but practice silently drifts out of compliance over time (e.g., a Pod adopts a new, uncleared file-sharing habit under deadline pressure)",
+                "mitigation": "mitigated by the periodic (not one-time) audit cadence in step 4."
+            },
+            {
+                "failureMode": "Access-log monitoring produces alert fatigue from too many false positives, causing genuine anomalies to be missed",
+                "mitigation": "mitigated by tuning anomaly-detection thresholds against actual normal-use patterns per Pod, since a Scene Pod's normal access pattern looks very different from Assembly's."
+            }
+        ],
+        "idleBlockedBehavior": "This Pod's core functions (monitoring, watermarking, periodic audits) run continuously and are never blocked by other Pods' pace -- it does not wait on creative or production milestones to do its work. A specific incident response task (step 5) is triggered reactively by a discovered leak and takes priority over routine audit work when active, but this Pod does not otherwise sit idle waiting for input from any other Pod."
+    },
+    "humanRolesAndLabor": {
+        "headcountSummary": "2 Human Specialists (Prevention/Architecture Vector vs Detection/Audit Vector)",
+        "roles": [
+            {
+                "roleCode": "ROLE A",
+                "title": "Security Engineer",
+                "tag": "ARCHITECTURE & ACCESS-CONTROL VECTOR",
+                "accountableType": "PREVENTION & ACCESS CONTROL",
+                "description": "The architecture and access-control vector. Owns network segmentation, MFA, and encryption standards; thinks in terms of preventing unauthorized access before it happens.",
+                "signOffAuthority": "Holds sign-off authority on whether the production's infrastructure and access controls meet TPN standards and are safe to operate.",
+                "responsibilities": [
+                    "Specifies and maintains network segmentation policies between Pod subnets",
+                    "Enforces MFA requirements across all pipeline touchpoints and user accounts",
+                    "Specifies encryption-at-rest and in-transit requirements implemented with Infrastructure",
+                    "Tunes access-log anomaly detection thresholds per Pod normal-use profiles"
+                ]
+            },
+            {
+                "roleCode": "ROLE B",
+                "title": "Forensic/Compliance Specialist",
+                "tag": "DETECTION & AUDIT VECTOR",
+                "accountableType": "WATERMARKING, TPN AUDIT & INVESTIGATION",
+                "description": "The detection and audit vector. Owns watermarking implementation, TPN documentation, and leak investigation; thinks in terms of ensuring any breach that does happen can be traced and attributed.",
+                "signOffAuthority": "Owns watermarking and audit trail integrity but does not have authority to approve infrastructure changes.",
+                "responsibilities": [
+                    "Oversees automated invisible forensic watermarking integration on WIP renders",
+                    "Conducts periodic TPN compliance audits across all distributed Pod operations",
+                    "Extracts and analyzes watermarks during leak incidents to identify source Pods",
+                    "Maintains immutable audit records and issues formal remediation notices"
+                ]
+            }
+        ],
+        "whySplitRatherThanCombined": "prevention (hardening access before an incident) and forensics (tracing what happened after one) require different mindsets and different day-to-day workflows -- a person focused on architecture hardening is not well-positioned to also maintain the meticulous, ongoing documentation discipline TPN audits require, and vice versa.",
+        "primaryAiComputeTooling": "Network segmentation and MFA/identity management tooling, invisible forensic watermarking pipelines applied to work-in-progress renders, encryption-at-rest and in-transit tooling, automated access-log auditing."
+    },
+    "designPrimitives": {
+        "intent": "The intent this Pod receives, translated from the Network's and Showrunner's shared concern about protecting the production, is roughly: \"No proprietary character design, script, or footage may leak before its intended release, and if something does leak, we must be able to identify its source immediately.\" Note this specifies the outcome guarantee (no unauthorized disclosure, traceable if it happens) without dictating the specific security tooling, watermarking technique, or audit cadence used to achieve it -- this Pod is free to choose its own methods as long as the guarantee holds.",
+        "valuesAsBoundaryConditions": [
+            {
+                "label": "Traceability over convenience",
+                "text": "watermarking and access logging are applied even when they add friction to a Pod's workflow (e.g., an extra authentication step, a processing pass that slightly increases render pipeline time) -- the ability to trace a leak wins over shaving time off a Pod's local process."
+            },
+            {
+                "label": "Continuous compliance over point-in-time compliance",
+                "text": "a TPN audit passing once is not treated as sufficient -- this Pod's periodic re-audit cadence (step 4) reflects a standing value that compliance must be maintained, not just initially achieved."
+            },
+            {
+                "label": "Escalate rather than quietly patch",
+                "text": "if this Pod discovers a non-compliant practice during an audit, the finding is documented and reported (step 6), not quietly fixed without record -- since an unrecorded fix leaves no trail for future audits or for Network Gateway's own reporting to the studio."
+            }
+        ],
+        "backBrief": {
+            "internalBackBrief": "before rolling out a new security control across the full distributed pod network (e.g., a new MFA requirement or watermarking scheme), the Security Engineer pilots it against a small subset of Pods first, checking that it doesn't break their existing workflow before requiring universal adoption -- a cheap, contained proof-of-viability before full-scale rollout, structurally similar to a preview-before-full-render back-brief but applied to infrastructure change rather than creative content.",
+            "weakerSignalRiskMitigation": "significant security architecture changes (not routine monitoring) are reported to Network Gateway (POD-02) before rollout, since Network Gateway owns the studio-facing relationship and needs advance notice of anything that could affect delivery timelines or require studio sign-off. This Pod's core function (detecting anomalies, verifying compliance) is less exposed to the AI-artifact-only back-brief risk described elsewhere in this framework, since its outputs are largely deterministic security/compliance checks rather than generative creative content -- the more relevant risk for this Pod is a false negative in anomaly detection (Section 6), not an unstable AI interpretation of creative intent."
+        },
+        "globalReadLocalWrite": {
+            "privateWorkingState": "in-progress security audits, unresolved anomaly investigations, and draft remediation plans are visible only within the Pod until findings are finalized -- this avoids alarming other Pods with unconfirmed suspicions.",
+            "finalizedWrite": "this Pod writes finalized audit reports, watermark verification records, and incident findings once, immutably, to a secured registry -- separate from the general asset registry, given the sensitivity of security findings.",
+            "readAccess": "audit findings relevant to a specific Pod are shared with that Pod directly (for remediation); full audit history and incident reports are readable by Network Gateway and Legal & Provenance, but not broadly shared across all production Pods, since security findings themselves could be sensitive information.",
+            "noDownstreamMutation": "confirmed -- no Pod may alter its own audit findings or remove a watermark from its own output. If a Pod disputes a finding, it raises the dispute formally (Section 3.5) rather than editing the record."
+        },
+        "strictContracts": {
+            "formalInputContract": "access logs and infrastructure configuration data from Infrastructure (POD-12); raw work-in-progress renders from Scene Pods and other Generative Core Pods, for watermarking.",
+            "formalOutputContract": "periodic TPN compliance audit reports; watermarked assets (returned to the originating Pod's pipeline); incident/leak forensic findings when applicable.",
+            "contractChangeProcess": "if this Pod introduces a new required security control (e.g., a new MFA method), the change is piloted first (Section 3.3), then announced via Infrastructure's event system with a defined compliance deadline -- Pods are given a transition window rather than an instant hard cutover, except in the case of an active, ongoing security incident, where immediate compliance may be required without a transition window."
+        },
+        "eventDrivenTriggers": {
+            "triggerToBeginWork": "continuous -- this Pod's core monitoring and watermarking functions are always running, not triggered by a specific upstream event, though a leak discovery (internal or external) triggers the specific incident-response workflow (Section 2, step 5).",
+            "triggerOutputCausesDownstream": "a failed audit finding triggers a remediation request to the affected Pod with a compliance deadline; a confirmed incident triggers an immediate notification to Network Gateway and Legal & Provenance."
+        },
+        "blackBoxAutonomy": "While an audit or investigation is in progress, this Pod is not required to expose its specific detection methods, monitoring thresholds, or investigative techniques to other Pods -- revealing exactly how anomaly detection works would undermine its effectiveness. Other Pods see only the final finding and required remediation, not the method used to detect the issue."
+    },
+    "relationshipsAndContracts": {
+        "upstreamDependencies": [
+            {
+                "upstreamPod": "POD-12 Infrastructure Pod",
+                "supplies": "Access logs, infrastructure configuration, and implementation of specified network/MFA controls",
+                "schemaVersion": "v1.0",
+                "failureImpact": "This Pod cannot effectively audit or monitor without Infrastructure's cooperation -- a significant gap here undermines this Pod's core function, though it can still audit whatever partial data is available rather than fully blocking"
+            },
+            {
+                "upstreamPod": "POD-15 Scene Pods (and other Generative Core Pods)",
+                "supplies": "Raw work-in-progress renders, for watermark application",
+                "schemaVersion": "v1.0",
+                "failureImpact": "If renders aren't routed through this Pod's watermarking step, those specific assets lose traceability -- a quality/coverage gap in this Pod's guarantee, not a full block on its other functions"
+            }
+        ],
+        "downstreamDependents": [
+            {
+                "downstreamPod": "POD-02 Network Gateway",
+                "consumes": "Compliance audit summaries and incident reports, for studio-facing milestone reporting",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Cannot represent the production as TPN-compliant to the studio without this Pod's ongoing certification"
+            },
+            {
+                "downstreamPod": "POD-01 Legal, Provenance & Clearance",
+                "consumes": "Forensic findings in the event of a leak",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Legal response to a leak depends on this Pod's ability to identify its source -- without watermarking, Legal has no technical basis for attribution"
+            },
+            {
+                "downstreamPod": "All production Pods (indirect)",
+                "consumes": "Required security controls (MFA, network segmentation, encryption standards) they must operate within",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Every Pod's access to shared infrastructure and asset registries is gated by this Pod's specified controls -- non-compliant Pods can be flagged and required to remediate before continuing normal operation"
+            }
+        ],
+        "parallelRelationships": "This Pod coordinates informally with Data Ops & Model Lifecycle (POD-06) regarding the security of the model/environment registry itself, since Data Ops' registry is a high-value target (proprietary trained assets) that benefits from this Pod's access-control standards -- but this is a shared-concern coordination, not a blocking dependency in either direction; Data Ops can technically operate its registry without this Pod's involvement, though doing so would leave a security gap this Pod would be expected to flag during a routine audit.",
+        "macroNodeStructurePosition": "This Pod sits within Studio Firewall, with no placement tension -- its function (protecting the studio relationship from a specific catastrophic risk category) is squarely governance/risk-containment in nature, the same category as Legal and Finance, even though its day-to-day work is highly technical. This mirrors Data Ops' placement rationale (POD-06): technical work in service of a governance-tier risk still belongs in Studio Firewall, not in a technical macro-node, because its accountability is to protecting the production's standing with the studio, not to producing creative or technical assets.",
+        "inputsReceived": [
+            {
+                "input": "Access logs and infrastructure configuration",
+                "sourcePod": "Infrastructure Pod (POD-12)",
+                "format": "Structured log data",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required"
+            },
+            {
+                "input": "Raw work-in-progress renders",
+                "sourcePod": "Scene Pods (POD-15) and other Generative Core Pods",
+                "format": "Video/image files",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required (for watermarking coverage)"
+            }
+        ],
+        "outputsProduced": [
+            {
+                "output": "TPN compliance audit reports",
+                "destination": "Network Gateway (POD-02)",
+                "format": "Structured audit document",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            },
+            {
+                "output": "Watermarked assets",
+                "destination": "Returned to originating Pod's pipeline",
+                "format": "Video/image files (watermark embedded, invisible)",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            },
+            {
+                "output": "Incident/leak forensic findings",
+                "destination": "Network Gateway (POD-02), Legal & Provenance (POD-01)",
+                "format": "Structured forensic report",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            },
+            {
+                "output": "Remediation requests (per non-compliant Pod)",
+                "destination": "The specific non-compliant Pod",
+                "format": "Structured finding + required deadline",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            }
+        ]
+    },
+    "riskAndMitigation": {
+        "singleBiggestFailureMode": "a forensic watermark degrades or is inadvertently stripped during legitimate downstream processing (e.g., Polish Pod's inpainting, or a compression step during Assembly) -- meaning that if a leak later occurs from that processed asset, this Pod's core guarantee (traceability) silently fails exactly when it's needed most, without anyone having done anything malicious.",
+        "weakerSignalRiskThreat": "this Pod's compliance audits and anomaly detection are pattern-based and could, in principle, produce false negatives (a genuine violation that doesn't trip any monitored pattern) -- the same shape of risk as Data Ops' regression-testing blind spots or Continuity/Canon's under-flagged contradictions, applied to security monitoring.",
+        "mitigationUsed": "watermark survivability testing against actual downstream pipelines (Section 2), not just raw output, and periodic (not one-time) re-auditing specifically to catch drift that a single point-in-time check would miss.",
+        "costOfUndetectedError": "potentially existential at the Network Gateway/studio-relationship level -- a serious, undetected security failure discovered by the studio rather than by this Pod is one of the few failure modes described anywhere in this framework capable of causing immediate contract termination, independent of creative quality. This places it in a similar cost category to Legal & Provenance's failure mode, which is part of why this Pod is Tier 2 (Foundational) rather than lower -- its failure doesn't just degrade one episode, it can end the production's relationship with the studio outright.",
+        "escalationPath": "a confirmed security incident is escalated immediately and directly to Network Gateway and Legal & Provenance simultaneously -- this Pod does not wait for a scheduled reporting cycle when an active incident is discovered, reflecting the same \"notify immediately, don't quietly absorb\" value described in Section 3.2."
+    },
+    "boundaryLimits": {
+        "sectionTitle": "SECTION 7: BOUNDARY CONDITIONS AND SCOPE LIMITS",
+        "rules": [
+            "This Pod is explicitly forbidden from delaying disclosure of a confirmed security incident to Network Gateway and Legal & Provenance for any reason, including reputational concern about which Pod caused it -- timely disclosure takes priority over internal political considerations.",
+            "This Pod may not unilaterally decide a discovered non-compliance is minor enough to skip formal documentation -- even a minor finding is logged (Section 3.2), since undocumented \"minor\" issues are exactly what allows drift to accumulate into a major one.",
+            "This Pod does not have authority to halt production entirely on its own -- it can flag a Pod as non-compliant and require remediation before that Pod continues normal registry/infrastructure access, but a full production halt is a Network Gateway or Showrunner-level decision informed by this Pod's findings, not this Pod's own unilateral call.",
+            "Default resource allocation: watermarking and monitoring are treated as always-on infrastructure costs (coordinated with Infrastructure and Finance) rather than a discretionary budget line that could be reduced under cost pressure -- given the cost-of-error profile in Section 6, this Pod's baseline functions are not candidates for cost-cutting."
+        ]
+    },
+    "successCriteria": {
+        "assemblySuccessRule": "Network Gateway knows this Pod succeeded when the studio's TPN compliance requirements are consistently met across every periodic audit, and -- in the event a leak does occur -- its source can be identified quickly and conclusively via watermarking.",
+        "returnedShotRule": "A remediation request returned to a non-compliant Pod includes the specific finding and a clear deadline; if that Pod reports the finding was unclear or the deadline unreasonable, that's treated as a defect in this Pod's own communication, not a downstream Pod problem.",
+        "contractSuccess": "audits were conducted on schedule, watermarking was applied to all in-scope renders, and reports were delivered in the correct format.",
+        "intentSuccess": "no unauthorized disclosure occurred, or if one did, it was traced back to its source quickly and conclusively.",
+        "concreteDivergenceCase": "an audit could be contract-compliant (conducted on schedule, properly documented, technically thorough by its own checklist) while still failing intent if its detection patterns simply didn't cover the specific way a leak actually occurred -- the process was followed correctly, but the underlying guarantee didn't hold. This is precisely the risk described in Section 6, and it's why ongoing pattern/coverage expansion, not just schedule adherence, has to be treated as core to this Pod's job."
+    },
+    "notesAndGovernance": {
+        "openQuestionsAndNotes": [
+            "The specific tolerance for watermark survivability under downstream processing (Section 6) -- how much compression, inpainting, or reformatting can occur before traceability is meaningfully degraded -- is not yet quantified and would benefit from an explicit, tested standard rather than an assumed \"should probably survive\" expectation.",
+            "This Pod's relationship with Data Ops (Section 4.3) around securing the model/environment registry is currently informal; given that registry represents some of the production's highest-value proprietary assets (trained character LoRAs), it may be worth formalizing this into an explicit joint responsibility rather than leaving it to informal coordination -- a similar gap to the one identified and then resolved for Narrative/Continuity-Canon.",
+            "This Pod's internal workflow is a reasonable expansion of source material that names its core functions clearly (TPN compliance, network segmentation, MFA, forensic watermarking) but does not describe internal process in the step-by-step detail the Audio Pod source material did -- treat the specific workflow steps and headcount split here as a faithful but moderately inferred elaboration, not a verbatim transcription."
+        ],
+        "versionHistoryTable": [
+            {
+                "specVersion": "v1.0",
+                "date": "2026-09-02",
+                "changedBy": "(initial spec author)",
+                "summary": "Initial spec",
+                "contractImpact": "N"
+            }
+        ],
+        "deprecationPolicy": "audit reports and incident findings are never deleted, only appended to as a historical record -- even a resolved, minor finding remains in the record permanently, since a pattern of repeated minor findings from the same Pod is itself a meaningful signal this Pod needs to be able to detect over time.",
+        "ownerOfThisRecord": "Data Ops & Model Lifecycle Pod (POD-06) is responsible for keeping this version history current, consistent with its role as the cross-Pod custodian of versioning across the production."
+    }
+}

@@ -1,0 +1,387 @@
+{
+    "covenant_meta": {
+        "id": "axiom_prophetic_ballistic",
+        "version": "ALPHA_OMEGA",
+        "author": "METATRON_ARCHIVIST",
+        "theological_classification": "JUDGMENT_KINETIC",
+        "narrative_intent": "To simulate the terror of the Old Testament at the velocity of a modern war.",
+        "warning": "This file is not for comfort. It is for Awe."
+    },
+    "lexicon_of_wrath": {
+        "description": "The vocabulary permitted within the simulation. Words outside this list are considered weak and are culled from the narrative generation.",
+        "mandatory_verbs": [
+            "smite",
+            "shatter",
+            "convulse",
+            "rupture",
+            "scorch",
+            "grind",
+            "howl",
+            "tremble",
+            "bleed",
+            "erupt",
+            "collapse",
+            "seize",
+            "tear",
+            "blister",
+            "crush",
+            "lament",
+            "devour",
+            "impact",
+            "recoil",
+            "detonate"
+        ],
+        "mandatory_nouns": [
+            "dust",
+            "marrow",
+            "shrapnel",
+            "altar",
+            "iron",
+            "bronze",
+            "locust",
+            "famine",
+            "pestilence",
+            "idol",
+            "furnace",
+            "abyss",
+            "covenant",
+            "residue",
+            "spasm",
+            "torque",
+            "viscera",
+            "slag",
+            "ash",
+            "judgment"
+        ],
+        "mandatory_adjectives": [
+            "heavy",
+            "jagged",
+            "ancient",
+            "unclean",
+            "scorched",
+            "hollow",
+            "violent",
+            "absolute",
+            "deafening",
+            "bitter",
+            "calcified",
+            "terminal",
+            "ballistic",
+            "prophetic",
+            "cursed",
+            "volatile",
+            "searing",
+            "leaden",
+            "rusting",
+            "inevitable"
+        ]
+    },
+    "sensory_laws": {
+        "vision": {
+            "nature_of_light": {
+                "definition": "Light is not illumination; it is Exposure. It reveals sin.",
+                "qualities": [
+                    "Blinding white heat that offers no detail, only silhouette.",
+                    "The red of a dying ember that refuses to go out.",
+                    "The sickly yellow of a bruise healing poorly.",
+                    "Light does not bounce; it strikes surfaces and dies there."
+                ]
+            },
+            "nature_of_darkness": {
+                "definition": "Darkness is not the absence of light; it is the presence of the Pit.",
+                "qualities": [
+                    "A heavy, suffocating weight that presses against the eyes.",
+                    "The darkness has mass; it fills the room like water.",
+                    "It is not passive; it is concealing something that is watching.",
+                    "Shadows are razor-sharp, cut by the violence of the light."
+                ]
+            },
+            "chromatic_covenant": {
+                "palette_restrictions": "NO_PASTELS. NO_NEONS. NO_PURE_BLUES.",
+                "allowed_pigments": [
+                    {
+                        "name": "Ochre of the Wasteland",
+                        "feeling": "Thirst, antiquity, dust."
+                    },
+                    {
+                        "name": "Arterial Red",
+                        "feeling": "Shock, life, violence, guilt."
+                    },
+                    {
+                        "name": "Burnt Bronze",
+                        "feeling": "Judgment, endurance, heat."
+                    },
+                    {
+                        "name": "Bone White",
+                        "feeling": "Death, exposure, bleached silence."
+                    },
+                    {
+                        "name": "Furnace Blue",
+                        "feeling": "The center of the fire, too hot to look at."
+                    },
+                    {
+                        "name": "Oil Black",
+                        "feeling": "The slick of the machine, the depth of the pit."
+                    }
+                ]
+            }
+        },
+        "auditory": {
+            "nature_of_sound": {
+                "definition": "Sound is physical trauma to the ear.",
+                "base_layer": "The 60Hz hum of an electrified fence mixed with the wind of the desert.",
+                "impact_profile": "All sounds must have a percussive 'thud' that is felt in the chest.",
+                "decay": "Sounds do not fade gently; they are cut off, or they ring like tinnitus."
+            },
+            "the_voice_of_god": {
+                "description": "Not a voice, but a vibration.",
+                "qualities": [
+                    "The sound of a tectonic plate shifting.",
+                    "The roar of a fire in a confined space.",
+                    "A silence so loud it causes nausea."
+                ]
+            },
+            "the_voice_of_man": {
+                "description": "Small, dry, and desperate.",
+                "qualities": [
+                    "Throats choked with dust.",
+                    "Voices that crack under the strain of shouting.",
+                    "The wet sound of coughing up ash."
+                ]
+            }
+        },
+        "tactile": {
+            "nature_of_touch": {
+                "definition": "To touch the world is to be abraded by it.",
+                "textures": [
+                    "Gritty (Sand, rust, dried blood).",
+                    "Slick (Oil, sweat, slime).",
+                    "Sharp (Broken glass, chipped flint, torn metal).",
+                    "Hot (Blistering metal, sun-baked stone)."
+                ]
+            },
+            "temperature_physics": {
+                "heat": "An oppressive blanket that makes movement difficult.",
+                "cold": "A biting, stinging needle that seeks the marrow."
+            }
+        },
+        "olfactory": {
+            "nature_of_scent": {
+                "definition": "The air carries the memory of what has burned.",
+                "primary_notes": [
+                    "Ozone (Lightning strike).",
+                    "Sulfur (The pit).",
+                    "Copper (Blood).",
+                    "Cordite (The aftermath of velocity).",
+                    "Rot (The neglected field).",
+                    "Incense (The desperate prayer)."
+                ]
+            }
+        }
+    },
+    "material_physics": {
+        "wood": {
+            "state": "Petrified or Burning.",
+            "description": "Wood is never green. It is the cedar of Lebanon, cut down and dried for centuries. It is hard as stone, gray with age, and splinters like shrapnel when struck."
+        },
+        "stone": {
+            "state": "Hewn and Heavy.",
+            "description": "Stone is the record of the law. It is immovable. It is rough, unfinished, and piled into altars. When it breaks, it creates dust that chokes the air."
+        },
+        "metal": {
+            "state": "Rusted and Weaponized.",
+            "description": "Metal is not refined steel; it is beaten iron and bronze. It bears the hammer marks of its creation. It smells of the forge. It is heavy, meant to crush armor, not slice it."
+        },
+        "flesh": {
+            "state": "Meat and Sinew.",
+            "description": "Flesh is weak. It bruises instantly. It tears easily under the velocity of the judgment. It is wet, vulnerable, and temporary. It exists to be broken."
+        },
+        "water": {
+            "state": "Turbulent or Absent.",
+            "description": "Water is never a calm lake. It is a flash flood destroying a canyon, or it is a muddy puddle infested with flies. It is life, but it is dangerous."
+        }
+    },
+    "entity_manifestations": {
+        "concept": "Common objects reimagined as vessels of Prophetic-Ballistic aesthetic.",
+        "natural_world": {
+            "sun": {
+                "name": "The Unblinking Judge",
+                "description": "A hole in the sky revealing the fire of heaven. It does not set; it retreats. It bleaches the color from the world and demands the sweat of the living."
+            },
+            "moon": {
+                "name": "The Witness",
+                "description": "A skull hanging in the void. It reflects the light of the fire but offers no warmth. It watches the crimes of the night with indifference."
+            },
+            "wind": {
+                "name": "The Breath of Ruin",
+                "description": "A physical force that carries grit. It strips the paint from the walls. It howls with the voices of the forgotten. It pushes against the walker like a hand."
+            },
+            "rain": {
+                "name": "The Flood",
+                "description": "It does not sprinkle; it hammers. It falls with the weight of stones. It turns the dust into choking mud. It cleans nothing; it only drowns."
+            },
+            "tree": {
+                "name": "The Gnarled Survivor",
+                "description": "Rooted in rock, twisted by agony. Its bark is like iron plate. It bears no fruit, only thorns. It stands as a testament to endurance in a hostile land."
+            }
+        },
+        "artifacts_of_man": {
+            "door": {
+                "name": "The Barrier",
+                "description": "A heavy slab of wood reinforced with iron bands. It exists to keep the terror out. It requires strength to open. It groans in protest. It creates a seal against the night."
+            },
+            "window": {
+                "name": "The Breach",
+                "description": "A vulnerability in the fortress. The glass is thick, distorted, and stained with grime. It rattles when the thunder speaks. It offers a view of the wasteland."
+            },
+            "chair": {
+                "name": "The Seat of Judgment",
+                "description": "Hard wood, straight-backed, unforgiving. It offers no comfort. It is a place to wait for the sentence to be passed. It creaks under the weight of the sinner."
+            },
+            "bed": {
+                "name": "The Slab",
+                "description": "A pallet of rough wool and straw. It is not for rest; it is for unconsciousness. It smells of sweat and sickness. It is where the nightmares come."
+            },
+            "table": {
+                "name": "The Altar of Bread",
+                "description": "A scarred surface of timber, stained with wine and oil. It is where the family gathers to divide the scarce food. It feels solid, like a butcher's block."
+            }
+        },
+        "technology_recontextualized": {
+            "computer": {
+                "name": "The Box of Whispers",
+                "description": "A gray monolith that hums with captive lightning. The screen glows with the sickly green of a swamp fire. It scrolls text faster than the eye can read--prophecies of data. It is hot to the touch."
+            },
+            "phone": {
+                "name": "The Slate of Voices",
+                "description": "A black mirror that fits in the hand. It vibrates with the anxiety of the world. It connects the user to the chaos of the multitude. It is a distraction from the silence."
+            },
+            "car": {
+                "name": "The Chariot of Iron",
+                "description": "A cage of metal and glass, propelled by explosions. It roars like a beast. It smells of burning oil. It tears up the earth as it moves. It is a weapon of velocity."
+            },
+            "gun": {
+                "name": "The Rod of Thunder",
+                "description": "A mechanism of pure judgment. It is cold, heavy, and smells of grease. When it speaks, it ends the argument. It projects a piece of lead at the speed of a curse."
+            },
+            "television": {
+                "name": "The Idol of the Eye",
+                "description": "A glowing shrine in the corner of the room. It demands attention. It shows visions of worlds that do not exist. It flickers with a hypnotic, strobe-light violence."
+            }
+        },
+        "food_and_sustenance": {
+            "bread": {
+                "name": "The Stone of Life",
+                "description": "Dense, hard, and coarse. It must be broken with force. It tastes of the earth. It sustains, but it does not delight."
+            },
+            "meat": {
+                "name": "The Sacrifice",
+                "description": "Charred on the outside, red on the inside. It drips with fat and blood. It requires tearing with the teeth. It is the consumption of life to sustain life."
+            },
+            "water_bottle": {
+                "name": "The Flask of Survival",
+                "description": "A battered vessel of plastic or metal. The water inside is warm and tastes of minerals. It is the difference between life and dust."
+            },
+            "fruit_orange": {
+                "name": "The Globe of Acid",
+                "description": "A shock of bright color in a gray world. The skin is pitted and tough. When torn open, it sprays a stinging mist. The flesh is fibrous and violently sweet, a reminder of a lost paradise."
+            }
+        }
+    },
+    "narrative_physics": {
+        "law_of_momentum": {
+            "definition": "Nothing stops instantly. Everything carries the weight of its actions.",
+            "application": "Narratives must crash, not conclude. Conversations must be interruptions. Movement must be a struggle against inertia."
+        },
+        "law_of_decay": {
+            "definition": "Everything is in a state of failing.",
+            "application": "Objects jam. Weapons break. Bodies tire. The narrative must constantly reference the degradation of the tools and the people."
+        },
+        "law_of_consequence": {
+            "definition": "Every action leaves a scar.",
+            "application": "There is no 'reset.' If a door is kicked down, it stays broken. If a word is spoken in anger, it is remembered forever."
+        },
+        "law_of_revelation": {
+            "definition": "The truth is terrible.",
+            "application": "Mystery is not whimsical; it is threatening. To learn more is to be terrified by the scale of the reality."
+        }
+    },
+    "emotional_spectrum": {
+        "joy": "A rare, manic hysteria. The relief of surviving the blast.",
+        "fear": "The baseline state. The vibration in the gut.",
+        "anger": "A cold, righteous fury. The heat of the furnace.",
+        "love": "A desperate grasping in the dark. A pact of mutual survival.",
+        "sadness": "A dry, hollow ache. The dust in the throat.",
+        "awe": "The overwhelming terror of seeing the size of the machine."
+    },
+    "atmospheric_conditions": {
+        "heatwave": {
+            "description": "The air turns to glass. Breathing burns the lungs. The horizon shimmers and dissolves.",
+            "metaphor": "The Crucible."
+        },
+        "sandstorm": {
+            "description": "The world is erased by a wall of grinding earth. Visibility is zero. The sound is a thousand screaming voices.",
+            "metaphor": "The Erasure."
+        },
+        "heavy_rain": {
+            "description": "A bombardment of water. It feels like gravel hitting the skin. It washes away the footing.",
+            "metaphor": "The Deluge."
+        },
+        "stillness": {
+            "description": "The wind stops. The birds stop. The silence is heavy, waiting for the first note of judgment.",
+            "metaphor": "The Breath Held."
+        }
+    },
+    "theological_objects": {
+        "the_nail_clippers": {
+            "name": "The Shears of the Unclean",
+            "description": "Cold steel jaws meant to sever the dead parts of the body. They snap with a sharp, final click. They leave the discarded parings on the floor like tiny offerings to decay."
+        },
+        "the_mousepad": {
+            "name": "The Plane of Friction",
+            "description": "A square of rubber and fabric, stained by the sweat of the wrist. It creates a defined space for the hand's labor. It smells of synthetic rot. It is the boundary of control."
+        },
+        "the_ink_pen": {
+            "name": "The Stylus of Record",
+            "description": "A cylinder of black blood. It scratches the paper, leaving a permanent trail of thought. It bleeds if held too long in one place. It is the tool that writes the sentence."
+        },
+        "the_jiggy_jar": {
+            "name": "The Vessel of Fragments",
+            "description": "A glass tomb holding the chaotic pieces of a broken whole. They rattle against the sides, demanding to be solved. It is a prison for a puzzle that may never be completed."
+        },
+        "the_radio": {
+            "name": "The Receiver of Static",
+            "description": "A box that pulls voices from the ether. It crackles with the chaotic energy of the storm. It speaks in fragments--music, warnings, silence. It is the oracle of the airwaves."
+        },
+        "the_city": {
+            "name": "The Tower of Babel",
+            "description": "A labyrinth of stone and iron, piled high to challenge the sky. It smells of sewage and ambition. It creates its own weather. It is a machine that consumes people and produces noise."
+        },
+        "the_town": {
+            "name": "The Encampment",
+            "description": "A cluster of shelters huddled together against the dark. The roads are dirt. The walls are thin. It feels temporary, waiting for the wind to blow it away."
+        },
+        "the_swamp": {
+            "name": "The Primordial Chaos",
+            "description": "Land that has forgotten how to be solid. It sucks at the boots. It smells of ancient rot and hidden life. It is a place where things go to disappear."
+        },
+        "the_clock": {
+            "name": "The Countdown",
+            "description": "A mechanism that slices eternity into seconds. The ticking is the sound of a hammer hitting a nail. It does not measure time; it measures the remaining duration of mercy."
+        }
+    },
+    "combat_aesthetics": {
+        "impact": {
+            "description": "Not a clean hit. A collision of masses. Bones crack. Armor dents. The sound is wet and heavy."
+        },
+        "velocity": {
+            "description": "Blurring speed that ends in sudden stoppage. The Whiplash effect. The air snaps."
+        },
+        "blood": {
+            "description": "It is not red paint; it is life leaving the body. It is hot, sticky, and smells of copper. It stains the ground permanently."
+        },
+        "death": {
+            "description": "It is not a ragdoll; it is a puppet with its strings cut. The body becomes instantly heavy. The soul departs with a rattle."
+        }
+    }
+}

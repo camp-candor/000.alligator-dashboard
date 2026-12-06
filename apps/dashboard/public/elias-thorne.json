@@ -1,0 +1,98 @@
+{
+    "meta": {
+        "character_id": "elias-thorne",
+        "user_id": "usr_engineer_04",
+        "schemaVersion": "5.1",
+        "active_sources": ["LEXICON_V3"],
+        "createdAt": "2024-03-22T09:15:00Z",
+        "updatedAt": "2026-07-05T14:30:00Z"
+    },
+    "identity": {
+        "name": "Thorne Temporal Exosuit",
+        "alignment": "Chrono Aegis",
+        "background": "Royal Foundry Core",
+        "species": "Chronos Exoskeleton"
+    },
+    "description": {
+        "age": 12,
+        "height": "Length: 2.1 meters",
+        "weight": "Mass: 1.5 Metric Tons",
+        "eyes": "Output: Chronos Vector Overload",
+        "skin": "Chassis: Depleted Uranium & Graphene Matrix",
+        "hair": "Nanite Active Coolants: Sub-Zero Liquid Helium",
+        "nationality": "Chronos Capital Sector"
+    },
+    "personality": {
+        "traits": "Constructed from dense depleted uranium shielding with real-time feedback loops that dampen physical blows. Overcharges temporal sensors when fully active.",
+        "ideals": "Ensures wearer survival across extreme radioactive or vacuum environmental conditions.",
+        "bonds": "Coded uniquely to the biometric pulse-frequency of the Sovereign's Chief General.",
+        "flaws": "Consumes heavy quantities of liquid helium to prevent structural core meltdowns."
+    },
+    "vitalRecords": {
+        "gender": "Grand Artisan Elias",
+        "placeOfBirth": "CHRONOS IMPERIAL WEAPONS DIVISION",
+        "dateOfBirth": "Epoch IV, Cycle 10",
+        "employerAffiliation": "IMPERIAL GUARD FOUNDRY"
+    },
+    "notes": "A heavy personal tactical exoskeleton designed to withstand extreme pressure and chronal distortions. Powered by a miniature liquid-helium-cooled micro-reactor, it allows its operator to brief-step outside the local timeframe during combat.",
+    "definition": {
+        "abilityScoreGeneration": {
+            "method": "StandardArray",
+            "scores": {
+                "Strength": 18,
+                "Dexterity": 10,
+                "Constitution": 16,
+                "Intelligence": 12,
+                "Wisdom": 11,
+                "Charisma": 9
+            }
+        },
+        "progression": {}
+    },
+    "proficiencies": {
+        "skills": [
+            {
+                "name": "Silt Navigation",
+                "source": "Terrain: Peak",
+                "modifier": "proficient"
+            }
+        ],
+        "saving_throws": ["Spectral Attunement Guard"],
+        "armor": ["Uranium Heavy Chassis Plates"],
+        "weapons": ["Integrated Chronos Repulsor Blades"],
+        "tools": ["Micro-Reactor Probes"],
+        "languages": ["Aethelgard Core Protocol"]
+    },
+    "current": {
+        "xp": 120000,
+        "currentHp": 145,
+        "temporaryHp": 30,
+        "usedHitDice": {},
+        "deathSaves": { "successes": 0, "failures": 0 },
+        "conditions": [],
+        "exhaustionLevel": 0,
+        "inspiration": true,
+        "activeEffects": ["TIME_DILATION_ON"],
+        "usedResources": {},
+        "usedSpellSlots": {
+            "level_1": 0,
+            "level_2": 0,
+            "level_3": 0,
+            "level_4": 0,
+            "level_5": 0,
+            "level_6": 0,
+            "level_7": 0,
+            "level_8": 0,
+            "level_9": 0
+        },
+        "inventory": {
+            "currency": { "cp": 10, "sp": 5, "gp": 1200, "pp": 10 },
+            "items": {},
+            "loadout": {
+                "worn": [],
+                "held": { "main_hand": "", "off_hand": "" },
+                "attuned_items": []
+            }
+        }
+    }
+}

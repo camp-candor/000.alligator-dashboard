@@ -1,0 +1,28 @@
+---
+import { marked } from 'marked';
+
+interface Props {
+  content: string;
+  className?: string;
+}
+
+const { content, className = '' } = Astro.props;
+
+const formatMarkdown = (text: string) => {
+  if (!text) return '';
+  let processedText = text
+    .replace(/###/g, '\n\n###')
+    .replace(/\* \*\*/g, '\n* **')
+    .replace(/\* If /g, '\n* If ')
+    .replace(/ \| \| /g, ' |\n| ')
+    .replace(/\$\$/g, '\n$$');
+  return marked.parse(processedText);
+};
+
+const html = formatMarkdown(content);
+---
+
+<div
+  class={`prose prose-invert prose-primary max-w-none text-primary/80 font-body prose-headings:font-display prose-h3:text-primary prose-a:text-primary prose-strong:text-primary prose-blockquote:border-primary prose-blockquote:text-primary/90 prose-code:text-primary prose-pre:bg-surface-container-high prose-pre:border prose-pre:border-primary/30 prose-th:text-primary prose-th:border-b prose-th:border-primary prose-td:border-b prose-td:border-primary/20 text-[14px] leading-relaxed [&>p:first-child]:mt-0 ${className}`}
+  set:html={html}
+/>

@@ -1,0 +1,196 @@
+---
+import { ArrowLeft } from 'lucide-react';
+import { INITIAL_APP_DATABASE, DEFAULT_PAGE_ELEMENTS } from './data/dbSchema';
+import CatalogAuditTrail from './components/CatalogAuditTrail.astro';
+import ResourcesView from './components/ResourcesView.astro';
+import Layout from '../../layouts/Layout.astro';
+
+const database = INITIAL_APP_DATABASE;
+const pageElements = database.pageElements || DEFAULT_PAGE_ELEMENTS;
+---
+
+<Layout title="Catalog Display 03" bodyClass="retro-grid-bg">
+  <div
+    class="min-h-screen bg-[#F4EFE6] text-black font-mono selection:bg-black selection:text-white retro-grid-bg flex flex-col justify-between"
+  >
+    {/* Subtle top chassis identification bar */}
+    <header
+      class="border-b border-black/30 bg-[#EFE9DD] px-4 py-1.5 flex items-center justify-between text-[10px] sm:text-xs text-stone-600"
+    >
+      <div class="flex items-center gap-3">
+        <span class="font-bold text-black tracking-widest uppercase">
+          {pageElements.headerBrand}
+        </span>
+        <span class="hidden sm:inline text-stone-400">|</span>
+        <span class="hidden sm:inline">TERMINAL_ID: 88F-9A</span>
+        <button
+          id="btn-toggle-db-console"
+          class="border px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase transition-colors bg-white text-stone-800 border-black/60 hover:border-black"
+          title="Database Console is disabled in this view"
+          disabled
+        >
+          DB_CONSOLE (DISABLED)
+        </button>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <span class="text-[10px] hidden md:inline"
+          >TIMESTAMP: 2026-09-03T13:22:49Z</span
+        >
+        <span class="w-2 h-2 rounded-full bg-black inline-block animate-pulse"
+        ></span>
+      </div>
+    </header>
+
+    {/* Main View */}
+    <main class="flex-1 py-2 sm:py-6">
+      <CatalogAuditTrail
+        entries={database.catalogEntries}
+        pageElements={pageElements}
+      />
+      <ResourcesView
+        entries={database.catalogEntries}
+        pageElements={pageElements}
+      />
+    </main>
+
+    {/* Chassis bottom edge footer */}
+    <footer
+      class="border-t border-black/30 bg-[#EFE9DD] px-4 py-2 flex flex-wrap items-center justify-between text-[10px] text-stone-500 font-mono"
+    >
+      <div>
+        <span>{pageElements.footerLeftText}</span>
+      </div>
+      <div class="flex gap-4">
+        <span>{pageElements.footerCenterText}</span>
+        <span>{pageElements.footerRightText}</span>
+      </div>
+    </footer>
+  </div>
+</Layout>
+
+<style is:global>
+  body {
+    font-family:
+      'IBM Plex Mono', 'Space Mono', ui-monospace, SFMono-Regular, Menlo,
+      Monaco, Consolas, monospace;
+    background-color: #f4efe6;
+    color: #000000;
+  }
+
+  .brutal-shadow {
+    box-shadow: 6px 6px 0px #000000;
+  }
+
+  .brutal-shadow-sm {
+    box-shadow: 3px 3px 0px #000000;
+  }
+
+  .brutal-shadow-lg {
+    box-shadow: 9px 9px 0px #000000;
+  }
+
+  /* Retro CRT scanline texture overlay */
+  .retro-grid-bg {
+    background-size: 24px 24px;
+    background-image:
+      linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+  }
+</style>
+
+<script>
+  // Setup tab switching and filtering logic
+  document.addEventListener('DOMContentLoaded', () => {
+    const recentTabBtn = document.getElementById('btn-tab-recent');
+    const resourcesTabToggleBtn = document.getElementById(
+      'btn-tab-resources-toggle',
+    );
+
+    const resourcesRecentTabBtn = document.getElementById(
+      'btn-tab-recent-from-resources',
+    );
+    const resourcesBackBtn = document.getElementById('btn-back-to-recent');
+    const footerBackBtn = document.getElementById('btn-footer-back-to-recent');
+
+    const catalogView = document.getElementById('catalog-audit-trail');
+    const resourcesView = document.getElementById('resources-view');
+
+    // Tab switching
+    const showRecent = () => {
+      catalogView?.classList.remove('hidden');
+      resourcesView?.classList.add('hidden');
+    };
+
+    const showResources = () => {
+      catalogView?.classList.add('hidden');
+      resourcesView?.classList.remove('hidden');
+    };
+
+    recentTabBtn?.addEventListener('click', showRecent);
+    resourcesTabToggleBtn?.addEventListener('click', showResources);
+    resourcesRecentTabBtn?.addEventListener('click', showRecent);
+    resourcesBackBtn?.addEventListener('click', showRecent);
+    footerBackBtn?.addEventListener('click', showRecent);
+
+    // Filtering
+    const searchInput = document.getElementById(
+      'input-catalog-search',
+    ) as HTMLInputElement;
+    const clearSearchBtn = document.getElementById('btn-clear-search');
+    const backNavBtn = document.getElementById('btn-back-nav');
+
+    const rows = document.querySelectorAll('.catalog-entry-row');
+    const noMatchMessage = document.getElementById('no-match-message');
+    const queryDisplay = document.getElementById('query-display');
+    const entriesCount = document.getElementById('entries-count');
+
+    const updateFilter = () => {
+      if (!searchInput) return;
+
+      const query = searchInput.value.toLowerCase();
+      let matchCount = 0;
+
+      if (query) {
+        clearSearchBtn?.classList.remove('hidden');
+      } else {
+        clearSearchBtn?.classList.add('hidden');
+      }
+
+      rows.forEach((row) => {
+        const searchable = row.getAttribute('data-searchable') || '';
+        if (searchable.includes(query)) {
+          (row as HTMLElement).style.display = '';
+          matchCount++;
+        } else {
+          (row as HTMLElement).style.display = 'none';
+        }
+      });
+
+      if (entriesCount) {
+        entriesCount.textContent = matchCount.toString();
+      }
+
+      if (matchCount === 0) {
+        noMatchMessage?.classList.remove('hidden');
+        if (queryDisplay) {
+          queryDisplay.textContent = searchInput.value;
+        }
+      } else {
+        noMatchMessage?.classList.add('hidden');
+      }
+    };
+
+    searchInput?.addEventListener('input', updateFilter);
+
+    const clearSearch = () => {
+      if (searchInput) {
+        searchInput.value = '';
+        updateFilter();
+      }
+    };
+
+    clearSearchBtn?.addEventListener('click', clearSearch);
+    backNavBtn?.addEventListener('click', clearSearch);
+  });
+</script>

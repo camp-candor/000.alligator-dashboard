@@ -1,0 +1,134 @@
+---
+import { getEntry } from 'astro:content';
+import DossierView from './components/DossierView.astro';
+import CharacterDropdown from './components/CharacterDropdown.astro';
+import { getCanonicalDossierKey } from './utils/characterKey.ts';
+const urlParam = Astro.url.searchParams.get('json') || '029';
+const currentJsonSource = urlParam.trim();
+const canonicalKey = getCanonicalDossierKey(currentJsonSource);
+
+const entry = await getEntry('characters', canonicalKey);
+const database = entry
+  ? entry.data
+  : (await getEntry('characters', '029')).data;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wiregrass Basin Archive</title>
+    <style is:global>
+      @import 'tailwindcss';
+      @theme {
+        --font-display: 'Epilogue', sans-serif;
+        --font-serif: 'Newsreader', Georgia, serif;
+        --font-sans:
+          'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-mono: 'JetBrains Mono', monospace;
+        --color-paper: #fcf9f2;
+        --color-paper-low: #f6f3ec;
+        --color-paper-high: #ebe8e1;
+        --color-paper-highest: #e0ddd5;
+        --color-archive-black: #000000;
+        --color-archive-crimson: #ba1a1a;
+        --color-archive-amber: #b45309;
+        --color-archive-emerald: #15803d;
+      }
+      :root {
+        --bg-surface: #fcf9f2;
+        --bg-container-low: #f6f3ec;
+        --bg-container-high: #ebe8e1;
+        --bg-container-highest: #e0ddd5;
+      }
+      * {
+        border-radius: 0px !important;
+      }
+      body {
+        background-color: #fcf9f2;
+        color: #000000;
+        font-family: 'Space Grotesk', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      .font-mono-tight {
+        font-family: 'JetBrains Mono', monospace;
+        letter-spacing: -0.02em;
+      }
+      .font-serif-reading {
+        font-family: 'Newsreader', Georgia, serif;
+        font-feature-settings:
+          'liga' 1,
+          'kern' 1;
+      }
+      .font-display-terminal {
+        font-family: 'Epilogue', sans-serif;
+      }
+      .bg-archive-grid {
+        background-color: #fcf9f2;
+        background-image:
+          linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+        background-size: 24px 24px;
+      }
+      .bg-dot-matrix {
+        background-image: radial-gradient(#000000 0.75px, transparent 0.75px);
+        background-size: 12px 12px;
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f6f3ec;
+        border-left: 1px solid #000000;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #000000;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #333333;
+      }
+      .btn-archive:active {
+        box-shadow: inset 2px 2px 0px #000000;
+        transform: translate(1px, 1px);
+      }
+      .shadow-hard-4 {
+        box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 0.15);
+      }
+      .shadow-hard-black {
+        box-shadow: 4px 4px 0px 0px #000000;
+      }
+      @media print {
+        .no-print {
+          display: none !important;
+        }
+        body {
+          background: #ffffff !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      class="min-h-screen bg-[#fcf9f2] text-black font-mono selection:bg-black selection:text-[#fcf9f2] bg-archive-grid"
+    >
+      <main
+        class="w-full py-4 sm:py-6 md:py-8 px-2 sm:px-4 md:px-6 max-w-7xl mx-auto"
+      >
+        <div
+          class="flex flex-col md:flex-row md:items-center justify-end pb-3 text-xs border-b border-stone-300 mb-4 font-mono gap-3"
+        >
+          <div class="w-full flex flex-wrap items-center gap-2">
+            <CharacterDropdown currentJsonSource={currentJsonSource} />
+          </div>
+        </div>
+        <DossierView database={database} />
+      </main>
+    </div>
+    <script type="module">
+      import { createIcons, icons } from 'lucide';
+      createIcons({ icons });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,481 @@
+{
+    "podIdentity": {
+        "archiveBanner": "[ POD SPECIFICATION ARCHIVE // PRODUCTION RUNTIME ARCHITECTURE ]",
+        "podId": "POD-20",
+        "podName": "Motion Graphics & Typography Pod",
+        "alternateNodeName": "The Vector Node",
+        "macroNode": "Generative Core",
+        "tier": "criticality Tier 4 -- Compliance & Delivery",
+        "status": "OPERATIONAL",
+        "registryRef": "NODE-ID: POD-20-MOTION-GRAPHICS",
+        "timestamp": "2026.09.02 // WORM_LOCKED",
+        "custodian": "POD-06 DATA OPS // IMMUTABLE",
+        "recordDate": "2026.09.02",
+        "version": "v1.0",
+        "headcount": "2 -- one Motion Graphics Designer (title sequences, end crawls, in-world UI/HUD design), one Compositor (integrating vector/typographic elements onto Scene Pod plates using traditional tools)",
+        "podLeadAccountableOwner": "The Motion Graphics Designer. Holds sign-off authority on whether typographic and motion-graphics elements are ready for delivery to Assembly; the Compositor owns technical integration onto the underlying plates but does not have authority to approve final design choices independently.",
+        "primaryAiComputeTooling": "Traditional, non-generative compositing tools (After Effects, Nuke, or equivalent) for vector-based typography, logo animation, and motion graphics -- deliberately not using generative AI models for this Pod's core deliverables",
+        "oneSentenceMission": "Produce every piece of crisp, legible on-screen text and motion graphics the series needs -- titles, credits, in-world signage, UI elements -- using traditional tools, specifically because generative AI cannot reliably render stable, correctly-spelled text.",
+        "specVersion": "v1.0",
+        "lastUpdated": "2026-09-02",
+        "recordCustodian": "POD-06 DATA OPS // IMMUTABLE WORM REGISTRY"
+    },
+    "monolithMetadata": {
+        "monolith01": {
+            "number": "01",
+            "code": "IDENTITY_01",
+            "headerTitle": "POD IDENTITY & REASON FOR BEING",
+            "innerTitle": "0. POD IDENTITY & 1. PURPOSE",
+            "bottomLeft": "MACRO-NODE: GENERATIVE CORE // TIER 4 -- COMPLIANCE & DELIVERY",
+            "bottomRight": "OUTCOME: CRISP, LEGIBLE & STABLE ON-SCREEN TEXT"
+        },
+        "monolith02": {
+            "number": "02",
+            "code": "SCOPE_LIMITS_02",
+            "headerTitle": "EXPLICIT SCOPE BOUNDARIES",
+            "innerTitle": "1. SCOPE BOUNDARIES & 7. LIMITS",
+            "bottomLeft": "BOUNDARIES: NON-GENERATIVE TYPOGRAPHY // NO PLATE EDITING, NO GENERATIVE TEXT, NO STORY DECISIONS",
+            "bottomRight": "STRICT_SEPARATION"
+        },
+        "monolith03": {
+            "number": "03",
+            "code": "PIPELINE_EXEC_03",
+            "headerTitle": "8-STEP SYSTEMIC WORKFLOW",
+            "innerTitle": "2. METHOD (INTERNAL OPERATION) -- 8-STEP VECTOR TYPOGRAPHY & COMPOSITING WORKFLOW",
+            "bottomLeft": "EXECUTION RIGOR: TRADITIONAL_TOOLS_OVER_GENERATIVE",
+            "bottomRight": "STEP-BY-STEP INTERNAL WORKFLOW"
+        },
+        "monolith04": {
+            "number": "04",
+            "code": "HUMAN_CORE_04",
+            "headerTitle": "HUMAN ROLES & DIVISION OF LABOR",
+            "innerTitle": "4. HEADCOUNT: 2 SPECIALISTS (MOTION GRAPHICS DESIGNER VS COMPOSITOR)",
+            "bottomLeft": "ALLOCATION: 2 FTE (Motion Graphics Designer + Compositor)",
+            "bottomRight": "DESIGN_VECTOR_VS_INTEGRATION_VECTOR_SPLIT"
+        },
+        "monolith05": {
+            "number": "05",
+            "code": "PRIMITIVES_05",
+            "headerTitle": "DESIGN PRIMITIVES MAPPING",
+            "innerTitle": "3. DESIGN PRIMITIVES MAPPING (3.1 THROUGH 3.7)",
+            "bottomLeft": "DISCIPLINE: NATIVE INTEGRATION // FULL-PLAYBACK-SPEED VERIFICATION",
+            "bottomRight": "STRICT_CONTRACTS"
+        },
+        "monolith06": {
+            "number": "06",
+            "code": "INTERFACE_06",
+            "headerTitle": "CROSS-POD INTERFACES & CONTRACTS",
+            "innerTitle": "4. RELATIONSHIPS TO OTHER PODS & 5. INPUTS AND OUTPUTS",
+            "bottomLeft": "PROTOCOL: STANDALONE_AND_COMPOSITED_DELIVERY",
+            "bottomRight": "I/O MATRIX"
+        },
+        "monolith07": {
+            "number": "07",
+            "code": "RISK_FAILSAFE_07",
+            "headerTitle": "RISK ARCHITECTURE & REPUTATIONAL EXPOSURE",
+            "innerTitle": "6. RISK AND MITIGATION & 7. BOUNDARY CONDITIONS",
+            "bottomLeft": "CRITICAL HAZARD: FULL-SPEED TEMPORAL DRIFT & SPELLING ERRORS",
+            "bottomRight": "RECOVERY_PROTOCOL"
+        },
+        "monolith08": {
+            "number": "08",
+            "code": "GOVERNANCE_08",
+            "headerTitle": "SUCCESS CRITERIA & VERSION GOVERNANCE",
+            "innerTitle": "8. SUCCESS CRITERIA, 9. OPEN QUESTIONS & 10. VERSION CONTROL",
+            "bottomLeft": "REGISTRY CUSTODIAN: POD-06 DATA OPS",
+            "bottomRight": "SPEC VERSION: v1.0"
+        }
+    },
+    "sectionTitles": {
+        "identityTableTitle": "0. POD IDENTITY SPECIFICATION TABLE",
+        "whyPodExistsTitle": "WHY THIS POD EXISTS AS A DISTINCT, BOUNDED UNIT",
+        "accountableOutcomeTitle": "SINGLE MOST IMPORTANT OUTCOME THIS POD IS ACCOUNTABLE FOR",
+        "outsidePurposeTitle": "EXPLICITLY OUTSIDE THIS POD'S PURPOSE",
+        "boundaryConditionsTitle": "SECTION 7: BOUNDARY CONDITIONS AND SCOPE LIMITS",
+        "toolingSpecificsTitle": "TOOLING SPECIFICS",
+        "failureModesTitle": "KNOWN FAILURE MODES & INTERNAL CATCHES",
+        "idleBlockedTitle": "IDLE / BLOCKED BEHAVIOR",
+        "whySplitRolesTitle": "WHY SPLIT RATHER THAN COMBINED",
+        "primaryAiToolingSummaryTitle": "PRIMARY AI / COMPUTE TOOLING SUMMARY:",
+        "singleBiggestFailureTitle": "6.1 SINGLE BIGGEST FAILURE MODE SPECIFIC TO THIS POD",
+        "weakerSignalTitle": "WEAKER-SIGNAL RISK (FRAMEWORK-GENERAL, APPLIED HERE)",
+        "mitigationTitle": "MITIGATION USED BY THIS POD",
+        "costErrorTitle": "COST OF AN UNDETECTED ERROR",
+        "escalationTitle": "ESCALATION PATH",
+        "successCriteriaTitle": "8. SUCCESS CRITERIA",
+        "contractSuccessLabel": "Contract Success",
+        "intentSuccessLabel": "Intent Success",
+        "concreteDivergenceTitle": "CONCRETE DIVERGENCE CASE FOR THIS POD:",
+        "openQuestionsTitle": "9. OPEN QUESTIONS / NOTES",
+        "versionControlTitle": "10. VERSION HISTORY AND CHANGE CONTROL",
+        "deprecationPolicyLabel": "DEPRECATION POLICY:",
+        "ownerRecordLabel": "OWNER OF THIS RECORD:"
+    },
+    "purpose": {
+        "whyThisPodExists": "generative AI models are notoriously unreliable at rendering legible, correctly-spelled, temporally stable text -- asking a Scene Pod to generate an opening title card or in-world signage risks hallucinated, alien-looking characters or text that flickers and warps across frames. This isn't a quality problem Polish can reasonably absorb through inpainting, because text has zero tolerance for approximation the way a background texture does -- a single wrong letter is immediately, obviously broken in a way a slightly-off shadow is not. This Pod exists specifically as a **deliberately non-generative** counterpart within Generative Core, using traditional compositing tools precisely because the generative approach used everywhere else in this macro-node is the wrong tool for this specific job.",
+        "accountableOutcome": "every typographic and motion-graphics element in the finished series -- main titles, end crawls, translated on-screen signage, in-world UI/HUD elements -- is crisp, correctly spelled, and temporally stable, composited cleanly onto the \"clean\" plates Scene Pods and Polish deliver.",
+        "explicitlyOutsidePurpose": [
+            {
+                "name": "This Pod does not generate or alter the underlying scene content",
+                "scopeTag": "UNDERLYING SCENE CONTENT BOUNDARY",
+                "description": "it works entirely from Polish-cleaned plates as a fixed base layer, adding typographic/graphic elements on top, not modifying what's beneath them."
+            },
+            {
+                "name": "This Pod does not use generative AI for its core typographic deliverables",
+                "scopeTag": "CORE GENERATIVE AI EXCLUSION BOUNDARY",
+                "description": "this is a hard, defining boundary of this Pod's existence (Section 7), not a stylistic preference; if a task seems to require generative text rendering, that's a signal the task doesn't belong in this Pod's scope as currently defined."
+            },
+            {
+                "name": "This Pod does not translate on-screen text into other languages",
+                "scopeTag": "LANGUAGE TRANSLATION BOUNDARY",
+                "description": "that's Localization's job for its own deliverables (dubbing cards); this Pod produces the original-language typographic elements and, where a scene's in-world text needs multiple language versions baked into the plate itself (as opposed to Localization's separate overlay), coordinates directly with Localization on that specific need."
+            },
+            {
+                "name": "This Pod does not make narrative or story decisions about what on-screen text should say",
+                "scopeTag": "NARRATIVE & STORY DECISION BOUNDARY",
+                "description": "that traces back to Narrative's script and any specific text content it specifies; this Pod executes the visual design and technical integration of text that's already been determined to be needed."
+            }
+        ]
+    },
+    "methodAndWorkflow": {
+        "steps": [
+            {
+                "step": "01",
+                "protocol": "PROTOCOL: STYLE_AND_REQUIREMENTS_INGESTION",
+                "title": "Receive Foundation Style Embeddings & Typographic Requirements",
+                "assignedRole": "Motion Graphics Designer",
+                "slaMinutes": 60,
+                "description": "Receive Foundation's locked style embeddings (for visual language consistency -- palette, typographic tone matching the show's aesthetic) and the specific typographic/motion-graphics requirements for a given deliverable: main titles, end crawl, or a specific scene's in-world text element (see Section 5.1).",
+                "checklist": [
+                    "Ingest Foundation locked style embeddings and visual identity lookbooks (POD-07)",
+                    "Ingest specific text specifications and in-world dialogue copy from Narrative (POD-08) or Showrunner",
+                    "Determine deliverable category (standalone main title/end crawl vs scene-specific in-world asset)"
+                ],
+                "toolsUsed": [
+                    "Style Embeddings Asset Portal",
+                    "Script Typographic Copy Ingestion Manager"
+                ]
+            },
+            {
+                "step": "02",
+                "protocol": "PROTOCOL: TYPOGRAPHIC_TREATMENT_DESIGN",
+                "title": "Design Typographic Treatment, Font, Animation Style & Timing",
+                "assignedRole": "Motion Graphics Designer",
+                "slaMinutes": 180,
+                "description": "Motion Graphics Designer designs the typographic treatment -- font choice, animation style, timing -- ensuring it harmonizes with Foundation's locked visual language rather than introducing an unrelated aesthetic.",
+                "checklist": [
+                    "Select typography, kerning, tracking, and optical scale hierarchy",
+                    "Create motion graphic animations, kinetic type, and entrance/exit timing",
+                    "Verify aesthetic harmonization with locked biopunk-noir palette and visual guidelines"
+                ],
+                "toolsUsed": [
+                    "After Effects / Nuke Vector Typography Suite",
+                    "Vector Graphic & Logo Animation Workbench"
+                ]
+            },
+            {
+                "step": "03",
+                "protocol": "PROTOCOL: POLISH_PLATE_RECEPTION",
+                "title": "Receive Polish-Cleaned Plate for In-World Elements",
+                "assignedRole": "Compositor",
+                "slaMinutes": 30,
+                "description": "For scene-specific in-world elements (signage, UI/HUD), receive the relevant Polish-cleaned plate from Polish (or, for elements integrated earlier in the pipeline, coordinate timing with the responsible Scene Pod) as the base layer to composite onto.",
+                "checklist": [
+                    "Mount verified Polish-cleaned footage plate (POD-13)",
+                    "Inspect camera resolution, framerate, color space, and lens distortion metadata",
+                    "Establish tracking markers and perspective planes"
+                ],
+                "toolsUsed": [
+                    "Plate Ingestion & Inspection Terminal",
+                    "Matchmove & Camera Tracking Ingestion Module"
+                ]
+            },
+            {
+                "step": "04",
+                "protocol": "PROTOCOL: TRADITIONAL_COMPOSITING_INTEGRATION",
+                "title": "Composite Graphic Element onto Base Plate with Tracking & Lighting",
+                "assignedRole": "Compositor",
+                "slaMinutes": 240,
+                "description": "Compositor integrates the designed typographic/graphic element onto the base plate using traditional compositing tools -- tracking, matching lighting/perspective, and ensuring the element reads as native to the shot rather than obviously overlaid.",
+                "checklist": [
+                    "Execute optical tracking and 3D camera solve matching scene plate movement",
+                    "Match scene lighting, ambient occlusion, surface texture, and grain structure",
+                    "Ensure element integrates natively into depth-of-field without looking pasted-on"
+                ],
+                "toolsUsed": [
+                    "Nuke / After Effects Planar & 3D Tracker",
+                    "Optical Lighting & Grain Matching Nodes"
+                ]
+            },
+            {
+                "step": "05",
+                "protocol": "PROTOCOL: LEGIBILITY_SPELLING_AND_STABILITY_REVIEW",
+                "title": "Internal Review for Legibility, Spelling & Full-Duration Temporal Stability",
+                "assignedRole": "Motion Graphics Designer",
+                "slaMinutes": 60,
+                "description": "Internal review: check the composited result for legibility, correct spelling (a straightforward but non-negotiable check, given this Pod's entire reason for existing), and temporal stability across the full duration the element appears.",
+                "checklist": [
+                    "Perform strict character-by-character spelling verification against script",
+                    "Audit contrast ratios and text legibility across all background lighting variations",
+                    "Play back at full speed to verify zero swimming, jitter, or temporal drift across full shot duration"
+                ],
+                "toolsUsed": [
+                    "Spelling & Proofing Quality Terminal",
+                    "Full-Speed Temporal Stability QC Station"
+                ]
+            },
+            {
+                "step": "06",
+                "protocol": "PROTOCOL: SHOWRUNNER_TITLE_SIGN_OFF",
+                "title": "Submit Title Sequences & End Crawls to Showrunner for Creative Sign-Off",
+                "assignedRole": "Motion Graphics Designer",
+                "slaMinutes": 60,
+                "description": "For title sequences and end crawls specifically, submit to the Showrunner for creative sign-off, since these are highly visible, identity-defining elements of the series distinct from a routine in-world sign.",
+                "checklist": [
+                    "Package title sequences and end crawls for executive playback review",
+                    "Present typographic aesthetic alignment and credit legal compliance to Showrunner",
+                    "Obtain formal Showrunner approval prior to final publishing"
+                ],
+                "toolsUsed": [
+                    "Executive Review Playback Terminal",
+                    "Showrunner Sign-Off Dispatcher"
+                ]
+            },
+            {
+                "step": "07",
+                "protocol": "PROTOCOL: SHARED_REGISTRY_PUBLICATION",
+                "title": "Publish Finished Element to Shared Registry as Standalone or Composited Asset",
+                "assignedRole": "Compositor",
+                "slaMinutes": 30,
+                "description": "Publish the finished element to the shared registry, either as a standalone asset (title sequence, end crawl) or as a composited-in element within a specific scene's plate.",
+                "checklist": [
+                    "Render master deliverable in required assembly codec and color profile",
+                    "Upload finished asset to central immutable production registry",
+                    "Attach timecode, scene ID, and layer metadata"
+                ],
+                "toolsUsed": [
+                    "Master Deliverable Exporter",
+                    "Central Shared Asset Registry"
+                ]
+            },
+            {
+                "step": "08",
+                "protocol": "PROTOCOL: ASSEMBLY_EVENT_NOTIFICATION",
+                "title": "Notify Assembly via Infrastructure Event System for Cut Integration",
+                "assignedRole": "Motion Graphics Designer",
+                "slaMinutes": 15,
+                "description": "Notify Assembly (via Infrastructure's event system) that the element is ready for integration.",
+                "checklist": [
+                    "Emit `TYPOGRAPHY_ASSET_READY` event across Infrastructure message broker (POD-12)",
+                    "Target notification directly to Assembly Pod (POD-10)",
+                    "Confirm Assembly receipt and timeline slot integration"
+                ],
+                "toolsUsed": [
+                    "Infrastructure Event Broker (POD-12)",
+                    "Cross-Pod Handshake Portal"
+                ]
+            }
+        ],
+        "toolingSpecifics": "this Pod deliberately uses traditional, non-generative compositing tools (After Effects, Nuke, or equivalent) rather than any generative model -- this tooling choice is itself a direct expression of this Pod's purpose (Section 1), not an incidental detail.",
+        "knownFailureModes": [
+            {
+                "failureMode": "A typographic element that's beautifully designed in isolation but doesn't track correctly onto a moving plate, causing it to swim or drift relative to the scene",
+                "mitigation": "mitigated by the Compositor's dedicated technical integration pass (step 4) being treated as equally important as the initial design, not a routine afterthought."
+            },
+            {
+                "failureMode": "A misspelling or legibility issue that generative AI would have introduced accidentally, ironically reintroduced through human error during manual design",
+                "mitigation": "mitigated by treating spelling/legibility verification (step 5) as a non-negotiable, always-performed check regardless of how routine or low-risk a given text element seems."
+            },
+            {
+                "failureMode": "Title sequences or end crawls proceeding without genuine Showrunner sign-off, given how identity-defining these specific elements are relative to routine in-world text",
+                "mitigation": "mitigated by step 6 explicitly distinguishing these high-visibility deliverables as requiring a dedicated creative review, separate from this Pod's normal internal-only review for routine elements."
+            }
+        ],
+        "idleBlockedBehavior": "For scene-specific in-world elements, this Pod blocks on receiving the relevant Polish-cleaned plate before compositing can begin. For standalone deliverables like the main title sequence or end crawl, this Pod can work largely independently of any single scene's production timeline, using only Foundation's locked style embeddings and the Showrunner's aesthetic intent -- these deliverables are not tied to a specific scene's completion the way in-world text integration is."
+    },
+    "humanRolesAndLabor": {
+        "headcountSummary": "2 Human Specialists (Design Vector vs Integration Vector)",
+        "roles": [
+            {
+                "roleCode": "ROLE A",
+                "title": "Motion Graphics Designer",
+                "tag": "DESIGN VECTOR",
+                "accountableType": "TYPOGRAPHIC & MOTION GRAPHICS CREATIVE CHOICES",
+                "description": "The design vector. Owns typographic and motion-graphics creative choices -- font, animation, visual harmony with the show's established aesthetic.",
+                "signOffAuthority": "Holds sign-off authority on whether typographic and motion-graphics elements are ready for delivery to Assembly; conducts executive review with Showrunner.",
+                "responsibilities": [
+                    "Designs typography, layouts, motion graphics, and logo animations in traditional suites",
+                    "Ensures visual harmony with Foundation locked style embeddings and palette",
+                    "Executes character-by-character spelling, proofing, and legibility reviews",
+                    "Presents title sequences and end crawls to the Showrunner for creative sign-off"
+                ]
+            },
+            {
+                "roleCode": "ROLE B",
+                "title": "Compositor",
+                "tag": "INTEGRATION VECTOR",
+                "accountableType": "TRACKING, LIGHTING/PERSPECTIVE MATCH & TECHNICAL INTEGRATION",
+                "description": "The integration vector. Owns the technical work of tracking and compositing a designed element cleanly onto an existing plate.",
+                "signOffAuthority": "Owns technical integration onto the underlying plates but does not have authority to approve final design choices independently.",
+                "responsibilities": [
+                    "Tracks camera perspective and motion across Polish-cleaned plates using Nuke/After Effects",
+                    "Matches scene lighting, shadows, surface curvature, and grain structure",
+                    "Composites typographic elements seamlessly so they read as native to the physical world",
+                    "Renders and packages master video deliverables for shared registry publication"
+                ]
+            }
+        ],
+        "whySplitRatherThanCombined": "designing a typographic treatment and technically compositing it onto a moving, generatively-rendered plate (matching perspective, lighting, and camera movement) are different skills -- a designer without compositing technique risks an element that looks pasted-on rather than integrated, and a compositor without design judgment risks technically clean integration of a typographically weak or tonally mismatched design.",
+        "primaryAiComputeTooling": "Traditional, non-generative compositing tools (After Effects, Nuke, or equivalent) for vector-based typography, logo animation, and motion graphics -- deliberately not using generative AI models for this Pod's core deliverables."
+    },
+    "designPrimitives": {
+        "intent": "The intent this Pod receives varies by deliverable type: for the main title sequence, something like \"establish the show's identity in the first ten seconds -- biopunk-noir, unsettling, memorable\"; for routine in-world text, something narrower like \"this sign needs to be legible and consistent with the location's established visual language.\" Note neither specifies exact font choice, animation technique, or compositing approach -- this Pod is free to determine its own execution as long as the resulting element serves its stated purpose and integrates cleanly.",
+        "valuesAsBoundaryConditions": [
+            {
+                "label": "Traditional tools over generative shortcuts, always",
+                "text": "this Pod does not use generative AI to render text, even where a generative approach might seem faster for a simple case -- this is the Pod's core defining boundary (Section 7), not a case-by-case judgment call."
+            },
+            {
+                "label": "Legibility and correctness over stylistic ambition",
+                "text": "an on-screen text element that's visually striking but hard to read, or that contains any spelling error, fails this Pod's purpose regardless of its aesthetic merit -- text has to actually communicate, which is a harder requirement than most of this Pod's other visual choices."
+            },
+            {
+                "label": "Native integration over visible overlay",
+                "text": "a composited element should read as though it belongs in the shot (correct perspective, lighting, tracking), not as an obviously pasted-on graphic -- this value drives the Compositor's dedicated technical role (Section 2, step 4) rather than treating integration as a trivial final step."
+            }
+        ],
+        "backBrief": {
+            "internalBackBrief": "a rough compositing test -- checking that a designed element tracks correctly onto a sample of the target plate -- before committing to full, polished integration across the element's full duration; a cheap-preview-before-full-commitment pattern applied to compositing technique rather than creative content.",
+            "podToShowrunnerBackBrief": "these specific, highly visible deliverables get a dedicated creative review with the Showrunner (Section 2, step 6) before final publication -- routine in-world text elements do not require this level of review, since their creative stakes are much lower.",
+            "weakerSignalRiskMitigation": "this Pod's work is almost entirely outside the AI-artifact-only back-brief risk described elsewhere in this framework, precisely because it deliberately avoids generative AI for its core output (Section 3.2) -- there is no unstable AI interpretation to guard against here, since a human is directly designing and compositing every element. The residual risk is closer to Mastering & QC's and Metadata's objective-verification risk (did the spelling check actually catch every error, did the tracking actually hold across the full duration) than to any generative-interpretation risk."
+        },
+        "globalReadLocalWrite": {
+            "privateWorkingState": "in-progress designs, rejected compositing attempts, and draft typographic treatments are visible only within the Pod while iteration is happening.",
+            "finalizedWrite": "once reviewed (internally, or by the Showrunner for title sequences/end crawls), the Pod writes the finished element once, immutably, to the shared registry -- either as a standalone asset or as a composited-in element within a specific scene's plate.",
+            "readAccess": "Assembly reads finished elements for integration into the episode cut.",
+            "noDownstreamMutation": "confirmed -- Assembly may not re-edit or re-composite a delivered typographic element directly; any issue is submitted as a formal request back to this Pod."
+        },
+        "strictContracts": {
+            "formalInputContract": "Foundation's locked style embeddings, Polish-cleaned plates (for scene-specific in-world elements), and the specific typographic/motion-graphics requirement (from Narrative's script for content, or the Showrunner directly for title sequences).",
+            "formalOutputContract": "a finished, integrated typographic or motion-graphics element, delivered in the format Assembly requires -- either as a standalone asset or composited into a specific scene's plate.",
+            "contractChangeProcess": "if this Pod's delivery format needs to change (e.g., a new layer-separation requirement from Assembly for more flexible integration), the change is coordinated directly with Assembly and announced via Infrastructure's event system."
+        },
+        "eventDrivenTriggers": {
+            "triggerToBeginWork": "for in-world elements, receipt of a Polish-cleaned plate requiring text/graphics integration; for standalone deliverables (titles, end crawls), receipt of the Showrunner's aesthetic intent, independent of any specific scene's production timeline.",
+            "triggerOutputCausesDownstream": "publishing a finished element fires an automated notification (via Infrastructure) to Assembly that the element is ready for integration."
+        },
+        "blackBoxAutonomy": "While designing and compositing, this Pod is not required to expose in-progress design drafts, rejected typographic treatments, or intermediate compositing attempts to any other Pod. The only checkpoints visible outside the Pod are the Showrunner review (for title sequences/end crawls specifically) and the final published element."
+    },
+    "relationshipsAndContracts": {
+        "upstreamDependencies": [
+            {
+                "upstreamPod": "POD-07 Foundation Pod",
+                "supplies": "Locked style embeddings, for visual/typographic language consistency",
+                "schemaVersion": "v1.0",
+                "failureImpact": "Soft block -- this Pod can proceed with generic typographic choices, but risks producing elements that don't harmonize with the show's established visual identity"
+            },
+            {
+                "upstreamPod": "POD-13 Polish Pod",
+                "supplies": "Polish-cleaned plates (for scene-specific in-world elements only)",
+                "schemaVersion": "v1.0",
+                "failureImpact": "Full block on that specific in-world element -- cannot composite text onto a plate that isn't yet clean; standalone deliverables (titles, end crawls) are unaffected"
+            },
+            {
+                "upstreamPod": "POD-08 Narrative Pod",
+                "supplies": "Specific in-world text content requirements (what a sign should say, what UI text should read)",
+                "schemaVersion": "v1.0",
+                "failureImpact": "Full block on that specific text element -- cannot design or composite text without knowing what it needs to say"
+            }
+        ],
+        "downstreamDependents": [
+            {
+                "downstreamPod": "POD-10 Assembly Pod",
+                "consumes": "Finished typographic/motion-graphics elements -- standalone (titles, end crawls) and composited-in (scene elements)",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Integrates these elements into the final cut at the appropriate points; may not re-edit or re-design them directly"
+            }
+        ],
+        "parallelRelationships": "This Pod coordinates informally with Localization & Accessibility (POD-17) on the rare occasion an in-world text element needs multiple baked-in language versions rather than a separate overlay (Section 1) -- this is occasional, task-specific coordination rather than a standing dependency, since the large majority of this Pod's work involves original-language elements that Localization handles separately via its own dubbing-card overlay process.",
+        "macroNodeStructurePosition": "This Pod sits within Generative Core despite being deliberately non-generative -- its placement reflects that it works with the same raw material (Scene Pod plates) and serves the same immediate purpose (producing finished, polished frames) as Scene Pods and Polish, even though its specific tooling approach is the opposite of generative. This is analogous to Polish's placement: both Pods exist within Generative Core specifically to compensate for something generative AI does badly, without themselves being generative processes.",
+        "inputsReceived": [
+            {
+                "input": "Locked style embeddings",
+                "sourcePod": "Foundation Pod (POD-07)",
+                "format": "Style guide / embeddings",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required (soft -- see 4.1)"
+            },
+            {
+                "input": "Polish-cleaned plates",
+                "sourcePod": "Polish Pod (POD-13)",
+                "format": "Video files",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required (for in-world elements only)"
+            },
+            {
+                "input": "In-world text content requirements",
+                "sourcePod": "Narrative Pod (POD-08)",
+                "format": "Text specification",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required (for in-world elements only)"
+            }
+        ],
+        "outputsProduced": [
+            {
+                "output": "Main title sequence, end crawl",
+                "destination": "Assembly Pod (POD-10)",
+                "format": "Standalone video asset",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            },
+            {
+                "output": "In-world text/UI elements, composited",
+                "destination": "Assembly Pod (POD-10)",
+                "format": "Composited video files (integrated into scene plates)",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            }
+        ]
+    },
+    "riskAndMitigation": {
+        "singleBiggestFailureMode": "a composited element passes the internal legibility/spelling check in a static or slow-moving frame, but reveals tracking drift, flicker, or a legibility problem only once seen at full playback speed across the entire duration it appears -- a defect that a frame-by-frame or paused review might miss but that becomes obvious the moment the audience actually watches the finished sequence.",
+        "weakerSignalRiskThreat": "because this Pod deliberately avoids generative AI, it's largely insulated from the framework's core AI-artifact-only back-brief risk -- but it has its own narrower analog: a compositing test reviewed on a short sample or at reduced playback speed might not reveal a problem that only manifests at full speed across the full duration.",
+        "mitigationUsed": "the internal review (Section 2, step 5) explicitly checks temporal stability \"across the full duration the element appears,\" not just a representative sample -- a direct, deliberate design choice to close this specific gap.",
+        "costOfUndetectedError": "low to moderate and highly visible rather than hidden -- unlike most other Pods' failure modes, a broken or misspelled on-screen text element is immediately, obviously wrong to any viewer the moment it airs, making this one of the few failure modes in the entire framework that a human audience would catch instantly rather than one requiring specialized review to notice. This makes the failure mode embarrassing and reputationally costly despite being technically minor to fix.",
+        "escalationPath": "if Assembly discovers a typographic or motion-graphics element doesn't work once integrated into the full cut (a timing mismatch, an unexpected clash with a transition), this is escalated back to this Pod directly for revision -- a routine, low-stakes escalation for most elements, though a problem discovered in the main title sequence or end crawl specifically would be escalated to the Showrunner as well, given those deliverables' higher creative visibility (Section 2, step 6)."
+    },
+    "boundaryLimits": {
+        "sectionTitle": "SECTION 7: BOUNDARY CONDITIONS AND SCOPE LIMITS",
+        "rules": [
+            "This Pod is explicitly and permanently forbidden from using generative AI models to render its core typographic deliverables -- this is the Pod's foundational reason for existing (Section 1), not a preference that could reasonably be revisited as generative text-rendering technology improves, without first re-examining whether this Pod's separate existence is still justified.",
+            "This Pod may not publish a title sequence or end crawl without the Showrunner's creative sign-off (Section 2, step 6) -- these specific deliverables do not fall under this Pod's normal internal-review-only process.",
+            "This Pod does not have authority to decide what in-world text should say -- that content originates from Narrative's script; this Pod executes the visual design and integration of already-determined content.",
+            "Default resource allocation: this Pod's compute needs are minimal (traditional compositing, not generative rendering) -- its primary constraint is design/compositing time, not GPU allocation, and it does not compete with Scene Pods for the same compute resources Infrastructure schedules."
+        ]
+    },
+    "successCriteria": {
+        "assemblySuccessRule": "Assembly knows this Pod succeeded when every delivered element integrates cleanly, is legible and correctly spelled, and holds up at full playback speed across its entire duration without requiring rework.",
+        "returnedShotRule": "A returned element (from Assembly, or from the Showrunner for title sequences/end crawls) includes specific feedback; this Pod revises and resubmits.",
+        "contractSuccess": "the element is delivered in the correct format, correctly integrated or ready for integration, on schedule.",
+        "intentSuccess": "the element actually reads as legible, correctly spelled, and tonally consistent with the show's identity at full playback speed -- not just in a paused or sampled review.",
+        "concreteDivergenceCase": "an element could be contract-compliant (delivered on time, in the correct format, passing a quick internal glance) while still failing intent if it wasn't actually checked at full playback speed across its complete duration and a tracking or legibility issue only shows up there -- exactly the risk in Section 6, and why the internal review step is explicitly scoped to full-duration, full-speed verification rather than a quick static check."
+    },
+    "notesAndGovernance": {
+        "openQuestionsAndNotes": [
+            "Per the cross-Pod escalation standard (cross_pod_escalation_threshold_standard.md), this Pod's default iteration threshold isn't separately defined here -- if a specific element requires repeated revision for the same underlying integration issue, the standard's default three-cycle rule applies.",
+            "The coordination with Localization for multi-language baked-in in-world text (Section 4.3) is currently informal and occasional -- worth monitoring whether this becomes more frequent than assumed here (e.g., if a season features significant amounts of in-world text needing native-language versions rather than overlay treatment), in which case it may deserve a more formal relationship rather than ad hoc coordination.",
+            "This Pod's internal workflow draws on solid, specific source material (its deliberately non-generative nature, the specific rationale about AI's unreliability with text and vector graphics, its role producing title sequences/end crawls/in-world UI) -- comparable in grounding to Foundation, Audio, and Polish, though the specific headcount split and full-playback-speed review discipline in Section 6 are reasoned elaborations rather than verbatim source detail."
+        ],
+        "versionHistoryTable": [
+            {
+                "specVersion": "v1.0",
+                "date": "2026-09-02",
+                "changedBy": "(initial spec author)",
+                "summary": "Initial spec",
+                "contractImpact": "N"
+            }
+        ],
+        "deprecationPolicy": "a delivered typographic/motion-graphics element is never deleted, only superseded by a new version if revised -- prior versions remain available since Assembly may need to trace back to exactly what it originally integrated.",
+        "ownerOfThisRecord": "Data Ops & Model Lifecycle Pod (POD-06) is responsible for keeping this version history current, consistent with its role as the cross-Pod custodian of versioning across the production."
+    }
+}

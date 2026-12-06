@@ -1,0 +1,108 @@
+@import 'tailwindcss';
+
+@theme {
+    --font-display: 'Epilogue', sans-serif;
+    --font-serif: 'Newsreader', Georgia, serif;
+    --font-sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    --color-paper: #fcf9f2;
+    --color-paper-low: #f6f3ec;
+    --color-paper-high: #ebe8e1;
+    --color-paper-highest: #e0ddd5;
+    --color-archive-black: #000000;
+    --color-archive-crimson: #ba1a1a;
+    --color-archive-amber: #b45309;
+    --color-archive-emerald: #15803d;
+}
+
+:root {
+    --bg-surface: #fcf9f2;
+    --bg-container-low: #f6f3ec;
+    --bg-container-high: #ebe8e1;
+    --bg-container-highest: #e0ddd5;
+}
+
+/* Strict Design System Enforcement: No border radius */
+* {
+    border-radius: 0px !important;
+}
+
+body {
+    background-color: #fcf9f2;
+    color: #000000;
+    font-family: 'Space Grotesk', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Monospace telemetry */
+.font-mono-tight {
+    font-family: 'JetBrains Mono', monospace;
+    letter-spacing: -0.02em;
+}
+
+.font-serif-reading {
+    font-family: 'Newsreader', Georgia, serif;
+    font-feature-settings:
+        'liga' 1,
+        'kern' 1;
+}
+
+.font-display-terminal {
+    font-family: 'Epilogue', sans-serif;
+}
+
+/* Micro-scanline grid background for vintage terminal paper feel */
+.bg-archive-grid {
+    background-color: #fcf9f2;
+    background-image:
+        linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+.bg-dot-matrix {
+    background-image: radial-gradient(#000000 0.75px, transparent 0.75px);
+    background-size: 12px 12px;
+}
+
+/* Custom crisp technical scrollbars */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f6f3ec;
+    border-left: 1px solid #000000;
+}
+::-webkit-scrollbar-thumb {
+    background: #000000;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #333333;
+}
+
+/* Inset press effect */
+.btn-archive:active {
+    box-shadow: inset 2px 2px 0px #000000;
+    transform: translate(1px, 1px);
+}
+
+/* Hard offset shadow */
+.shadow-hard-4 {
+    box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 0.15);
+}
+
+.shadow-hard-black {
+    box-shadow: 4px 4px 0px 0px #000000;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    body {
+        background: #ffffff !important;
+    }
+}

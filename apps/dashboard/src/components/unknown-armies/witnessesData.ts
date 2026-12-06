@@ -1,0 +1,57 @@
+import type { WitnessStatement } from './types'
+
+export const WITNESSES: WitnessStatement[] = [
+    {
+        name: 'RUTH PECHVOGEL',
+        role: 'DIVE INSTRUCTOR',
+        text: [
+            "Underwater caving isn't for everyone. It's physically very demanding, it's often uncomfortable and the payoff is--well, most people wouldn't see any payoff at all. I mean, you swim through all these tight, constricting caverns and there's not even anything to see. Most of the time, the water's so murky that even a powerful flashlight is useless. All it does is light up the haze and sediment. And it's dangerous. It's easy to get lost. You can run out of air trying to find your way back. If that happens, you're stuck there until some other cave diver stumbles across your corpse.",
+            "But I like it. Maybe I'm perverse. Maybe I like it because it's so different and dangerous. I don't know.",
+            "There's a large submerged cave system not far from here, a place called Shady Grove Lake. I've been working my way around in there for ... gosh, two years now. I know this is going to sound crazy, but three months ago I was down there and I found something.",
+            "I'd been going through a series of small chambers, some kind of skinny vertical cracks in the granite, and then I found this chimney. It was really smooth, almost like a lava flow, though that really can't be in this area. I swam up it, and it kept going up, and then I reached up and realized I was clawing air. I'd gone above the water table, but I was still underground, still in the dark.",
+            "I had a lamp with me, but I'd left it off until then. I turned it on and saw the church.",
+            "There's really no better word for it. The room itself was a perfect sphere, like an air bubble trapped in the stone, though I have to think it was dug and worked. I mean, it wouldn't be natural. It doesn't make geological sense. And up above my head, on the ceiling of the cave, was a chapel. There were stone pews. I guess they were carved out of the rock when the cave was, because they were stuck on the ceiling and going along the walls. There was, like, a stone communion rail between the pews and the altar. The altar was also stone, and behind it was a statue. A beautiful statue.",
+            "Everything there looked old, but the natives in this region were Ojibway and that statue ... it wasn't Ojibway. It was Egyptian. Maybe Isis, I guess. It was carved out of the ceiling of a cave you could only reach with an airless, forty-five minute swim through total darkness.",
+            "I tried to climb up there, but no way. I couldn't even reach the bottom pew. I took my respirator off and the air was pretty stale. So if there was a dry way in, it had been sealed off for a long time. I didn't have a lot of air left, so I had to leave. I mean, I had to, but I swore to myself that I'd come back and bring a camera.",
+            "I've been looking for that chamber for three months now. No one believes me when I tell them. People make jokes about nitrogen bubbles getting in my brain, about hallucinations from being in the dark. But I know. I know what I saw.",
+            "I'm going to find it again if it's the last thing I do.",
+        ],
+    },
+    {
+        name: 'AGNES VEUVE',
+        role: 'RETIRED FARMER',
+        text: [
+            "Well, back then there wasn't no such thing as a battered women shelter. Not out in Caesar county, anyhow. There was just Mama Flo, a big ol' woman with her children runnin' 'round her house like ants on a hill. She didn't have no husband, Widow Flo, but she had some money set by and her oldest three sons looked after her and her oldest three daughters tended to the rest. And if a child run away, most times you could find him at Flo's. And sometimes women ran 'way there too, when their man had gotten mean or drunk or just run off.",
+            "'S why I was there, me and Leo, nursing a match' pair of shiners. We'd been there one night, and I figured Cyrus had one more night of mean drinkin' in him 'fore he got sorry, and then Loretta O'Day showed up and I almost went home to take my chances with Cyrus, because Retta's husband Antoine was somethin' else. Most men, you push 'em hard enough, they push back and that's nature's way. Antoine, though, he was just born snake-poison mean, a cruel man, a devil of a man. Even the police chief was afraid of Antoine O'Day, and no one got worse from him than Retta and her two sons. Those boys couldn't have been but nine an' twelve when they drag' her to Mama Flo. Retta couldn't hardly walk, she beat so bad, and no money for the doctor. But Mama Flo, she put Retta down in a bedroom and coo on her and kiss her forehead like Retta jus a sick little girl herself. And I thought it might be okay.",
+            "Right 'bout dinnertime, Antoine come to Flo's and he's yellin' for Retta and his two boys to come out. Flo, she tell him they ain't there, but Antoine know she lyin'. He try the door, but she got it locked, but Antoine don't make no mind of it, he just kick that door on in.",
+            "He don't take one step, though, 'fore he see Flo there with her husband's old scattergun, pointin' at him like she know how to use it. And he a mean man, but Antoine's no fool. He say some threats and back off, calling Flo an old woman, an old bitch, sayin' she can't keep him from what his. Flo don't say nothin' back to him, just warn all them children to keep themselves back.",
+            "After midnight, Antoine come back. Middle of the night, all Flo's kids and Retta's sons and Leo and some others besides, all sleeping around the house like a pile of puppies, when Antoine come through a window and start yellin' for Retta.",
+            "Now, Retta was in the bedroom next door to where me an' Leo was, and I told Leo to get in the closet and not make a sound 'til me or Flo come get him. While I gettin' him hid, I hear a powerful row out in the hall, and when I peek through the door I see Flo holding a fry pan in her hand standing toe to toe with Antoine, and Antoine, he got a gun.",
+            '"Get out the way," Antoine yell at her.',
+            '"Ain\'t gonna," she say back. "You try \'n hurt them children and I\'ll kill you dead."',
+            '"My children\'s my business," he say back. He put the gun right \'tween her eyes and he start to count three.',
+            "On two, she swing that fry pan. Antoine, he see it comin' and he pull the trigger.",
+            "I'll tell you truth, he blew her brains clean out 'fore that pan hit his head. It knock him back hard and he fall. Mama Flo, though, she don't fall.",
+            "I seen her later, and that bullet killed her clean. That hole went through the front an' out the back, and her eyes was burned black with powder. But she stood while he fell, and then she swing that pan again on his head. I couldn't do nothin' but count while she hit -- one, two, three, clang went that pan, and he just screamin' for the first hit, and quiet for the next hit, and on the third one his head just open up like an egg and he dead. And as soon as he dead, Mama Flo fall on him, dead too.",
+            "I'm the only one who seen it, but it's true. It was just that way. An' if you don't believe me, tell me how he coulda got hit three times 'til his head bust open and then shoot her, huh?",
+            "'S what I thought.",
+        ],
+    },
+    {
+        name: 'REMY DOLE',
+        role: 'COLLEGE STUDENT',
+        text: [
+            'We gotta go back to Milwaukee, man.',
+            "Look, I'll tell you what happened, but you'll think I'm shittin' you. I'm not though. This is the straight-up truth, I swear it.",
+            'Remember the last time we were in Milwaukee and you ran off with Eric? Yeah, I know, he\'s a shit, you don\'t want to see him any more, but that time you did? And I was with those guys, Phil and that other guy? Well the other guy took us to this fancy martini bar. Not fancy in a bad way, but kind of hipster-ish. Not a gay bar but, you know, close enough. I guess it\'s some kind of joke on "special delivery," though Juanita didn\'t seem to get it. Said it was "basically acid," you know. And I took some and Phil took some and the other guy took some, and when it kicked in, holy fuck man, I got it. You know what I mean? I mean, I really got it.',
+            'Everything in the place looked totally different, but the same. Except for this one guy at the bar. He looked bigger, somehow. Not just kind of tall but, like, twenty feet tall, and with all this white light pouring out of him. I had to go over there. Phil and the other guy were scared, and when I looked at Juanita, she had, like, this fire in the middle of her forehead. Like, inside her forehead, but she was nothing compared to that guy at the bar. He was at the same time the most horrifying, ugly monster thing, but also beautiful. Unearthly, unbearable. Like a god. Also kind of a like a seahorse.',
+            'So I went over to him at the bar and I was so, I dunno, not just trippin\', but reverent, and I said "Whatever you are, let me be with you." And on top of the ugly and the beautiful twenty-foot seahorse god thing, I could see, like, the real him? Like, what everyone else in the bar saw? And that was like, this gorgeous guy, halfway between Dawson and Gabriel Byrne. Normally, I wouldn\'t have had a chance, but he looked at me and, in this real scratchy whiskey and cigarette voice says, "Sure. What the hell?"',
+            "We went back to that manky-ass hotel down the street. And that's where I was all night. The guy said his name was Drew, and he had these freaky piercings all through his chest, but I didn't care 'cause he was, like, everything. I mean, you ever been with anyone who was everything? Everything you dreamed of, everything you ever wanted? I'm not kidding, I came six or seven times that night. I mean, I lost track. The last time, I just lost it. I don't think I coulda remembered my own name. Then I passed out.",
+            "Next morning, I wake up in this strange bed and Drew is screaming. Only it's not Drew anymore -- or not the same Drew. The piercings are still there in his chest? Only now he's a woman! Some mousy, skinny woman with brown hair and little tits and she's maybe fifty!",
+            "At this point, I freak out and hide my head under the covers. I'm yelling, she's yelling, and, check this, she's got that same scratchy voice as Drew. And then she runs out the door and she's gone. I guess she grabbed Drew's clothes, or her clothes, and bolted.",
+            "No man, this is totally true! I'm going to Milwaukee, and I'm going to find Juanita and get more of that crazy acid, and then I'm going to find Drew and find out who he is. What he is.",
+            "Fuck the test, man. I can't get him out of my mind. I gotta know. Fuck you too, if you don't want to come.",
+            "Can I borrow your car, if you're staying here?",
+        ],
+    },
+]

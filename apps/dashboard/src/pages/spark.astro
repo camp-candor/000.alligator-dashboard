@@ -1,0 +1,43 @@
+---
+import App from '../components/index-003/App.tsx';
+import '../components/index-003/index.css';
+
+export const prerender = true;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Google AI Studio App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Tinos:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style is:global>
+      * {
+        user-select: text !important;
+        -webkit-user-select: text !important;
+      }
+    </style>
+  </head>
+  <body class="index-003">
+    <App client:load />
+    <div class="max-w-7xl mx-auto px-4 pb-16 pt-6 text-center">
+      <a
+        id="spark-to-matter-btn"
+        href="/matter"
+        class="group inline-flex items-center justify-center gap-3 w-full max-w-3xl px-8 py-6 border-4 border-[#1b1b1b] bg-[#d44a00] hover:bg-[#1b1b1b] text-white font-accent text-3xl md:text-4xl uppercase tracking-wider shadow-[6px_6px_0px_0px_rgba(27,27,27,1)] hover:shadow-[2px_2px_0px_0px_rgba(27,27,27,1)] hover:translate-x-1 hover:translate-y-1 transition-all no-underline cursor-pointer"
+      >
+        <span>ENTER MATTER PROTOCOL</span>
+        <span
+          class="group-hover:translate-x-2 transition-transform duration-200"
+          >--</span
+        >
+      </a>
+    </div>
+  </body>
+</html>

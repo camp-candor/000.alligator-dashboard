@@ -1,0 +1,247 @@
+---
+import { DEFAULT_DOSSIER_DATABASE } from '../data/dossierSchema';
+const database = DEFAULT_DOSSIER_DATABASE;
+---
+
+<section
+  id="db-schema-console"
+  class="border-2 border-black bg-[#fcf9f2] text-black font-mono shadow-hard-2 mb-6"
+>
+  {/* Top Bar */}
+  <div class="p-4 sm:p-5 border-b-2 border-black">
+    <div
+      class="flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+    >
+      <div class="flex items-start sm:items-center space-x-3">
+        <div
+          class="bg-stone-900 text-white p-2.5 rounded-lg border border-black flex-shrink-0 shadow-sm"
+        >
+          <i data-lucide="database" class="w-5 h-5 text-white"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 mb-0.5">
+            <span
+              class="text-[11px] font-black tracking-wider text-[#ba1a1a] uppercase"
+            >
+              CAMPAIGN SCHEMA CONSOLE
+            </span>
+            <span
+              class="bg-[#e6fcf5] text-[#099268] border border-[#099268]/30 text-[10px] px-2 py-0.5 font-bold uppercase rounded-sm flex items-center gap-1"
+            >
+              <span class="w-1.5 h-1.5 rounded-full bg-[#099268] animate-pulse"
+              ></span>
+              LIVE DB ENGINES
+            </span>
+          </div>
+          <h2
+            class="font-display font-black text-xl sm:text-2xl text-black tracking-tight leading-tight"
+          >
+            JSON DATABASE SCHEMA SETTINGS
+          </h2>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 self-start sm:self-auto">
+        {
+          confirmingReset ? (
+            <div class="flex items-center gap-1.5">
+              <button
+                type="button"
+                class="border border-[#ba1a1a] text-white bg-[#ba1a1a] px-2.5 py-1 text-xs font-mono font-bold cursor-pointer"
+              >
+                CONFIRM RESTORE DEFAULT (035)
+              </button>
+              <button
+                type="button"
+                class="border border-stone-400 text-stone-600 bg-white px-2 py-1 text-xs font-mono cursor-pointer"
+              >
+                CANCEL
+              </button>
+            </div>
+          ) : (
+            <button
+              type="button"
+              class="border border-[#ba1a1a] text-[#ba1a1a] bg-white hover:bg-[#ba1a1a] hover:text-white px-3 py-1.5 text-xs font-mono font-bold transition-colors flex items-center gap-1.5 cursor-pointer shadow-sm"
+              title="Reset database to default factory schema"
+            >
+              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5" />
+              <span>RESET DATABASE</span>
+            </button>
+          )
+        }
+      </div>
+    </div>
+  </div>
+
+  {/* Info Callout Box */}
+  <div class="p-4 sm:p-5 space-y-4">
+    <div
+      class="bg-[#fdfbf7] border border-stone-300 p-3.5 sm:p-4 text-xs space-y-1.5 shadow-sm"
+    >
+      <div
+        class="flex items-center space-x-2 text-stone-700 font-bold uppercase text-[11px]"
+      >
+        <i data-lucide="info" class="w-4 h-4 text-stone-600 flex-shrink-0"></i>
+        <span>// RPG SCHEMATICS DECK //</span>
+      </div>
+      <p
+        class="font-serif-reading text-xs sm:text-[13px] text-stone-800 leading-relaxed pl-6"
+      >
+        This panel is connected to the campaign database. Modifying strings,
+        lists, or headers below instantly synchronizes features, pages,
+        coordinates, and rules summaries on this companion. Changes are
+        persisted locally in your browser storage.
+      </p>
+    </div>
+
+    {/* Module Selector */}
+    <div class="space-y-2">
+      <div class="text-[11px] font-bold text-stone-700 tracking-wider">
+        // SELECT DB MODULE OR FULL SCHEMA:
+      </div>
+      <div class="flex flex-wrap gap-2">
+        {
+          MODULE_OPTIONS.map((opt) => {
+            const isActive = activeModule === opt.id;
+            return (
+              <button
+                key={opt.id}
+                type="button"
+                class={`px-3 py-1.5 text-xs font-mono font-bold border transition-colors cursor-pointer shadow-sm ${
+                  isActive
+                    ? 'bg-black text-[#fcf9f2] border-black'
+                    : 'bg-white text-black border-stone-400 hover:bg-stone-100'
+                }`}
+              >
+                {opt.label}
+              </button>
+            );
+          })
+        }
+      </div>
+    </div>
+
+    {/* Code Editor Box */}
+    <div class="border-2 border-black overflow-hidden shadow-hard-2">
+      {/* Header Bar */}
+      <div
+        class="bg-black text-[#fcf9f2] px-3.5 py-2 flex items-center justify-between text-xs font-mono font-bold border-b border-stone-800"
+      >
+        <div class="flex items-center space-x-2 text-stone-200">
+          <span class="text-[#00ff66]">&lt;&gt;</span>
+          <span>{activeOption.filename}</span>
+        </div>
+        <div class="flex items-center space-x-2 text-stone-400 text-[11px]">
+          <span
+            class="inline-block w-2 h-2 rounded-full bg-[#00ff66] animate-pulse"
+          ></span>
+          <span>EDITS APPLY LIVE</span>
+        </div>
+      </div>
+
+      {/* Textarea */}
+      <div class="relative bg-[#0c1017]">
+        <textarea
+          value={rawJsonText}
+          spellCheck={false}
+          class="w-full h-80 sm:h-96 p-4 font-mono text-xs text-[#00ff66] bg-[#0c1017] border-0 focus:outline-none focus:ring-0 resize-y leading-relaxed selection:bg-[#00ff66] selection:text-black"
+          placeholder="// Enter valid JSON here..."></textarea>
+      </div>
+    </div>
+
+    {/* Syntax Status Bar */}
+    {
+      parseError ? (
+        <div class="bg-[#fff5f5] border border-[#ff6b6b] text-[#c92a2a] p-3 text-xs font-mono font-bold flex items-start sm:items-center gap-2 shadow-sm">
+          <i
+            data-lucide="alert-circle"
+            class="w-4 h-4 text-[#fa5252] flex-shrink-0 mt-0.5 sm:mt-0"
+          />
+          <div>
+            <span>SYNTAX ERROR: </span>
+            <span class="font-normal font-sans text-stone-800">
+              {parseError}
+            </span>
+            <span class="ml-1 text-[11px] text-stone-500 font-normal">
+              (Live updates paused until valid JSON syntax is entered)
+            </span>
+          </div>
+        </div>
+      ) : (
+        <div class="bg-[#e6fcf5] border border-[#20c997] text-[#087f5b] p-3 text-xs font-mono font-bold flex flex-col sm:flex-row sm:items-center justify-between gap-1 shadow-sm">
+          <div class="flex items-center gap-2">
+            <i
+              data-lucide="check"
+              Circle2
+              class="w-4 h-4 text-[#099268] flex-shrink-0"
+            />
+            <span>SYNTAX IS VALID: Schema parsing active. Safe to sync.</span>
+          </div>
+          <div class="text-[11px] text-[#099268] font-normal">
+            {saveFeedback || 'Live state synchronized in real time'}
+          </div>
+        </div>
+      )
+    }
+
+    {/* Bottom Actions */}
+    <div
+      class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-1"
+    >
+      <div class="text-[11px] text-stone-500 font-serif-reading italic">
+        Tip: Changes made to the JSON above reflect immediately in all sections
+        below.
+      </div>
+
+      <div class="flex items-center gap-2 self-end sm:self-auto">
+        <button
+          type="button"
+          class="border border-black bg-white hover:bg-stone-100 text-black px-4 py-2 text-xs font-mono font-bold transition-colors flex items-center gap-1.5 cursor-pointer shadow-sm"
+          title="Copy current JSON content to clipboard"
+        >
+          {
+            copied ? (
+              <i data-lucide="check" class="w-4 h-4 text-emerald-600" />
+            ) : (
+              <i data-lucide="copy" class="w-4 h-4" />
+            )
+          }
+          <span>{copied ? 'COPIED TO CLIPBOARD' : 'COPY JSON'}</span>
+        </button>
+
+        <button
+          type="button"
+          class="border border-black bg-black hover:bg-stone-800 text-[#fcf9f2] px-4 py-2 text-xs font-mono font-bold transition-colors flex items-center gap-1.5 cursor-pointer shadow-sm"
+          title="Persist changes to local database storage"
+        >
+          <i data-lucide="save" class="w-4 h-4"></i>
+          <span>SAVE & SYNC DATABASE</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import {
+    createIcons,
+    Copy,
+    Check,
+    Info,
+    AlertCircle,
+    RotateCcw,
+    Database,
+    Save,
+  } from 'lucide';
+  createIcons({
+    icons: {
+      Copy,
+      Check,
+      Info,
+      AlertCircle,
+      RotateCcw,
+      Database,
+      Save,
+    },
+  });
+</script>

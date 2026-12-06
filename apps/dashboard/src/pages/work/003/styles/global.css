@@ -1,0 +1,707 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@500;700&family=Tinos:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700;800&display=swap');
+
+@plugin "@tailwindcss/typography";
+
+@theme {
+    --color-obsidian: #050505;
+    --color-bone: #f9f6ee;
+    --color-brass: #d4af37;
+    --color-blood: #8b0000;
+    --color-charcoal: #111111;
+    --color-crimson-dark: #2a0808;
+
+    --spacing-margin-page: 2.5rem;
+    --spacing-gutter: 2rem;
+    --spacing-stack-sm: 0.75rem;
+    --spacing-stack-md: 1.5rem;
+    --spacing-stack-lg: 3rem;
+    --spacing-stack-xl: 5rem;
+
+    --font-anton: 'Anton', sans-serif;
+    --font-tinos: 'Tinos', serif;
+    --font-jetbrains: 'JetBrains Mono', monospace;
+
+    --color-surface-dim: #dcd9d9;
+    --color-surface-lowest: #ffffff;
+    --color-surface-container: #f0eded;
+    --color-ink: #000000;
+    --color-ink-dim: #1b1c1c;
+    --color-ink-light: #5e5e5e;
+
+    --font-ps-display: 'Archivo Narrow', sans-serif;
+    --font-ps-serif: 'Source Serif 4', serif;
+    --font-ps-mono: 'JetBrains Mono', monospace;
+
+    --color-dark-orange: #d97706;
+    --color-ink-wash: #333333;
+    --color-parchment: #e6e2d8;
+    --color-parchment-deep: #e6e2d8;
+
+    --spacing-margin-page: 2rem;
+    --spacing-gutter: 1.5rem;
+    --spacing-stack-sm: 0.5rem;
+    --spacing-stack-lg: 2rem;
+    --spacing-stack-md: 1rem;
+
+    --color-primary: #000000;
+    --color-paper: #f4f0e6;
+    --color-background-light: #f4f0e6;
+    --color-background-dark: #191919;
+
+    /* Dashboard Design Tokens */
+    --color-on-secondary-container: #1b1b1b;
+    --color-primary-fixed-dim: #474747;
+    --color-on-primary-container: #ffffff;
+    --color-on-primary-fixed: #ffffff;
+    --color-surface: #fcf9f2;
+    --color-secondary: #5e5e5e;
+    --color-surface-tint: #5e5e5e;
+    --color-surface-bright: #fcf9f2;
+    --color-secondary-fixed: #c6c6c6;
+    --color-on-surface: #1c1c18;
+    --color-on-background: #1c1c18;
+    --color-surface-dim: #dcdad3;
+    --color-on-secondary-fixed: #1b1b1b;
+    --color-inverse-on-surface: #f3f0e9;
+    --color-on-tertiary: #e5e2e1;
+    --color-primary-fixed: #5e5e5e;
+    --color-surface-container-high: #ebe8e1;
+    --color-tertiary-container: #757474;
+    --color-on-primary-fixed-variant: #e2e2e2;
+    --color-on-error: #ffffff;
+    --color-inverse-surface: #31312c;
+    --color-on-tertiary-container: #ffffff;
+    --color-on-secondary: #ffffff;
+    --color-inverse-primary: #c6c6c6;
+    --color-tertiary-fixed: #5f5e5e;
+    --color-on-tertiary-fixed-variant: #e5e2e1;
+    --color-secondary-fixed-dim: #ababab;
+    --color-outline-variant: #c6c6c6;
+    --color-tertiary: #3c3b3b;
+    --color-tertiary-fixed-dim: #474746;
+    --color-on-tertiary-fixed: #ffffff;
+    --color-surface-variant: #e5e2db;
+    --color-primary-container: #3b3b3b;
+    --color-on-surface-variant: #474747;
+    --color-error-container: #ffdad6;
+    --color-surface-container-low: #f6f3ec;
+    --color-secondary-container: #d4d4d4;
+    --color-on-secondary-fixed-variant: #3b3b3b;
+    --color-surface-container-highest: #e5e2db;
+    --color-surface-container-lowest: #ffffff;
+    --color-on-primary: #e2e2e2;
+    --color-surface-container: #f1eee7;
+    --color-on-error-container: #410002;
+    --color-background: #fcf9f2;
+    --color-error: #ba1a1a;
+    --color-outline: #777777;
+
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-serif: 'EB Garamond', serif;
+    --font-mono: 'Courier Prime', monospace;
+
+    --font-headline: 'Epilogue', sans-serif;
+    --font-body: 'Newsreader', serif;
+    --font-label: 'Space Grotesk', sans-serif;
+
+    /* Cimmerian Sheet specific fonts */
+    --font-sans: 'Archivo Narrow', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Source Serif 4', ui-serif, Georgia, Cambria, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --radius-DEFAULT: 0px;
+    --radius-lg: 0px;
+    --radius-xl: 0px;
+    --radius-full: 9999px;
+}
+
+@layer utilities {
+    .font-headline-lg {
+        font-family: 'Jost', sans-serif;
+        font-weight: 500;
+    }
+    .text-headline-lg {
+        font-size: 48px;
+        line-height: 52px;
+        letter-spacing: 0.02em;
+    }
+
+    .font-headline-md {
+        font-family: 'Jost', sans-serif;
+        font-weight: 500;
+    }
+    .text-headline-md {
+        font-size: 24px;
+        line-height: 32px;
+        letter-spacing: 0.04em;
+    }
+
+    .font-headline-xl {
+        font-family: 'Jost', sans-serif;
+        font-weight: 500;
+    }
+    .text-headline-xl {
+        font-size: 84px;
+        line-height: 90px;
+        letter-spacing: 0.02em;
+    }
+
+    .font-body-md {
+        font-family: 'Tinos', serif;
+        font-weight: 400;
+    }
+    .text-body-md {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .font-body-lg {
+        font-family: 'Tinos', serif;
+        font-weight: 400;
+    }
+    .text-body-lg {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    .font-body-italic {
+        font-family: 'Tinos', serif;
+        font-weight: 400;
+        font-style: italic;
+    }
+    .text-body-italic {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .font-label-md {
+        font-family: 'JetBrains Mono', monospace;
+        font-weight: 500;
+    }
+    .text-label-md {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .font-label-sm {
+        font-family: 'JetBrains Mono', monospace;
+        font-weight: 700;
+    }
+    .text-label-sm {
+        font-size: 12px;
+        line-height: 16px;
+        letter-spacing: 0.1em;
+    }
+
+    .brutalist-shadow {
+        box-shadow: 4px 4px 0px 0px #000000;
+    }
+    .brutalist-shadow-lg {
+        box-shadow: 8px 8px 0px 0px #000000;
+    }
+
+    .screen-font-headline-xl {
+        font-family: var(--font-plex);
+        font-size: 48px;
+        line-height: 56px;
+        letter-spacing: -0.02em;
+        font-weight: 700;
+    }
+    .screen-font-headline-lg {
+        font-family: var(--font-plex);
+        font-size: 32px;
+        line-height: 40px;
+        letter-spacing: -0.01em;
+        font-weight: 600;
+    }
+    .screen-font-headline-md {
+        font-family: var(--font-plex);
+        font-size: 24px;
+        line-height: 32px;
+        font-weight: 700;
+    }
+    .screen-font-headline-sm {
+        font-family: var(--font-plex);
+        font-size: 20px;
+        line-height: 28px;
+        font-weight: 700;
+    }
+    .screen-font-body-md {
+        font-family: var(--font-plex);
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 400;
+    }
+    .screen-font-label-md {
+        font-family: var(--font-mono);
+        font-size: 14px;
+        line-height: 18px;
+        letter-spacing: 0.05em;
+        font-weight: 600;
+    }
+    .screen-font-label-sm {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        line-height: 16px;
+        letter-spacing: 0.05em;
+        font-weight: 500;
+    }
+    .screen-font-code-md {
+        font-family: var(--font-mono);
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: 400;
+    }
+}
+
+@utility brutalist-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+@utility airbrush-title {
+    text-shadow:
+        0 0 10px rgba(0, 0, 0, 0.5),
+        4px 4px 0px #000;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+}
+
+@utility stipple-effect {
+    filter: contrast(150%) grayscale(100%);
+}
+
+@utility quest-border {
+    border: 2px solid #000;
+    box-shadow: 4px 4px 0px #000;
+}
+
+@utility mandate-text {
+    column-count: 1;
+}
+
+@utility hide-header {
+    transform: translateY(-100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+@utility snap-container {
+    scroll-snap-type: y proximity;
+}
+
+@utility snap-section {
+    scroll-snap-align: start;
+}
+
+@utility character-card {
+    @apply border-2 border-primary bg-background-light mb-12 flex flex-col md:flex-row overflow-hidden;
+}
+
+@utility select-button {
+    @apply w-full py-6 bg-primary text-background-light font-display font-black text-2xl uppercase tracking-[0.2em] hover:bg-white hover:text-primary border-t-2 border-primary transition-colors duration-200;
+}
+
+@utility illustration-container {
+    @apply w-full md:w-1/3 aspect-[4/5] border-b-2 md:border-b-0 md:border-r-2 border-primary grayscale contrast-125 bg-cover bg-center;
+}
+
+@utility justified-slab {
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+@utility rigid-table {
+    & td,
+    & th {
+        border: 1px solid var(--color-primary);
+        padding: 4px 8px;
+    }
+}
+
+@layer base {
+    .screen-theme {
+        --color-surface: #f7f9fb;
+        --color-on-surface: #191c1e;
+        --color-on-surface-variant: #45474c;
+        --color-surface-variant: #e0e3e5;
+        --color-surface-container-low: #f2f4f6;
+        --color-primary: #091426;
+        --color-secondary: #904d00;
+        --color-secondary-container: #fe932c;
+        --color-on-secondary-container: #663500;
+        --color-blood-red: #a62626;
+        --color-ink-wash: #1a1a1a;
+        --spacing-gutter: 24px;
+        --font-plex: 'IBM Plex Sans', sans-serif;
+        --font-mono: 'Space Mono', monospace;
+    }
+
+    .cimmerian-theme {
+        background-color: #fcf9f8;
+        color: #1b1c1c;
+        cursor: crosshair;
+
+        /* Custom scrollbar for retro table layout */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fcf9f8;
+            border-left: 1px solid #000;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #000;
+        }
+    }
+}
+
+/* Print layout optimizations to look like a real character sheet */
+@media print {
+    .cimmerian-theme {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+    }
+    .cimmerian-theme .no-print {
+        display: none !important;
+    }
+    .cimmerian-theme .print-full {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+}
+
+/* Dashboard Specific Styles */
+@layer base {
+    .material-symbols-outlined {
+        font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24;
+    }
+
+    .dashboard-theme {
+        background-color: #fcf9f2 !important;
+
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fcf9f2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #000000;
+        }
+
+        &::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            opacity: 0.06;
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 20 L10 10 L30 10 L40 20 L30 30 L10 30 Z' fill='none' stroke='%23000' stroke-width='1'/%3E%3C/svg%3E");
+            background-size: 40px 40px;
+        }
+    }
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.animate-marquee {
+    animation: marquee 25s linear infinite;
+}
+
+.signal-pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.3;
+    }
+}
+
+.block-shadow {
+    box-shadow: 4px 4px 0px #904d00;
+}
+
+.scanline {
+    width: 100%;
+    height: 2px;
+    background: rgba(144, 77, 0, 0.1);
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation: scan 8s linear infinite;
+    z-index: 10;
+    pointer-events: none;
+}
+
+@keyframes scan {
+    0% {
+        top: 0%;
+    }
+    100% {
+        top: 100%;
+    }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #091426;
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 2rem; /* Add some comfortable breathing room at the top when scrolling to elements */
+}
+
+@theme {
+    --color-obsidian: #050505;
+    --color-bone: #f9f6ee;
+    --color-brass: #d4af37;
+    --color-blood: #8b0000;
+    --color-charcoal: #111111;
+    --color-crimson-dark: #2a0808;
+
+    --spacing-margin-page: 2.5rem;
+    --spacing-gutter: 2rem;
+    --spacing-stack-sm: 0.75rem;
+    --spacing-stack-md: 1.5rem;
+    --spacing-stack-lg: 3rem;
+    --spacing-stack-xl: 5rem;
+
+    --color-parchment: #e6e2d8;
+    --color-parchment-deep: #e6e2d8;
+    --color-blood-red: #d10919;
+    --color-intel-orange: #d97706;
+    --color-surface: #f9f9f9;
+    --color-surface-container: #eeeeee;
+    --color-ink-wash: #333333;
+
+    --font-anton: 'Anton', sans-serif;
+    --font-tinos: 'Tinos', serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer utilities {
+    .watermark {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-45deg);
+        opacity: 0.04;
+        font-size: 10rem;
+        pointer-events: none;
+        z-index: 0;
+        white-space: nowrap;
+        user-select: none;
+    }
+
+    .stamp {
+        border: 3px solid #d10919;
+        color: #d10919;
+        padding: 0.15rem 0.4rem;
+        transform: rotate(-12deg);
+        display: inline-block;
+        font-weight: 800;
+        opacity: 0.85;
+        letter-spacing: 0.05em;
+    }
+
+    .red-ink {
+        color: #d10919;
+        font-family: 'JetBrains Mono', monospace;
+        font-style: italic;
+    }
+
+    .screenplay-text {
+        font-family: 'Courier New', Courier, monospace;
+        line-height: 1.6;
+    }
+}
+
+/* Home 000 00 Styles */
+
+@layer base {
+    .home-000-00-wrapper {
+        background-color: var(--color-obsidian);
+        color: var(--color-bone);
+    }
+    ::-webkit-scrollbar {
+        width: 6px;
+        background: var(--color-obsidian);
+    }
+    ::-webkit-scrollbar-thumb {
+        background: var(--color-blood);
+    }
+}
+
+@layer utilities {
+    .font-serif-display {
+        font-family: 'Unbounded', sans-serif;
+        font-weight: 800;
+        letter-spacing: -0.03em;
+    }
+    .font-serif-body {
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 500;
+    }
+    .font-mono-ui {
+        font-family: 'JetBrains Mono', monospace;
+        font-weight: 700;
+    }
+    .font-archive {
+        font-family: 'Unbounded', sans-serif;
+        font-weight: 900;
+        text-transform: uppercase;
+        letter-spacing: -0.02em;
+    }
+
+    .text-hero-massive {
+        font-size: clamp(3rem, 8vw, 6rem);
+        line-height: 0.9;
+        letter-spacing: -0.02em;
+    }
+    .text-h2-large {
+        font-size: clamp(2rem, 5vw, 4rem);
+        line-height: 1;
+        letter-spacing: 0.02em;
+    }
+    .text-h3-gothic {
+        font-size: 2rem;
+        line-height: 2.5rem;
+        letter-spacing: 0.05em;
+    }
+    .text-body-elegant {
+        font-size: 1.25rem;
+        line-height: 1.6;
+    }
+    .text-mono-sm {
+        font-size: 0.875rem;
+        line-height: 1.5;
+        letter-spacing: 0.05em;
+    }
+
+    /* Tactile button clack animation */
+    .btn-brass {
+        position: relative;
+        border: 1px solid var(--color-bone);
+        background: transparent;
+        color: var(--color-bone);
+        transition: all 0s;
+    }
+    .btn-brass:hover {
+        border-color: var(--color-blood);
+        color: var(--color-bone);
+    }
+    .btn-brass::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 0%;
+        height: 2px;
+        background-color: var(--color-blood);
+        transition: width 0.1s steps(4, end);
+        transform: translateY(-50%);
+    }
+    .btn-brass:hover::after {
+        width: 100%;
+    }
+
+    /* Glitch text effect on hover */
+    .hover-glitch:hover {
+        animation: glitch-anim 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) both
+            infinite;
+        color: var(--color-blood);
+    }
+}
+
+@keyframes glitch-anim {
+    0% {
+        transform: translate(0);
+    }
+    20% {
+        transform: translate(-2px, 1px);
+    }
+    40% {
+        transform: translate(-1px, -1px);
+    }
+    60% {
+        transform: translate(2px, 1px);
+    }
+    80% {
+        transform: translate(1px, -1px);
+    }
+    100% {
+        transform: translate(0);
+    }
+}
+
+/* Masks of Nyarlathotep Theme */
+body.masks-of-nyarlathotep-theme {
+    --font-sans: 'Archivo Narrow', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Source Serif 4', ui-serif, Georgia, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --color-parchment: #f5f2e9;
+    --color-ink: #000000;
+    --color-dusty-gray: #c9c6be;
+
+    background-color: #f5f2e9;
+    color: #000000;
+}
+
+body.masks-of-nyarlathotep-theme * {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+}
+
+body.masks-of-nyarlathotep-theme ::selection {
+    background-color: #000055;
+    color: #ffffff;
+}

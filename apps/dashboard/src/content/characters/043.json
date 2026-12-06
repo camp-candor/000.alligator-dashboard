@@ -1,0 +1,438 @@
+{
+    "archiveBanner": "WIREGRASS BASIN ARCHIVE // DOSSIER 043",
+    "metadata": {
+        "recordNumber": "043",
+        "code": "DOSSIER 0043-CHI",
+        "role": "THE HONKY-TONK HEAVY / COUNTY-LINE BOUNCER (THE INQUISITORIAL SENTINEL)",
+        "department": "COUNTY-LINE ROADHOUSE // THE THRESHOLD OF LITERAL INQUISITION",
+        "archive": "WIREGRASS BASIN ARCHIVE",
+        "status": "STATUS: ARMORED SENTINEL ACTIVE / INQUISITORIAL VIGILANCE OPERATIONAL",
+        "name": "BEATS CHIHARANO",
+        "title": "043: BEATS CHIHARANO",
+        "subtitle": "THE HONKY-TONK HEAVY / COUNTY-LINE BOUNCER | PHILOSOPHY: HEINRICH KRAMER (THE MALLEUS MALEFICARUM)",
+        "systemId": "WBP-043-CHIHARANO",
+        "subJurisdiction": "COUNTY-LINE ROADHOUSE // ROADHOUSE VESTIBULE & PARKING LOT",
+        "threatToBiology": "INQUISITORIAL TORTURE, BLUNT FORCE TRAUMA, BONE FRACTURING & PARANOID EXORCISM",
+        "operativeFunction": "Threshold enforcement, extraction of confessions of demonic pacts/witchcraft via blunt-force pool cue trauma, ritual perimeter salt-sealing, and paranoid defense against metaphysical contagion",
+        "apparatusAlignment": "Heinrich Kramer's Malleus Maleficarum (The Hammer of Witches), Inquisitorial Fanaticism, Demonic Contagion Theory, and Paranoid Misogyny",
+        "pathologicalDefense": "Righteous holy sentinel standing against literal demons masking catastrophic paranoid schizophrenia, deep biological terror, and untreated misogyny"
+    },
+    "portrait": {
+        "primaryImageUrl": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "fallbackImageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "subjectLabel": "SUBJECT:",
+        "subjectName": "Beats Chiharano",
+        "subjectMeta": "The Honky-Tonk Heavy / County-Line Bouncer // Wiregrass Basin",
+        "altText": "Beats Chiharano - Photographic Identification",
+        "contrast": "contrast-125",
+        "brightness": "brightness-95",
+        "paperTintOpacity": 25
+    },
+    "labels": {
+        "systemIdLabel": "COMMISSION ID:",
+        "subJurisdictionLabel": "BASE SECTOR:",
+        "operativeFunctionLabel": "OPERATIVE FUNCTION",
+        "apparatusAlignmentLabel": "APPARATUS ALIGNMENT",
+        "pathologicalDefenseLabel": "PSYCHOLOGICAL GAP"
+    },
+    "vitalsAndEnvironment": {
+        "title": "BIOMETRICS & OPERATIONAL CONDITIONS",
+        "subtitle": "The Righteous Anchor, Ponderous March, Contagion Aversion, and roadhouse threshold",
+        "telemetry": [
+            {
+                "label": "CORE POSTURE",
+                "value": "THE RIGHTEOUS ANCHOR (IMMOVABLE DEFENSIVE BASE)",
+                "subtext": "Weight centered entirely in heels with locked knees, rigid spine, and shoulders curled protectively forward shielding the chest",
+                "status": "nominal"
+            },
+            {
+                "label": "GAIT LOCOMOTION",
+                "value": "THE PONDEROUS MARCH (HOLY EXECUTIONER MOMENTUM)",
+                "subtext": "Heavy, stomping, deliberate steps; announces presence so demons hear him coming with inevitable momentum",
+                "status": "active"
+            },
+            {
+                "label": "PHYSICAL CONTACT",
+                "value": "CONTAGION AVERSION (RADIOACTIVE SKIN TREATMENT)",
+                "subtext": "Treats human skin as active radioactive waste; sharp violent flinch and desperate OCD friction scrubbing if brushed",
+                "status": "alert"
+            },
+            {
+                "label": "WEAPON & BARRIER",
+                "value": "THE ASH POOL CUE (CONSECRATED HOLY HAMMER)",
+                "subtext": "Solid ash cue wrapped tightly in black electrical tape, held diagonally across body as a physical and spiritual barricade",
+                "status": "nominal"
+            }
+        ],
+        "postureAndWalking": {
+            "title": "THE RIGHTEOUS ANCHOR & CONTAGION AVERSION",
+            "badge": "MALLEUS MALEFICARUM & ASCETIC FANATICISM",
+            "description": "Beats's physical life is defined by extreme, unrelenting, heavy, defensive rigidity, completely divorced from the casual, loose-limbed swagger of a standard bouncer. The actor must center their weight entirely in their heels and their locked knees, creating an immovable, architectural base with shoulders curled protectively forward around the chest. He holds the heavy pool cue across his body diagonally with both hands as a perpetual barricade. When he walks, he moves with heavy, stomping, deliberate steps. Crucially, he treats human skin like active radioactive waste--refusing casual contact, using his cue to push or strike, and flinching violently if brushed, frantically rubbing the spot on his clothing with desperate, OCD-level friction to scrub the sin away."
+        },
+        "environmentAppearance": {
+            "title": "THE ROADHOUSE THRESHOLD // THE BATTLEFIELD OF INQUISITION",
+            "labels": {
+                "officeEnvironmentLabel": "Roadhouse Vestibule & Neon-Soaked Parking Lot:",
+                "securityEscortLabel": "Extracted Confessions & Salted Perimeters:",
+                "bootsAndClothesLabel": "Sweat-Stained Canvas, Weightlifting Belt & Relics:",
+                "scentLabel": "Scent Profile:"
+            },
+            "officeEnvironment": "A chaotic, violent, neon-soaked roadhouse on the edge of the Wiregrass basin defined by sensory overload: thumping bass, strobe lights, cheap beer, vomit, and stale cigarette smoke; a rain-soaked gravel parking lot where confessions of witchcraft are extracted under flickering pink neon.",
+            "securityEscort": "Operates as a self-appointed solitary grand inquisitor; sprinkles coarse industrial rock salt across the threshold hourly; systematically breaks fingers and cracks ribs with his pool cue until terrified patrons scream archaic theological confessions.",
+            "bootsAndClothes": "Heavy black sleeveless canvas work-shirt stained permanently with sweat, grease, and cheap beer, worn like a hair shirt; reinforced leather weightlifting belt; heavy rusted iron cross on a thick chain buried in chest hair; bulging cargo pockets filled with coarse rock salt; shaved bald head; scarred, bare muscular arms.",
+            "scent": "Stale Pabst Blue Ribbon, oxidized copper (blood), aggressive cheap deodorant soap, fear-sweat, and the sharp burning tang of ozone and crushed rock salt--smelling like a slaughterhouse that has been aggressively sanitized with bleach."
+        }
+    },
+    "operationalMatrix": {
+        "title": "INQUISITORIAL THRESHOLD MATRIX // MALLEUS MALEFICARUM",
+        "subtitle": "Contagion diagnostics, literal exorcism protocols, and militant ascetic vigilance",
+        "headers": {
+            "capability": "CAPABILITY / TRAIT",
+            "rating": "RATING",
+            "meaning": "WHAT THIS MEANS"
+        },
+        "rows": [
+            {
+                "token": "MALLEUS_MALEFICARUM_INQUISITION",
+                "plainName": "Malleus Maleficarum & Supernatural Contagion",
+                "state": "GRAND-INQUISITOR",
+                "protocol": "Believes barroom vice and narcotics are physical, liquid demons contracted by pacts with Satan",
+                "plainProtocol": "Treats the roadhouse door as the gates of Eden, breaking bones to excise demonic possession",
+                "active": true
+            },
+            {
+                "token": "CONTAGION_AVERSION_BIOMECHANICS",
+                "plainName": "Righteous Anchor & Touch-Averse Rigidity",
+                "state": "ASCETIC-RIGID",
+                "protocol": "Anchors weight in heels and locked knees; operates taped ash cue as permanent physical and spiritual barricade",
+                "plainProtocol": "Never allows casual contact; flinches violently from human skin and scrubs contact points with obsessive friction",
+                "active": true
+            },
+            {
+                "token": "PARANOID_MISOGYNY_PROJECTION",
+                "plainName": "Paranoid Misogynist Demonization of Autonomy",
+                "state": "FANATIC-PROJECTION",
+                "protocol": "Adheres strictly to Kramer's doctrine that female independence, charisma, and sexuality are vectors of Hell",
+                "plainProtocol": "Brutalizes women displaying autonomy or tech prowess, projecting his own repressed sexual inadequacy",
+                "active": true
+            },
+            {
+                "token": "LITURGICAL_VIOLENCE_CUDGEL",
+                "plainName": "Taped Ash Pool Cue as Consecrated Cudgel",
+                "state": "HOLY-HAMMER",
+                "protocol": "Rejects modern firearms as secular cowardice in favor of intimate, bone-breaking wood and rock salt purification",
+                "plainProtocol": "Smashes fingers and ribs in the gravel parking lot until victims repeat archaic confessions of devilry",
+                "active": true
+            },
+            {
+                "token": "CATASTROPHIC_TRUTH_COLLAPSE",
+                "plainName": "Vulnerability to Ontological Pity & Demonic Deconstruction",
+                "state": "VULNERABLE-GAP",
+                "protocol": "Collapses into sobbing infant paralysis when confronted with maternal pity that deconstructs his paranoia",
+                "plainProtocol": "Drops weapon and weeps uncontrollably when an observer exposes the lonely, terrified boy swinging a stick in the dark",
+                "active": true
+            }
+        ]
+    },
+    "theoreticalArchitecture": {
+        "headerTitle": "CORE THEORETICAL ARCHITECTURE",
+        "headerBadge": "HEINRICH KRAMER // THE MALLEUS MALEFICARUM & THE INQUISITION",
+        "quadrants": {
+            "rsa": {
+                "title": "HEINRICH KRAMER // EVIL AS PHYSICAL CONTAGION",
+                "summary": "Evil is not a metaphor, nor is it a result of poverty or structural inequality. Evil is a physical, infectious contagion--a literal demonic presence contracted through deliberate, sexual, and physical pacts with Satan."
+            },
+            "interpellation": {
+                "title": "THE MALLEUS MALEFICARUM // PARANOID MISOGYNY AS THEOLOGY",
+                "summary": "Women, being deemed weaker in faith and intellect, are inherently susceptible to demonic seduction. Any woman exhibiting independence, sexuality, or unexplained power is biologically guaranteed to be a vector of hell."
+            },
+            "processWithoutSubject": {
+                "title": "THE ROADHOUSE AS EDEN'S THRESHOLD // SECULAR LAW VS LITURGY",
+                "summary": "Secular state law and paper warrants are meaningless jokes in a cosmic spiritual war. The bouncer becomes an ascetic holy executioner, extracting confessions of witchcraft through bone-shattering blunt force."
+            },
+            "structuralOverdetermination": {
+                "title": "THE TRAGIC GAP OF THE INQUISITOR // PARANOID TERROR & IMPOTENCE",
+                "summary": "His grand medieval theology is an impenetrable fortress masking severe paranoid schizophrenia, untreated misogyny, and deep sexual inadequacy--a shivering, terrified child swinging a stick in the dark."
+            }
+        },
+        "psychologicalEngine": {
+            "tagline": "THE PSYCHOLOGICAL ENGINE // THE GAP OF THE HONKY-TONK INQUISITOR",
+            "title": "RIGHTEOUS DEFENDER MASKING CATASTROPHIC SCHIZOPHRENIA & CHILDLIKE TERROR",
+            "description": "Beats believes he is a holy vessel--a righteous, objective, fearless defender of God's order standing against the darkness. The reality--the tragic, horrifying, deeply buried gap the actor must navigate--is that Beats is a profoundly sick, utterly terrified, and deeply inadequate man suffering from catastrophic paranoid schizophrenia and untreated misogyny. His grand, medieval theology is a massive, impenetrable psychological fortress constructed to protect him from his own uncontrollable, terrifying biological desires and his absolute inability to function in a complex, modern society. He beats women and addicts because he is terrified of them. The actor must play the profound, terrifying cognitive dissonance of a man who claims to be the hammer of God, but who is actually just a frightened, shivering child lashing out in the dark.",
+            "watermark": "MALLEUS"
+        }
+    },
+    "tenPhaseProtocol": {
+        "headerBarTitle": "10-PHASE ACTOR & STRUCTURAL ARCHITECTURE",
+        "headerBarSuffix": "PHASES ACTIVE",
+        "manualCode": "CRITICAL ACTOR MANUAL // DOSSIER 043",
+        "title": "Building Character 043: Beats Chiharano",
+        "subtitle": "The Honky-Tonk Heavy / County-Line Bouncer | Philosophy: Heinrich Kramer (The Malleus Maleficarum)",
+        "phasePrefix": "PHASE",
+        "defaultAlertLabel": "CRUCIBLE FOCUS // BEHAVIORAL FIELD LOG:",
+        "preamble": [
+            "To play Beats Chiharano is to undertake a terrifying, psychologically exhausting descent into the absolute limits of paranoid, militant fanaticism and structural misogyny. In contemporary dramatic performance, the \"bouncer\" is almost universally played as a cynical, hulking brute who uses violence to maintain the secular peace of a bar, driven by a paycheck or a simple love of brawling. Beats Chiharano shatters this archetype completely. He does not care about the peace of the bar. He does not care about his paycheck. He stands in the doorway of a swamp roadhouse and believes, with absolute, terrifying, psychotic sincerity, that he is the Grand Inquisitor standing at the gates of Eden, physically holding back a literal, supernatural tide of demons.",
+            "Beats is the living, breathing, sweat-drenched embodiment of Heinrich Kramer, the 15th-century Catholic clergyman and author of the infamous Malleus Maleficarum (The Hammer of Witches). Kramer's philosophy was defined by an absolute, terrifying literalism. He believed that evil was not a metaphor, nor was it a result of poverty or structural inequality. He believed that evil was a physical, infectious contagion--a literal demonic presence that human beings (specifically women) contracted by making deliberate, sexual, and physical pacts with Satan. Kramer's manual provided a rigorous, bureaucratic, and horrific legal framework for identifying, torturing, and executing these \"witches.\" Central to Kramer's worldview was a profound, terrified misogyny; he believed that women, being \"weaker\" in faith and intellect, were inherently susceptible to demonic seduction, and that any woman exhibiting independence, sexuality, or unexplained power was biologically guaranteed to be a vector of hell.",
+            "In the rotting, industrially devastated, neon-lit ecosystem of the Wiregrass basin, Beats operates as the ultimate, self-appointed spiritual filter. He guards the threshold of the county-line roadhouse. To the drunken loggers, truckers, and cartel runners, he is a terrifying mountain of scarred muscle gripping a heavily taped pool cue. But Beats is not looking for fake IDs or concealed weapons. He is looking for the \"mark of the beast.\" He checks patrons' eyes for dilated pupils, inspects their arms for track marks, and views the neon lights of the bar as the glowing embers of the inferno. When he drags a patron out into the gravel parking lot, it is never a simple beating. It is an inquisition. He breaks fingers and cracks ribs to extract confessions of witchcraft.",
+            "How do you play a man who tortures a meth-addict in a muddy parking lot and genuinely believes he is performing a holy exorcism? How do you embody a thug who operates with the ascetic, terrifying purity of a medieval inquisitor? You must locate a state of profound, exhausting, hyper-vigilant terror. Beats is not a careless sadist; he is a man drowning in a sea of invisible monsters, desperately swinging a piece of wood to stay alive. Here is the exhaustive, ten-phase architecture required to put Kramer's paranoid inquisition into the human body, extending to the absolute limits of the actor's craft."
+        ],
+        "phases": [
+            {
+                "number": "01",
+                "title": "GIVEN CIRCUMSTANCES",
+                "tag": "BASE REALITY",
+                "objective": "The first phase demands a rigorous, unsentimental cataloging of the character's physical, logistical, and neurological reality. The actor must completely discard modern, secular rationality. The actor cannot play Beats while holding onto the comforting belief that \"demons aren't real.\" To Beats, demons are as real, physical, and dangerous as a loaded shotgun.",
+                "details": [
+                    {
+                        "label": "Objective Facts",
+                        "content": "* Beats is the primary door-man at the most chaotic, violent, neon-soaked roadhouse on the edge of the Wiregrass basin. The environment is defined by sensory overload: thumping bass, strobe lights, the smell of cheap beer, vomit, and stale cigarette smoke.\n* He is physically massive, possessing the raw, blunt-force kinetic power required to physically lift a grown man off the ground and throw him through a wooden door.\n* He relies exclusively on a heavy, solid ash pool cue, wrapped tightly in layers of black electrical tape. He does not use firearms, viewing them as cowardly, modern, secular tools. The wood is his holy cudgel; it requires physical, intimate contact to purge the sin.\n* He sprinkles thick, coarse rock salt across the threshold of the bar every hour. He obsessively checks the perimeter.\n* He brutally interrogates patrons in the gravel parking lot. He demands confessions of supernatural allegiance, breaking bones systematically until the terrified, confused patron says whatever Beats wants to hear. Once they confess, he abandons them in the mud, believing the demon has been excised."
+                    },
+                    {
+                        "label": "What The Character Believes (The Internal Reality)",
+                        "content": "* Beats believes that the Wiregrass basin is ground zero for a literal, biblical apocalypse, and that the cartels, the eco-fascists, and the digital hackers are simply different factions of Satan's army.\n* He believes that narcotics (methamphetamine, synthetic fentanyl, psychedelics) are not chemical compounds; they are physical, liquid demons. A dilated pupil is proof of possession.\n* He believes, in strict adherence to Kramer, that women who display autonomy, charisma, technological prowess, or sexual independence are practicing witchcraft. He views their power as a direct, physical threat to his soul.\n* He believes his violence is an act of supreme, agonizing, holy love. By torturing the host, he makes the body uninhabitable for the demon, saving the immortal soul at the cost of the mortal flesh."
+                    },
+                    {
+                        "label": "What Others Say About Him",
+                        "content": "* Catharsis Gale (015): The proprietor of the Starlight Lounge views Beats with horrified fascination. Catharsis sells the \"Spectacle\"--the illusion of glamour and neon. When Beats drags a patron out of her bar and beats them to shatter the neon illusion, Catharsis realizes that Beats is entirely immune to her postmodern tricks because his medieval madness is infinitely stronger than her modern lighting.\n* R.C. Spurl (005): The Crusading Moralist and state trooper views Beats as a psychotic liability. Spurl wants to arrest people for illegal gambling and drug possession; Beats physically blocks Spurl, demanding he arrest a waitress for consorting with \"familiars.\" Spurl realizes Beats has collapsed the metaphor of sin into a literal, unmanageable hallucination.\n* Janky Boonaky (016): The Cybernetic Madam fears him. Janky controls men through fiber-optics and VR algorithms. But she cannot hack Beats, because a man who believes he is fighting the literal devil cannot be seduced or intimidated by a computer program."
+                    },
+                    {
+                        "label": "The Gap (The Engine of the Character)",
+                        "content": "Beats believes he is a holy vessel--a righteous, objective, fearless defender of God's order standing against the darkness. The reality--the tragic, horrifying, deeply buried gap the actor must navigate--is that Beats is a profoundly sick, utterly terrified, and deeply inadequate man suffering from catastrophic paranoid schizophrenia and untreated misogyny. His grand, medieval theology is a massive, impenetrable psychological fortress constructed to protect him from his own uncontrollable, terrifying biological desires and his absolute inability to function in a complex, modern society. He beats women and addicts because he is terrified of them. The actor must play the profound, terrifying cognitive dissonance of a man who claims to be the hammer of God, but who is actually just a frightened, shivering child lashing out in the dark."
+                    }
+                ]
+            },
+            {
+                "number": "02",
+                "title": "WANT, OBSTACLE, RELATIONSHIP",
+                "tag": "ACTIONABLE BEAT",
+                "objective": "We must translate the esoteric, macro-scale paranoia of the Malleus Maleficarum into a specific, high-stakes, actionable beat. Abstract theology cannot be acted; it must be grounded in tactical, interpersonal domination and immediate physical urgency.",
+                "details": [
+                    {
+                        "label": "The Specific Want (The Objective)",
+                        "content": "It is 2:00 AM in the freezing, rain-soaked gravel parking lot behind the roadhouse. Beats has dragged a young, terrified female patron out the back door. She is a low-level data-runner for Janky Boonaky (016), caught wearing a VR-haptic rig under her jacket and possessing a digital crypto-wallet.\nIn this exact beat, Beats wants to extract a formal, spoken confession of witchcraft from the girl. His objective is not to steal her crypto-wallet or find out who her boss is. His objective is to force her to admit that her digital hardware is a demonic tether, that she has signed her name in the Devil's book, and that she has engaged in unholy communion with the spirits of the swamp. He wants to systematically break her fingers with his pool cue until she screams the exact, archaic, theological confession he needs to hear to validate his reality."
+                    },
+                    {
+                        "label": "The Concrete Obstacle",
+                        "content": "The girl's absolute, panicked, modern incomprehension. She is a data-runner. She understands cartels, hackers, and cops. She has absolutely no idea what Beats is talking about. She thinks he wants her money or her passwords. She is frantically trying to offer him digital currency, screaming logic at a man who does not speak the language of the 21st century. The obstacle is the massive, insurmountable linguistic and reality barrier between a digital courier and a 15th-century inquisitor."
+                    },
+                    {
+                        "label": "Relationship Mapping",
+                        "content": "* From the Data-Runner (The Accused): Beats needs her absolute, spiritual submission. He needs her to validate his hallucination. He relates to her not as a criminal, but as a tragic, infected vessel that must be purified through agony.\n* From the Taped Pool Cue (The Hammer): He relates to his weapon as a holy relic, a consecrated instrument of divine surgery. It is the only clean thing in a filthy world.\n* From the Neon Sign (The Environment): He relates to the buzzing, flickering pink neon sign above the parking lot as the literal, watching eye of Satan. He must conduct the interrogation under its gaze to prove his defiance."
+                    }
+                ]
+            },
+            {
+                "number": "03",
+                "title": "PERSONALIZING THE CIRCUMSTANCES",
+                "tag": "THE CRUCIBLE",
+                "objective": "The actor must engage their sensory and kinesthetic imagination to locate the exhausting, terrifying, and agonizing physical reality of a man who lives in a state of perpetual, supernatural siege. The actor must completely eradicate the modern instinct to feel safe in the dark.",
+                "details": [
+                    {
+                        "label": "The \"Magic If\"",
+                        "content": "* If I genuinely, physically believed that invisible, predatory entities were swarming the air around me--if I believed that every time a woman looked at me with desire, it was a literal, biological attack designed to drag my soul into eternal, burning agony--how would I stand at the door of a nightclub?\n* I would not relax. I would not lean against the wall and check my phone. I would be locked in a state of agonizing, muscular hyper-vigilance. The bass from the speakers wouldn't be music; it would be the war drums of hell.\n* If I truly believed that a speck of dirt or a strange tattoo on a patron's skin was the entry point for a demon, I would view every human being walking past me as a ticking biological bomb. The physical sensation of this belief is a constant, suffocating claustrophobia. The air itself feels infected.\n* If I believed this, striking a woman's hand with a pool cue wouldn't feel like an act of sadistic cruelty. It would feel like the desperate, terrifying, exhausting labor of a medic amputating a gangrenous limb on a battlefield. I would feel the heavy, tragic burden of being the only man brave enough to do the cutting. The physical sensation is one of supreme, aching, paranoid isolation."
+                    },
+                    {
+                        "label": "Pre-Story Improv Focus (The Crucible)",
+                        "content": "The actor must train their central nervous system to develop a visceral, physical relationship with absolute paranoia and the eradication of trust.\n\n* The Exercise: The actor is placed in a large, dimly lit rehearsal room filled with everyday objects, furniture, and shadows. The actor is told that somewhere in the room, there is a microscopic, deadly, highly infectious biological agent (represented by a tiny, hidden piece of tape or a UV-reactive mark).\n* The Task: The actor must search the room to find the \"infection.\" But they cannot simply look for it casually. They must search the room with the absolute, screaming internal panic of a man who knows that if he misses the mark, his family will die in agony.\n* The Goal: The actor must spend an entire hour meticulously, obsessively checking every seam of every chair, every crack in the floorboards, treating every shadow as a lethal threat. They must not stop. They must force their heart rate up. They must discover the sheer, agonizing physical exhaustion of never being able to blink, never being able to trust their environment, and never being able to rest. By the end of the hour, the actor's body will understand why Beats is willing to beat a man to death just to make the anxiety stop for five minutes. This establishes the hyper-vigilant, paranoid baseline of the Inquisitor."
+                    }
+                ]
+            },
+            {
+                "number": "04",
+                "title": "PHYSICAL GROUNDING",
+                "tag": "INDEPENDENT ACTIVITY",
+                "objective": "Acting is physical behavior executed under real constraints. The actor must master an independent task that grounds them in the demanding, ritualistic, and obsessive craft of the holy warrior, providing a stark physical contrast to the chaotic noise of the roadhouse.",
+                "details": [
+                    {
+                        "label": "The Independent Activity",
+                        "content": "Beats is standing in the muddy, cramped vestibule just inside the front doors of the roadhouse. He is performing the ritual maintenance on his weapon, the ash pool cue.\n\n* The Task: He must meticulously strip the old, sweat-soaked electrical tape from the handle of the cue, clean the bare wood with a rag soaked in cheap whiskey (acting as astringent/holy water), and re-wrap the handle with fresh black tape. The wrapping must be flawless, tight, and perfectly overlapped.\n* The Pressure: The roadhouse behind him is in a state of absolute chaos. A fight has broken out near the pool tables. Glass is shattering. Drunk patrons are screaming. The manager is yelling at Beats to get inside and break it up.\n* The Execution: The actor must perform this taping ritual with the terrifying, absolute, unhurried devotion of a priest preparing the Eucharist. He completely ignores the chaotic violence behind him. He does not rush the taping. He pulls the electrical tape taut, applying immense muscular tension to the wrap, creating an unbreakable grip. He breathes in slow, measured rhythms, sealing his mind off from the secular noise. He prioritizes the holy consecration of his weapon over the immediate, secular demands of his job. This activity drills the core physical paradox of the character: executing an obsessive, silent, religious ritual in the absolute center of a roaring, violent hurricane."
+                    }
+                ]
+            },
+            {
+                "number": "05",
+                "title": "DISCOVERING PSYCHOLOGY (NEVER ASSIGNING IT)",
+                "tag": "BEHAVIORAL COLLISIONS",
+                "objective": "The actor must never decide how Beats feels in advance. We must test his Kramerian paranoia against unpredictable, highly stressful stimuli to ensure the psychology is genuine, rather than a forced intellectual posture of playing a \"crazy guy.\" We must force the actor into situations where his theology threatens to break under the weight of human reality.",
+                "details": [
+                    {
+                        "label": "Instance 1 (The Seduction of the Cyber-Witch)",
+                        "content": "Janky Boonaky (016), the Cybernetic Madam, approaches the door of the roadhouse. She wants inside to recruit patrons for her VR brothel. Janky operates on pure, digital seduction. She uses algorithmic pheromones, voice-modulation, and overt, hyper-sexualized confidence to bypass security. She leans into Beats, tracing her finger down his chest, whispering perfectly calibrated, intoxicating promises of absolute, frictionless pleasure into his ear. She expects the hulking bouncer to melt like every other man in the basin.\n\n* Expected Behavior: Macho posturing, giving in to the seduction, or aggressively pushing her away with standard bouncer dialogue.\n* Discovered Behavior: An absolute, catastrophic, full-body physiological panic. Beats does not act tough. The actor's body violently recoils, slamming backward against the doorframe. The actor must experience a genuine, blinding spike of terror. He does not see a beautiful woman; he sees the jaws of hell opening to swallow him. He cannot touch her--touching her is contagion. He raises the taped pool cue horizontally between them, using it as a physical and spiritual barricade, his hands trembling violently. He begins to loudly, frantically recite archaic Latin prayers or biblical verses, his voice cracking with sheer, unadulterated fear. He discovers that his massive physical strength is utterly useless against his own crippling, terrified misogyny. He does not defeat her with strength; he defeats her with the sheer, impenetrable density of his own psychotic terror."
+                    },
+                    {
+                        "label": "Instance 2 (The Secular Authority)",
+                        "content": "R.C. Spurl (005), the Crusading Moralist and state trooper, arrives at the roadhouse with a warrant to raid the back room for illegal sports betting. Spurl flashes his badge, demanding Beats step aside. Spurl represents the ultimate, rational, secular authority of the state. Spurl expects the bouncer to immediately comply with the law.\n\n* Discovered Behavior: A terrifying, profound, patronizing calm. The panic vanishes. Confronted with secular law, Beats feels absolute superiority. The actor's body locks into a state of immense, heavy, relaxed expansion. He looks at the state trooper's badge and feels deep, sorrowful pity. He steps directly into Spurl's path, blocking the door with his massive frame. He does not yell. He looks down at the trooper and speaks with the gentle, condescending warmth of a prophet speaking to a blind man. \"You bring paper laws to a spiritual war, Trooper. You want to arrest them for betting money, while the devil is currently drinking at table four. Your badge has no power here. Go home before the rot gets into your lungs.\" He discovers that he genuinely believes the State is an irrelevant, pathetic joke compared to the Inquisition."
+                    },
+                    {
+                        "label": "Point-of-View Work (The Internal Monologue)",
+                        "content": "When Beats stands at the door, looking out into the pitch-black, rain-swept darkness of the Wiregrass swamp, hearing the distant roar of cartel airboats and the screams of the wildlife, what is his continuous, unspoken internal voice?\n\n* The Monologue: \"They are out there. Crawling in the mud, whispering to the trees, making their pacts in the dark. The whole world has given itself over to the rot. The police are blind. The priests are dead. They let the women paint their faces and cast their digital spells, and they call it progress. They are willingly walking into the fire. But they will not pass this door. I am the seal. I am the rock salt. Every time I break a witch's hand in the gravel, I am holding the gates closed. I am so tired. The demons never stop whispering. But I cannot sleep. If I close my eyes, the dark gets in. I must be the hammer. I must swing the hammer until my arms fall off.\""
+                    },
+                    {
+                        "label": "The Divergence List",
+                        "content": "This catalogs where Beats's private dogma diverges from objective human reality--the engine of his dramatic vulnerability:\n\n* Beats believes he is an enlightened, holy warrior striking down actual, supernatural evil. The truth is, he is a profoundly mentally ill man suffering from severe schizophrenia, violently brutalizing innocent women and addicts because his brain cannot process complex modern reality.\n* Beats believes women are inherently demonic seductresses who must be controlled through terror. The truth is, his virulent misogyny is a desperate, violent projection of his own deeply repressed, terrifying sexual inadequacy and his absolute fear of intimacy.\n* Beats believes his pool cue and his rock salt keep him safe. The truth is, he is the most terrified, vulnerable creature in the entire basin. He is trapped in a waking nightmare of his own design, forever fighting invisible monsters that will never, ever leave him alone."
+                    }
+                ]
+            },
+            {
+                "number": "06",
+                "title": "DERIVING THE PHYSICAL CHOICE",
+                "tag": "PHYSICAL BASELINE",
+                "objective": "We look back at the physical work, the sensory constraints of the Crucible, and the taping activity to isolate the biomechanical architecture of the character. How does a man walk, sit, and breathe when his body is the physical anchor for absolute, paranoid religious fanaticism?",
+                "details": [
+                    {
+                        "label": "The Physical Baseline: The Righteous Anchor and the Contagion Aversion",
+                        "content": "Beats's physical life is defined by extreme, unrelenting, heavy, defensive rigidity, completely divorced from the casual, loose-limbed swagger of a standard bouncer.\n\n* The Posture (The Righteous Anchor): The actor must center their weight entirely in their heels and their locked knees. When he stands at a door, he does not lean. He plants his feet wide, creating an immovable, architectural base. His spine is rigidly straight, but his shoulders are slightly hunched forward, curling protectively around his own chest, as if shielding his heart from invisible arrows. He holds the heavy pool cue across his body diagonally with both hands, operating it as a perpetual, physical barrier between his soul and the world.\n* The Gait (The Ponderous March): When he walks, he moves with heavy, stomping, deliberate steps. He does not glide or sneak. He wants the demons to hear him coming. He moves with the terrifying, inevitable momentum of a holy executioner.\n* The Physical Contact (Contagion Aversion): This is the terrifying core of the physical choice. Beats refuses casual physical contact. A normal bouncer will shove someone, grab a shoulder, or put a hand on a chest. Beats treats human skin like active radioactive waste. When he must physically remove someone, he does not grapple with them; he uses the wood of the pool cue to hook, push, or strike them, minimizing his own biological exposure. If a patron accidentally brushes against his bare arm, the actor must execute a sharp, violent, full-body flinch, immediately rubbing the \"infected\" spot on his clothing with desperate, OCD-level friction to scrub the sin away."
+                    },
+                    {
+                        "label": "Drilling the Impediment",
+                        "content": "The actor must practice navigating a highly charged, crowded rehearsal scene while operating under the psychological condition that they are surrounded by active biological and spiritual contagion.\n\n* The Drill: The actor must move through a crowded room of other actors who are moving randomly, brushing past him, and attempting to speak to him.\n* The Impediment: The actor playing Beats must navigate the room without allowing a single piece of human flesh or clothing to touch him. He must use his prop (the pool cue) to actively, physically maintain a three-foot perimeter at all times. If someone breaches the perimeter, he must not show normal anger; he must show terror, violently snapping the cue up to re-establish the border. The actor must make the scene partners feel a profound, visceral unease, proving that Beats's isolation is a weaponized pathology."
+                    },
+                    {
+                        "label": "The Portability Check",
+                        "content": "Would this heavy, paranoid, touch-averse physicality work for Prometheus Postmodern Daughtry (023), the Hobbesian survivor who is also paranoid and isolated?\n\n* The Test: No. Prometheus is paranoid, but Prometheus is an animal. Prometheus is comfortable in the mud, covered in camouflage, blending into the environment. Prometheus will grapple, bite, and wrestle in the dirt to survive. Prometheus trusts the physical world; he just doesn't trust humans. Beats hates the physical world. Beats believes the mud and the flesh are inherently corrupted. Prometheus hides in the swamp; Beats stands under a neon sign and demands the swamp face him. The physical choice is earned because it is uniquely rooted in the ascetic, theological paranoia of the Inquisition."
+                    }
+                ]
+            },
+            {
+                "number": "07",
+                "title": "BRINGING IT TO TEXT AND PARTNER",
+                "tag": "TEXTUAL ENCOUNTER",
+                "objective": "We place this massive, paranoid, touch-averse architecture into direct dramatic collision with its philosophical and technological absolute antithesis: the liquid, hacking, digital seduction of the Cyber-Witch.",
+                "details": [
+                    {
+                        "label": "The Textual Encounter",
+                        "content": "Beats has abandoned his post at the roadhouse. Several patrons have gone missing, completely subsumed by the subterranean VR brothel operated by Janky Boonaky (016). Beats has marched into the deep swamp, kicked the heavy steel door of her bunker off its hinges, and stepped into the glowing, fiber-optic, hyper-sexualized den of the Cybernetic Madam. Janky is wired into her rig, surrounded by screens and holographic projections. She represents the absolute, terrifying zenith of Kramer's nightmare: a woman wielding immense, unnatural, invisible power."
+                    },
+                    {
+                        "label": "The Execution as Repetition",
+                        "content": "The actor playing Beats must never deliver his lines as an action hero delivering a cool one-liner. He must engage with Janky's bunker with microscopic, terrified auditory and visual precision, treating the hum of the servers and the glow of the holograms as the literal, shrieking voices of the damned.\nWhen Janky attempts to run her voice-modulation algorithms on him, whispering seductive, hypnotic commands to stand down, Beats must process her words as a physical assault on his nervous system. Every line Beats delivers must be a heavy, frantic, booming liturgical attempt to drown out her magic. He speaks with the deep, resonant, unshakeable terror of an exorcist screaming at a poltergeist."
+                    },
+                    {
+                        "label": "The Specific Substitution",
+                        "content": "For the actor playing Beats, Janky Boonaky cannot be treated simply as a hacker or a rival criminal.\n\n* The Substitution: The actor must substitute Janky for a massive, writhing, multi-eyed, deeply unnatural Lovecraftian horror that is actively trying to crawl into his mouth and lay eggs in his brain.\nWhen Janky gestures to the VR rigs and the addicted patrons plugged into the walls, Beats does not see a business; he sees souls actively burning in the lake of fire. He plants his boots on the metal grate floor. He grips the taped pool cue so hard his knuckles turn white. He delivers his lines with the terrifying, frantic desperation of a man reading a holy text in a burning building: \"You cast your spells through the glass, witch. You put the wires in their heads and drink their souls while they sleep. I see the mark on you. I see the devil in the lights. Shut the machines down, or I will smash every glass eye in this room and burn your metal to ash in the name of the Lord!\""
+                    }
+                ]
+            },
+            {
+                "number": "08",
+                "title": "VERIFICATION AND CORRECTION",
+                "tag": "VERIFICATION CHECK",
+                "objective": "Nothing built in isolation is proven until it survives physical and psychological contact under extreme pressure. We must test the choices made in Phase 6 and 7, ensuring the actor does not default to conventional action-movie confidence when his reality is violently breached.",
+                "details": [
+                    {
+                        "label": "The Verification Check",
+                        "content": "During the confrontation, Janky realizes that seduction and algorithms will not work on the fanatic. Janky does not surrender. Instead, she triggers her defensive countermeasures. The lights in the bunker instantly shift to a blinding, strobing, blood-red frequency. A massive, deafening, high-frequency sonic deterrent screams from the hidden speakers. The holographic projectors generate terrifying, towering, hyper-realistic avatars of demonic entities that surge toward Beats in the confined space.\n\n* Did the physical choice survive? Did the actor maintain the Righteous Anchor? Did he confidently smash the holograms like a superhero, or did he experience absolute, neurological collapse?\n* The Failure Point: If the actor playing Beats charges forward smoothly, swinging the pool cue with cool, cinematic badassery, entirely unfazed by the sensory assault, the entire architecture of the character has collapsed. If he is not terrified of the demons, he is not Heinrich Kramer."
+                    },
+                    {
+                        "label": "The Correction (Rebuilding the Foundation)",
+                        "content": "When the digital \"magic\" assaults him, Beats's trauma response must be profoundly theological and psychotic, not tactically heroic.\n\n* The Physical Rebuild: When the strobes hit and the holograms surge, Beats's muscles must undergo a catastrophic, violent spasm. The actor must execute a sudden, staggering recoil. The sensory overload validates every single paranoid delusion he has ever had. He is finally face-to-face with the legions of hell.\n* The Internal Shift: The holograms are not projections; they are real. The sonic scream is the voice of Satan. He is not a cool action hero; he is a mortal man drowning in the abyss.\n* The Execution: The actor must drop to one knee under the sheer, terrifying weight of the sensory assault. He must squeeze his eyes shut, turning his face away from the red light, screaming prayers at the top of his lungs just to hear his own voice over the noise. He begins violently, blindly swinging the heavy pool cue through the empty air, smashing server racks, monitors, and glass, not with precision, but with the frantic, weeping, hyperventilating desperation of a man fighting off a swarm of invisible bees.\n* The Result: He destroys Janky's physical infrastructure not through calculated sabotage, but through a total, blind, psychotic meltdown. When the servers spark and die, and the holograms vanish, leaving the room in smoking darkness, Beats remains on his knees, gasping for air, weeping, clutching the pool cue to his chest, believing he has just survived a literal battle with Lucifer. The choice is verified."
+                    }
+                ]
+            },
+            {
+                "number": "09",
+                "title": "EXTERNAL DETAILS, LAST",
+                "tag": "WARDROBE & WEAPONRY",
+                "objective": "Only now, after the internal reality of the Righteous Anchor, the Contagion Aversion, and the esoteric obsession with the Inquisition are permanently locked into the actor's body, do we apply the external aesthetic of the Wiregrass basin. The externals must visually declare his grotesque fusion of blue-collar bouncer and ascetic, medieval monk.",
+                "details": [
+                    {
+                        "label": "Wardrobe and Aesthetics",
+                        "content": "Beats Chiharano is a visual nightmare--an emblem of heavy, sweat-soaked, working-class brutality overlaid with the terrifying, obsessive aesthetics of a religious flagellant.\n\n* The Uniform: He wears the standard uniform of a dive-bar bouncer, but worn like a hair shirt. A heavy, black, sleeveless canvas work-shirt, stained permanently with sweat, grease, and cheap beer. Over it, he wears a heavy, leather, reinforced weightlifting belt, supporting his lower back during the long hours of standing and providing a crude, gladiatorial silhouette.\n* The Tattoos and Scars: His massive arms are covered in thick, raised, hypertrophic scars. He does not view these as battle damage; he views them as stigmata, proof of his holy suffering. He possesses no decorative tattoos, viewing ink as a demonic brand.\n* The Relics: Around his thick neck, buried in his chest hair, he wears a heavy, rusted iron cross on a thick chain. His deep cargo pockets bulge heavily with pounds of coarse, industrial rock salt, which he constantly touches and rubs between his fingers like a rosary.\n* The Weapon: The ash pool cue is the most important external prop. It must look heavy, lethal, and intimately maintained. The bottom half is wrapped in thick layers of black electrical tape, some of it peeling and re-wrapped, sticky with dried blood and sweat.\n* The Grooming: His head is shaved bald, a practical defense against getting grabbed, but also a monastic, ascetic choice. His face is heavy, bruised, and set in a permanent, deep-jawed scowl of exhausted vigilance.\n* The Olfactory Reality: The actor must project the distinct, heavy, suffocating scent profile of the character. Beats smells of stale Pabst Blue Ribbon, oxidized copper (blood), aggressive, cheap deodorant soap, fear-sweat, and the sharp, burning tang of ozone and crushed rock salt. He smells like a slaughterhouse that has been aggressively sanitized with bleach.\n\nEvery external detail screams of a man who has weaponized his own massive biology, transforming his body into a crude, blunt instrument of holy war against a world he does not understand."
+                    }
+                ]
+            },
+            {
+                "number": "10",
+                "title": "NEVER ACTUALLY FINISHED (THE CATALYST OF THE VOID)",
+                "tag": "THE CATALYST OF THE VOID",
+                "objective": "The final phase acknowledges that a character is a living, evolving hypothesis that must be constantly tested against the shifting dynamic of the Dark Matrix. For Beats Chiharano, the ultimate crucible is not a violent confrontation with a hacker, a cartel boss, or a mob--he has the physical strength and the religious delusion to smash all of them. His crucible is an encounter with an entity who can see entirely through his massive, paranoid architecture and expose the terrified, deeply inadequate, pathetic man hiding behind the cross.",
+                "alert": "THE ONGOING CRUCIBLE: ADINCE LOUVIN (054) & THE SPIRITUAL CORRESPONDENCE OF A SECURITY BLANKET\nWhat happens when Beats Chiharano, the Grand Inquisitor, crosses paths with Adince Louvin (054), the mystic structural engineer who reads the spiritual correspondence of physical matter?\n\nBeats kicks down the door of the railway substation of The Crucible. He has heard rumors of a woman performing \"miracles\" and \"appraisals\" in the dark. He is convinced Adince is the ultimate swamp witch, the head of the coven. He marches into the sunlit gallery, gripping his taped pool cue, radiating absolute, paranoid, righteous fury. He demands she confess her pacts with the devil, expecting her to cower, cast a spell, or beg for mercy. He expects to face a demon.\n\nBut Adince Louvin does not flinch. She does not reach for a weapon. She does not cast a spell. Using the Swedenborgian Doctrine of Correspondences, Adince looks past the massive muscles, past the iron cross, past the heavy wooden cudgel, straight into Beats's soul.\n\nThe actor playing Beats must allow his entire, impenetrable, medieval fortress to be systematically, utterly obliterated in this beat.\n\nAdince does not look at the terrifying bouncer with fear or anger. She looks at him with a crushing, devastating, infinite maternal sorrow. She sets down her calipers, takes a step forward into his strike zone, reaches out her bare, warm hand, and gently touches the tightly wrapped electrical tape on his pool cue.",
+                "details": [
+                    {
+                        "label": "Adince's Appraisal & Diagnosis",
+                        "content": "She speaks in a soft, heartbreaking whisper that cuts through the paranoid noise in his head like a laser: \"There are no demons here, Beats. There are no witches in the mud. This wood in your hand... it isn't a holy hammer. It is the spiritual correspondence of a child's security blanket. You break the fingers of little girls in the gravel not because they are evil, but because you are so profoundly, unspeakably terrified of them. You hit them because you don't know how to talk to them. You see the devil everywhere because it is the only way you can justify the terrifying, crushing silence inside your own heart. You aren't a holy warrior, child. You are just a massive, lonely, terrified little boy swinging a stick in the dark, hoping God will finally notice you.\""
+                    },
+                    {
+                        "label": "The Catastrophic Collapse of the Righteous Anchor",
+                        "content": "The actor playing Beats must allow the Righteous Anchor and the Contagion Aversion to experience a total, catastrophic structural collapse.\nIf Beats simply bellows in anger, strikes her with the cue, and storms out, the performance is dead. The scene fails.\nThe actor must let the heavy wooden cudgel slip from his massive fingers, hitting the concrete floor with a dead, hollow thud. The rigid, immovable spine must slowly, involuntarily cave inward. The heavy muscle mass must turn to water. The eyes, usually burning with paranoid, fanatic fire, must suddenly widen, pool with genuine, pathetic biological tears, and register absolute, suffocating terror.\n\nFor the first time in his existence, Beats must look at a woman and realize that she sees him. She sees the emptiness. She sees the cowardice. She sees the terrified boy.\n\nThe actor must let out an involuntary, pathetic, breathless gasp--not the roar of an inquisitor, but the quiet, broken, shuddering sob of a human being whose theological cage has just been torn open, leaving him completely naked, small, and unloved in the blinding, unbearable light of absolute truth. He drops to his knees on the concrete, wrapping his massive arms around his own chest, rocking back and forth, weeping uncontrollably, burying his face from the light, desperately trying to hide from the terrifying realization that the only monster in the swamp was always him."
+                    },
+                    {
+                        "label": "The Never-Finished Synthesis",
+                        "content": "The character is never finished. Beats Chiharano remains one of the most dangerous, tragic figures in the Wiregrass basin--a broken giant standing in the neon rain, gripping a piece of wood, desperately trying to beat the world into shape so he never has to face the terrifying silence of his own empty soul."
+                    }
+                ]
+            }
+        ]
+    },
+    "testimonies": {
+        "title": "BASIN NETWORK TESTIMONIES",
+        "items": [
+            {
+                "name": "CATHARSIS GALE",
+                "role": "THE PROPRIETOR // POSTMODERN STARLIGHT LOUNGE",
+                "recordId": "015",
+                "quote": "I sell the Spectacle--the illusion of glamour, neon, and sweet escape. When Beats drags a patron out into the parking lot and shatters their ribs to purge their 'possession,' he breaks my neon spell completely. The horrifying truth is that Beats is entirely immune to my postmodern lighting because his 15th-century madness is infinitely denser and more real than any illusion I can project."
+            },
+            {
+                "name": "R.C. SPURL",
+                "role": "THE CRUSADING MORALIST // STATE TROOPER",
+                "recordId": "005",
+                "quote": "He is a psychotic liability. I arrived at the roadhouse with a legal warrant for an illegal sports-betting ring, and Beats stood in my path like a stone wall, demanding I arrest a cocktail waitress for consorting with 'familiars.' He looked at my state badge with sorrowful pity and told me paper laws are useless in a spiritual war. He has collapsed the metaphor of sin into a literal, bloody hallucination."
+            },
+            {
+                "name": "JANKY BOONAKY",
+                "role": "THE CYBERNETIC MADAM // VIRTUAL PROCURER",
+                "recordId": "016",
+                "quote": "I control every man in this basin through fiber-optics, algorithmic pheromones, and haptic dopamine loops. But Beats? When I touched his chest, he recoiled as if I were a pit of vipers, screaming Latin prayers and raising that taped pool cue like a crucifix. You cannot seduce or hack a man who genuinely believes you are a Lovecraftian demon crawling into his skull to lay eggs in his brain."
+            },
+            {
+                "name": "ADINCE LOUVIN",
+                "role": "THE STRUCTURAL ENGINEER // SWEDENBORGIAN MYSTIC",
+                "recordId": "054",
+                "quote": "There are no demons here, Beats. There are no witches in the mud. This wood in your hand... it isn't a holy hammer. It is the spiritual correspondence of a child's security blanket. You break the fingers of little girls in the gravel not because they are evil, but because you are so profoundly, unspeakably terrified of them... You aren't a holy warrior, child. You are just a massive, lonely, terrified little boy swinging a stick in the dark, hoping God will finally notice you."
+            }
+        ]
+    },
+    "threatToBiology": {
+        "headerTitle": "FIELD CLASSIFICATION & METAPHYSICAL REALITY",
+        "fieldCode": "CODE: KRAMER (THE MALLEUS MALEFICARUM & THE HAMMER OF WITCHES)",
+        "rating": "INQUISITORIAL TORTURE, BLUNT FORCE TRAUMA & PARANOID EXORCISM",
+        "ratingPrefix": "RATING:",
+        "ratingBadge": "MALLEUS INQUISITOR",
+        "targetBadge": "HONKY-TONK HEAVY // THRESHOLD SENTINEL",
+        "plainLanguageLabel": "WHAT THIS FIELD MEANS IN PLAIN LANGUAGE:",
+        "plainLanguageClarification": "Beats Chiharano is a massive roadhouse bouncer operating under Heinrich Kramer's 15th-century inquisitorial theology, treating barroom crime and drug use as literal demonic infestation. Armed with an electrical-taped ash pool cue and industrial rock salt, he brutally interrogates and tortures patrons to extract confessions of witchcraft, masking severe paranoid schizophrenia and deep-seated terror of women behind holy fanaticism.",
+        "definitionLabel": "MALLEUS MALEFICARUM AXIOM:",
+        "operationalDefinition": "\"All witchcraft comes from carnal lust, which is in women insatiable... For the sake of fulfilling their lusts they consort even with devils... Whence it is said in Proverbs: Three things are insatiable, and a fourth sayeth not It is enough; that is, the mouth of the womb... The hammer must strike without mercy to purge the contagion from the flesh.\" -- Heinrich Kramer (1486)",
+        "dimensionsTitle": "THE THREE VECTORS OF KRAMERIAN INQUISITION IN THE BASIN:",
+        "vectorPrefix": "VECTOR",
+        "dimensions": [
+            {
+                "vector": "THEOLOGICAL & LITURGICAL: MALLEUS MALEFICARUM",
+                "altheusserianConcept": "Heinrich Kramer's Literal Demonic Contagion & The Hammer of Witches",
+                "content": "Complete rejection of secular justice; barroom vice and narcotics treated as literal Satanic infestation requiring violent confession extraction."
+            },
+            {
+                "vector": "BIOMECHANICAL & DEFENSIVE: THE RIGHTEOUS ANCHOR & CONTAGION AVERSION",
+                "altheusserianConcept": "Immovable Heel Base & Radioactive Skin Flinch",
+                "content": "Locked knees, rigid arched shoulders, perimeter cue defense, stomping Ponderous March, and violent OCD scrubbing upon casual skin contact."
+            },
+            {
+                "vector": "PSYCHOLOGICAL: THE PARANOID FORTRESS & THE TERRIFIED CHILD",
+                "altheusserianConcept": "The Delusion of God's Hammer Masking Schizophrenic Terror",
+                "content": "Holy crusade narrative constructed to seal off unbearable sexual inadequacy and social impotence, crumbling into helpless infant weeping under maternal diagnosis."
+            }
+        ],
+        "tacticalAdvisory": {
+            "warning": "TACTICAL ADVISORY: Attempting to negotiate via secular law, badge authority, or cybernetic seduction triggers extreme paranoid violence and liturgical escalation. Withholding aggression and offering compassionate deconstruction of his terror induces complete apparatus collapse.",
+            "quote": "\"There are no demons here, Beats. There are no witches in the mud. This wood in your hand... it isn't a holy hammer. It is the spiritual correspondence of a child's security blanket... You aren't a holy warrior, child. You are just a massive, lonely, terrified little boy swinging a stick in the dark, hoping God will finally notice you.\""
+        }
+    },
+    "visualTheme": {
+        "paperBackground": "#fbfbfa",
+        "cardBackground": "#f5f4f0",
+        "accentColor": "#4c1d95",
+        "borderColor": "#000000",
+        "watermarkText": "MALLEUS"
+    }
+}

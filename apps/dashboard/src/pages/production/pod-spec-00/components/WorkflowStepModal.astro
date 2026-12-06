@@ -1,0 +1,301 @@
+---
+// WorkflowStepModal.astro - Zero-JS SSR markup with vanilla client script
+---
+
+<div
+  id="workflow-step-modal-overlay"
+  class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-xs hidden"
+>
+  <div
+    id="workflow-step-modal"
+    class="w-full max-w-2xl bg-[#fcf9f2] border-2 border-black shadow-[8px_8px_0px_0px_#000000] p-0 relative max-h-[90vh] overflow-y-auto"
+  >
+    {/* Modal Top Tape Header */}
+    <div
+      class="bg-black text-[#fcf9f2] px-4 py-2 flex items-center justify-between font-mono-code text-xs font-bold uppercase tracking-wider sticky top-0 z-10"
+    >
+      <div class="flex items-center gap-2">
+        <span
+          id="modal-step-badge"
+          class="bg-[#fcf9f2] text-black px-1.5 py-0.5 text-[11px] font-bold"
+        >
+          STEP 1
+        </span>
+        <span>PIPELINE EXECUTION PROTOCOL DETAIL</span>
+      </div>
+      <button
+        id="close-modal-btn"
+        type="button"
+        class="hover:bg-white/20 p-1 text-white transition-colors cursor-pointer"
+        aria-label="Close modal"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-4 h-4"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    {/* Modal Body */}
+    <div class="p-5 md:p-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <h3
+          id="modal-step-title"
+          class="font-display font-black text-2xl uppercase tracking-tight text-black"
+        >
+          STEP TITLE
+        </h3>
+        <span
+          id="modal-step-protocol"
+          class="border border-black bg-black text-[#fcf9f2] text-xs font-mono-code px-2 py-0.5 font-bold uppercase"
+        >
+          PROTOCOL
+        </span>
+      </div>
+
+      <p
+        id="modal-step-desc"
+        class="font-narrative text-base md:text-lg text-black/90 leading-relaxed border-l-2 border-black pl-3 py-1 mb-6 bg-[#f6f3ec]"
+      >
+        Description goes here.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+        <div class="border border-black p-3 bg-[#f6f3ec]">
+          <div
+            class="flex items-center gap-2 font-mono-code text-xs font-bold uppercase text-black/70 mb-1"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-3.5 h-3.5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span>EXECUTION SLA</span>
+          </div>
+          <div
+            id="modal-step-sla"
+            class="font-mono-code text-lg font-bold text-black"
+          >
+            15 MINUTES MAXIMUM
+          </div>
+        </div>
+
+        <div class="border border-black p-3 bg-[#f6f3ec]">
+          <div
+            class="flex items-center gap-2 font-mono-code text-xs font-bold uppercase text-black/70 mb-1"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-3.5 h-3.5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+              ></path>
+            </svg>
+            <span>RESPONSIBLE ROLE</span>
+          </div>
+          <div
+            id="modal-step-role"
+            class="font-mono-code text-sm font-bold text-black"
+          >
+            VFX / Inpainting Artist
+          </div>
+        </div>
+      </div>
+
+      {/* Checklist */}
+      <div id="modal-checklist-wrapper" class="mb-5">
+        <h4
+          class="font-mono-code text-xs font-bold uppercase tracking-wider text-black mb-2 flex items-center gap-1.5"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-3.5 h-3.5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>UNSKIPPABLE VERIFICATION CHECKLIST</span>
+        </h4>
+        <ul
+          id="modal-checklist-list"
+          class="space-y-1.5 border border-black p-3 bg-white"
+        >
+        </ul>
+      </div>
+
+      {/* Tools */}
+      <div id="modal-tools-wrapper" class="mb-6">
+        <h4
+          class="font-mono-code text-xs font-bold uppercase tracking-wider text-black mb-2 flex items-center gap-1.5"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-3.5 h-3.5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+            ></path>
+          </svg>
+          <span>CERTIFIED TOOLCHAIN INTEGRATION</span>
+        </h4>
+        <div id="modal-tools-list" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      {/* Actions */}
+      <div
+        class="flex items-center justify-between pt-4 border-t-2 border-black flex-wrap gap-3"
+      >
+        <button
+          id="modal-close-action-btn"
+          type="button"
+          class="px-4 py-2 text-xs font-mono-code font-bold uppercase border border-black bg-[#f6f3ec] hover:bg-black hover:text-[#fcf9f2] transition-colors cursor-pointer"
+        >
+          Close Spec
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  function setupWorkflowModal() {
+    const overlay = document.getElementById('workflow-step-modal-overlay');
+    const modalBox = document.getElementById('workflow-step-modal');
+    const closeBtn = document.getElementById('close-modal-btn');
+    const closeActionBtn = document.getElementById('modal-close-action-btn');
+
+    const badgeEl = document.getElementById('modal-step-badge');
+    const titleEl = document.getElementById('modal-step-title');
+    const protocolEl = document.getElementById('modal-step-protocol');
+    const descEl = document.getElementById('modal-step-desc');
+    const slaEl = document.getElementById('modal-step-sla');
+    const roleEl = document.getElementById('modal-step-role');
+    const checklistWrapper = document.getElementById('modal-checklist-wrapper');
+    const checklistList = document.getElementById('modal-checklist-list');
+    const toolsWrapper = document.getElementById('modal-tools-wrapper');
+    const toolsList = document.getElementById('modal-tools-list');
+
+    function closeModal() {
+      if (overlay) overlay.classList.add('hidden');
+    }
+
+    function openModalWithData(step) {
+      if (!overlay) return;
+      if (badgeEl) badgeEl.textContent = `STEP ${step.step || ''}`;
+      if (titleEl)
+        titleEl.textContent = `${step.step || ''}. ${step.title || ''}`;
+      if (protocolEl) protocolEl.textContent = step.protocol || '';
+      if (descEl) descEl.textContent = step.description || '';
+      if (slaEl) slaEl.textContent = `${step.slaMinutes || 15} MINUTES MAXIMUM`;
+      if (roleEl)
+        roleEl.textContent = step.assignedRole || 'VFX / Inpainting Artist';
+
+      // Checklist
+      if (checklistList && checklistWrapper) {
+        checklistList.innerHTML = '';
+        if (step.checklist && step.checklist.length > 0) {
+          checklistWrapper.style.display = 'block';
+          step.checklist.forEach((item, idx) => {
+            const li = document.createElement('li');
+            li.className =
+              'flex items-start gap-2 text-xs md:text-sm font-mono-code text-black';
+            li.innerHTML = `<span class="font-bold select-none">[0${idx + 1}]</span><span>${item}</span>`;
+            checklistList.appendChild(li);
+          });
+        } else {
+          checklistWrapper.style.display = 'none';
+        }
+      }
+
+      // Tools
+      if (toolsList && toolsWrapper) {
+        toolsList.innerHTML = '';
+        if (step.toolsUsed && step.toolsUsed.length > 0) {
+          toolsWrapper.style.display = 'block';
+          step.toolsUsed.forEach((tool) => {
+            const span = document.createElement('span');
+            span.className =
+              'border border-black bg-[#ebe8e1] text-black text-xs font-mono-code px-2 py-1 font-semibold';
+            span.textContent = tool;
+            toolsList.appendChild(span);
+          });
+        } else {
+          toolsWrapper.style.display = 'none';
+        }
+      }
+
+      overlay.classList.remove('hidden');
+    }
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (closeActionBtn) closeActionBtn.addEventListener('click', closeModal);
+    if (overlay) {
+      overlay.addEventListener('click', (e) => {
+        if (modalBox && !modalBox.contains(e.target)) {
+          closeModal();
+        }
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal();
+      }
+    });
+
+    document.querySelectorAll('.workflow-step-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const raw = btn.getAttribute('data-step');
+        if (!raw) return;
+        try {
+          const step = JSON.parse(raw);
+          openModalWithData(step);
+        } catch (err) {
+          console.error('Error parsing step data', err);
+        }
+      });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupWorkflowModal);
+  } else {
+    setupWorkflowModal();
+  }
+</script>

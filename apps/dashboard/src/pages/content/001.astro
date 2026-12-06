@@ -1,0 +1,323 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { dossiers } from './data.ts';
+---
+
+<Layout>
+  <Fragment slot="head">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </Fragment>
+
+  <div
+    class="min-h-screen bg-surface font-body text-primary relative overflow-hidden select-text pb-24 pt-12 flicker-effect"
+  >
+    {/* Background patterns and CRT FX */}
+    <div class="fixed inset-0 grain-overlay z-10 pointer-events-none"></div>
+    <div class="scanlines"></div>
+
+    {/* Primary Classification Report Title Banner */}
+    <header
+      class="max-w-5xl mx-auto px-6 mb-16 border-b-2 border-primary pb-8 flex flex-col items-center text-center relative z-20"
+    >
+      <div
+        class="mb-3 font-label text-[10px] tracking-[0.45em] uppercase opacity-70"
+      >
+        // SYSTEM RETRIEVAL COMPILATION // CLASSIFIED INTEL REPORT //
+      </div>
+      <h1
+        class="font-display font-black text-4xl md:text-5xl mb-4 tracking-tighter leading-none uppercase text-primary"
+      >
+        YORHA ARCHIVAL RECORDS
+      </h1>
+      <div
+        class="flex items-center gap-4 font-label text-[10px] tracking-widest border border-primary px-4 py-2 bg-primary text-surface"
+      >
+        <span>SYSTEM INTEGRITY: SECURE</span>
+        <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span>
+        <span>STATUS: ALL SECTORS FULLY DECRYPTED</span>
+      </div>
+    </header>
+
+    {
+      /* Main Classified Document Section - Renders all dossiers sequentially for a text-heavy manual */
+    }
+    <main class="max-w-5xl mx-auto px-6 relative z-20 space-y-24">
+      {
+        dossiers.map((d) => (
+          <section id={d.id} class="scroll-mt-12">
+            {/* Header / Meta bar for individual dossier */}
+            <div class="mb-8 flex flex-col items-center text-center">
+              <div class="mb-3 font-label text-[10px] tracking-[0.45em] uppercase opacity-70">
+                // ARCHIVE RETRIEVAL // {d.unit} // {d.session}
+              </div>
+
+              <h2 class="font-display font-black text-3xl md:text-4xl mb-4 tracking-tighter leading-none uppercase text-primary">
+                {d.japaneseTitle}
+              </h2>
+
+              <div class="flex items-center gap-3 font-label text-[10px] tracking-widest border border-primary/30 px-3 py-1.5 bg-surface text-primary">
+                <span>CLEARANCE: {d.clearance}</span>
+                <span class="w-1 h-1 rounded-full bg-emerald-600" />
+                <span>STATE: {d.status}</span>
+              </div>
+
+              <div class="mt-6 max-w-2xl text-center font-label text-[11px] leading-relaxed border-t border-primary/20 pt-4 px-4 uppercase tracking-wider text-primary/80 text-justify md:text-center">
+                {d.summary}
+              </div>
+            </div>
+
+            {/* Multi-column Bento/Brutalist Layout */}
+            <div class="border-2 border-primary bg-surface-container-lowest">
+              {/* File Header Tab */}
+              <div class="bg-primary text-surface px-5 py-2 flex justify-between items-center font-label text-[10px] tracking-widest uppercase">
+                <span class="flex items-center gap-2">
+                  <span class="inline-block w-1.5 h-1.5 bg-surface rounded-full" />
+                  {d.title}
+                </span>
+                <span class="opacity-70 font-mono text-[9px]">{d.fileRef}</span>
+              </div>
+
+              <div class="p-6 md:p-10">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-14">
+                  {/* Column 1: Story Details & System Notices */}
+                  <div class="space-y-6 text-justify leading-relaxed">
+                    <span class="font-display text-4xl font-black block border-b-2 border-primary pb-1 mb-5">
+                      {d.col1Number}
+                    </span>
+                    <p class="font-body text-[15px] leading-relaxed italic text-primary/95 font-medium border-l-2 border-primary pl-4 py-1">
+                      {d.col1Italic}
+                    </p>
+                    {d.col1Text && (
+                      <p class="font-body text-[14px] leading-relaxed text-primary/80">
+                        {d.col1Text}
+                      </p>
+                    )}
+                    {d.col1TextExtra && (
+                      <p class="font-body text-[14px] leading-relaxed text-primary/80">
+                        {d.col1TextExtra}
+                      </p>
+                    )}
+
+                    {/* Technical System Notice */}
+                    <div class="p-4 border border-primary/30 bg-surface-container-high font-label text-[10px] leading-tight">
+                      <span class="block font-bold mb-1 underline">
+                        SYSTEM_NOTICE:
+                      </span>
+                      <pre class="whitespace-pre-wrap font-mono leading-relaxed text-[9px] opacity-80">
+                        {d.col1Notice}
+                      </pre>
+                    </div>
+                  </div>
+
+                  {/* Column 2: Narrative Columns & Tactical Image */}
+                  <div class="space-y-6 text-justify leading-relaxed">
+                    {d.col2Text1 && (
+                      <p class="font-body text-[14px] leading-relaxed text-primary/80">
+                        {d.col2Text1}
+                      </p>
+                    )}
+                    {d.col2Text2 && (
+                      <p class="font-body text-[14px] leading-relaxed text-primary/80">
+                        {d.col2Text2}
+                      </p>
+                    )}
+
+                    {/* Image Block with retro tech manual frames */}
+                    <div class="border-2 border-primary relative overflow-hidden">
+                      <img
+                        class="w-full h-56 object-cover grayscale brightness-110 contrast-125 filter transition-all duration-300 hover:brightness-100"
+                        src={d.col2Image}
+                        alt={d.col2ImageAlt}
+                        referrerpolicy="no-referrer"
+                      />
+                      <div class="absolute inset-0 bg-primary/5 pointer-events-none" />
+
+                      {/* Scan Overlay */}
+                      <div class="absolute inset-x-0 top-0 h-0.5 bg-primary/20 shadow-sm animate-[bounce_5s_infinite] pointer-events-none" />
+
+                      <div class="absolute bottom-2 right-2 bg-primary text-surface text-[8px] font-label px-1">
+                        IMG_REF: {d.unit}_DEPLOYMENT
+                      </div>
+                    </div>
+
+                    {d.col2Text3 && (
+                      <p class="font-body text-[14px] leading-relaxed text-primary/80">
+                        {d.col2Text3}
+                      </p>
+                    )}
+                  </div>
+
+                  {/* Column 3: Pod Commands, Dialogue & Encryption Console */}
+                  <div class="space-y-6 text-justify leading-relaxed">
+                    {d.col3Text1 && (
+                      <div class="p-4 bg-surface-container border border-primary/20 rounded-none relative">
+                        <div class="absolute -top-2 left-3 bg-primary text-surface text-[8px] font-mono px-1 tracking-widest">
+                          ACTIVE_DIALOGUE
+                        </div>
+                        <p class="font-body text-[14px] leading-relaxed whitespace-pre-wrap pt-1 font-bold">
+                          {d.col3Text1}
+                        </p>
+                      </div>
+                    )}
+
+                    {d.col3Text2 && (
+                      <p class="font-body text-[14px] leading-relaxed text-primary/80">
+                        {d.col3Text2}
+                      </p>
+                    )}
+
+                    {d.col3Text3 && (
+                      <div class="p-4 bg-surface-container border border-primary/20 rounded-none relative">
+                        <div class="absolute -top-2 left-3 bg-primary text-surface text-[8px] font-mono px-1 tracking-widest">
+                          POD_RESPONSE
+                        </div>
+                        <p class="font-body text-[14px] leading-relaxed pt-1">
+                          {d.col3Text3}
+                        </p>
+                      </div>
+                    )}
+
+                    {/* Static Decrypted Status Bar */}
+                    <div class="border-t-2 border-primary pt-6">
+                      <div class="font-label text-[10px] font-bold block mb-2.5 flex items-center justify-between uppercase">
+                        <span>DECRYPT_INDEX: LEVEL_SECURE</span>
+                        <span class="font-mono text-[9px] text-primary/60 font-bold">
+                          SUCCESS // 200_OK
+                        </span>
+                      </div>
+                      <div class="flex gap-1.5">
+                        <div class="flex-1 h-1 bg-primary" />
+                        <div class="flex-1 h-1 bg-primary" />
+                        <div class="flex-1 h-1 bg-primary" />
+                        <div class="flex-1 h-1 bg-primary" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        ))
+      }
+    </main>
+
+    {/* Static Footer (Completely clean and non-interactive) */}
+    <footer
+      class="max-w-4xl mx-auto px-6 mt-20 pt-8 border-t border-primary/10 text-center text-[10px] font-label text-primary/40 tracking-wider"
+    >
+      For Camp Candor use only
+    </footer>
+  </div>
+</Layout>
+
+<style is:global>
+  @theme {
+    --font-display: 'Epilogue', sans-serif;
+    --font-body: 'Newsreader', serif;
+    --font-label: 'Space Grotesk', monospace;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    --color-surface-dim: #dcdad3;
+    --color-surface-bright: #fcf9f2;
+    --color-surface: #fcf9f2;
+    --color-background: #fcf9f2;
+    --color-surface-container-low: #f6f3ec;
+    --color-surface-container: #f1eee7;
+    --color-surface-container-high: #ebe8e1;
+    --color-surface-container-highest: #e5e2db;
+    --color-surface-container-lowest: #ffffff;
+    --color-primary: #000000;
+    --color-secondary: #5e5e5e;
+    --color-outline: #777777;
+    --color-error: #ba1a1a;
+  }
+
+  /* Custom styles for Analog Superintendent feel */
+  body {
+    background-color: #fcf9f2;
+    color: #000000;
+    cursor: crosshair;
+    overflow-x: hidden;
+  }
+
+  .grain-overlay {
+    background-image: url('https://www.transparenttextures.com/patterns/pinstriped-suit.png');
+    opacity: 0.04;
+    pointer-events: none;
+  }
+
+  /* Scanline and CRT Flicker */
+  .scanlines {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.04) 50%),
+      linear-gradient(
+        90deg,
+        rgba(255, 0, 0, 0.02),
+        rgba(0, 255, 0, 0.01),
+        rgba(0, 0, 255, 0.02)
+      );
+    background-size:
+      100% 4px,
+      6px 100%;
+    z-index: 40;
+  }
+
+  @keyframes crt-flicker {
+    0% {
+      opacity: 0.985;
+    }
+    50% {
+      opacity: 0.995;
+    }
+    100% {
+      opacity: 0.985;
+    }
+  }
+
+  .flicker-effect {
+    animation: crt-flicker 0.15s infinite;
+  }
+
+  /* Terminal custom styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1eee7;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #000000;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3b3b3b;
+  }
+
+  /* Selection colors */
+  ::selection {
+    background: #000000;
+    color: #fcf9f2;
+  }
+
+  /* Custom pulse animations */
+  @keyframes terminal-pulse {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.3;
+    }
+  }
+  .cursor-pulse {
+    animation: terminal-pulse 1s infinite;
+  }
+</style>

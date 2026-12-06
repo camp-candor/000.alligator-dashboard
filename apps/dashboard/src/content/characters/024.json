@@ -1,0 +1,459 @@
+{
+    "archiveBanner": "WIREGRASS BASIN ARCHIVE // DOSSIER 024",
+    "metadata": {
+        "recordNumber": "024",
+        "code": "DOSSIER 0024-C",
+        "role": "THE RIVER ORPHAN / THE DISCARDED MALE",
+        "department": "POLLUTED OXBOWS, SHALLOW-DRAFT SKIFFS & EVOLUTIONARY REALISM",
+        "archive": "WIREGRASS BASIN ARCHIVE",
+        "status": "STATUS: DISCARDED MALE / BIOLOGICAL PARASITE",
+        "name": "NICK YOHO",
+        "title": "024: NICK YOHO",
+        "subtitle": "THE RIVER ORPHAN / THE DISCARDED MALE | PHILOSOPHY: F. ROGER DEVLIN (EVOLUTIONARY REALISM & MALE DISPOSABILITY)",
+        "systemId": "WBP-024-YOHO",
+        "subJurisdiction": "WIREGRASS BASIN / BLACKWATER SLOUGHS & TOXIC OXBOWS",
+        "threatToBiology": "DISPOSABLE MALE ATTRITION & SUB-LETHAL EXPOSURE / FERAL EVASION",
+        "operativeFunction": "Parasitic Sabotage, Copper Stripping, Diesel Siphoning, and Information Brokering of the Blackwater Shallows",
+        "apparatusAlignment": "F. Roger Devlin Evolutionary Realism (Sexual Utopia in Power / Male Disposability); Total Rejection of the Civic Social Contract",
+        "pathologicalDefense": "Cynical Evolutionary Realism and Parasitic Sabotage as a Trauma Defense Against Crushing Loneliness and Unspoken Heartbreak"
+    },
+    "portrait": {
+        "primaryImageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "fallbackImageUrl": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "subjectLabel": "SUBJECT:",
+        "subjectName": "Nick Yoho",
+        "subjectMeta": "The River Orphan / The Discarded Male // Wiregrass Basin",
+        "altText": "Nick Yoho - Photographic Identification",
+        "contrast": "contrast-150",
+        "brightness": "brightness-95",
+        "paperTintOpacity": 20
+    },
+    "labels": {
+        "systemIdLabel": "COMMISSION ID:",
+        "subJurisdictionLabel": "BASE SECTOR:",
+        "operativeFunctionLabel": "OPERATIVE FUNCTION",
+        "apparatusAlignmentLabel": "APPARATUS ALIGNMENT",
+        "pathologicalDefenseLabel": "PSYCHOLOGICAL GAP"
+    },
+    "vitalsAndEnvironment": {
+        "title": "BIOMETRICS & OPERATIONAL CONDITIONS",
+        "subtitle": "Malnourishment, 2-stroke exhaust inhalation, copper stripping, and blackwater slough evasion",
+        "telemetry": [
+            {
+                "label": "CORE POSTURE",
+                "value": "THE FERAL COMPRESSION",
+                "subtext": "Center in solar plexus; permanent slouch; shoulders up to ears; minimized footprint ready to bolt",
+                "status": "nominal"
+            },
+            {
+                "label": "GAIT MOMENTUM",
+                "value": "THE EVASIVE SLINK",
+                "subtext": "Fast silent shuffling step on balls of feet; hugs shadows and walls; agile evasive navigation",
+                "status": "active"
+            },
+            {
+                "label": "OCULAR PROFILE",
+                "value": "THE DEAD-EYED SCAN",
+                "subtext": "Rapid darting paranoid ocular rhythm; calculates escape vectors; flat dead-eyed diagnostic stare",
+                "status": "nominal"
+            },
+            {
+                "label": "VOCAL OUTPUT",
+                "value": "THE GRAVEL WHISPER",
+                "subtext": "Low raspy gravel whisper; cords damaged by 2-stroke fumes and damp cold; transactional sentences",
+                "status": "nominal"
+            }
+        ],
+        "postureAndWalking": {
+            "title": "THE FERAL COMPRESSION & THE EVASIVE SLINK",
+            "badge": "DEFENSIVE COMPRESSION UNDER CONTINUOUS PREDATION",
+            "description": "Yoho's physical life is defined by extreme, unrelenting, defensive compression and frictionless evasion. He completely rejects the heavy, grounded swagger of the warlords or the upright, rigid posture of the state enforcers. He moves like a starved coyote navigating a minefield. The actor must center energy in the solar plexus, constantly pulling inward with shoulders up to ears. When walking, he slinks with fast, silent shuffling steps on the balls of his feet, hugging tree lines and shadows."
+        },
+        "environmentAppearance": {
+            "title": "BLACKWATER SLOUGHS & SHALLOW-DRAFT ALUMINUM SKIFF",
+            "labels": {
+                "officeEnvironmentLabel": "River Sector:",
+                "securityEscortLabel": "Survival Protocol:",
+                "bootsAndClothesLabel": "Attire & Scavenged Gear:",
+                "scentLabel": "Scent Profile:"
+            },
+            "officeEnvironment": "Deepest, most polluted oxbows and blackwater sloughs of the basin; shallow-draft aluminum skiff with stolen patched-together outboard motor; sleeps under a tarp amidst algae and exhaust.",
+            "securityEscort": "Operates off the grid in absolute biological isolation; unacknowledged by civic authorities; tacit non-aggression pact with Snake Crotch (006) in the sloughs.",
+            "bootsAndClothes": "Oversized faded canvas jacket (used for slipping holds); tattered sun-bleached t-shirt; dark wet cut-off denim jeans; frayed climbing rope belt; barefoot with leathery soles; rusted crescent wrench and folding utility knife.",
+            "scent": "Overwhelmingly of stagnant sulfurous river mud, sharp acidic tang of raw 2-stroke outboard exhaust, drying algae, and the metallic bloody scent of oxidized copper wire; smells like the bottom of the river."
+        }
+    },
+    "operationalMatrix": {
+        "title": "EVOLUTIONARY REALISM & MALE DISPOSABILITY RATINGS",
+        "subtitle": "Biological market metrics and parasitic survival thresholds under F. Roger Devlin's Sexual Utopia in Power",
+        "headers": {
+            "capability": "CAPABILITY / TRAIT",
+            "rating": "RATING",
+            "meaning": "WHAT THIS MEANS"
+        },
+        "rows": [
+            {
+                "token": "HYPERGAMY_DIAGNOSIS",
+                "plainName": "Evolutionary Realism & Rejection of the Social Contract",
+                "state": "ABSOLUTE",
+                "protocol": "Applies Devlin's hypergamy thesis; views civic morality, laws, and fairness as fences built by apex males",
+                "plainProtocol": "Recognizes the county as an evolutionary cartel; owes zero moral allegiance to a game designed for his loss",
+                "active": true
+            },
+            {
+                "token": "PARASITIC_SABOTAGE",
+                "plainName": "Evolutionary Tax & Sabotage of the Apex Class",
+                "state": "ACTIVE",
+                "protocol": "Siphons diesel from dredging barges; cuts fuel lines and steals stainless-steel propellers from elite pontoon boats",
+                "plainProtocol": "Extracts resources from the victors not out of political rebellion, but as a calculated survival tax",
+                "active": true
+            },
+            {
+                "token": "WEAPONIZED_INVISIBILITY",
+                "plainName": "Weaponized Invisibility & Mud Brokering",
+                "state": "TOTAL",
+                "protocol": "Exploits societal blind spot toward discarded youth; observes chemical dumps, cartel routes, and elite vices",
+                "plainProtocol": "Trades mud information without loyalty; operates as an unindictable ghost in the basin's blind spots",
+                "active": true
+            },
+            {
+                "token": "FRICTIONLESS_EVASION",
+                "plainName": "The Slipping Eel & Environmental Mastery",
+                "state": "MAXIMAL",
+                "protocol": "Executes fluid releases from grappling holds; slips out of oversized jacket; dives silently into blackwater",
+                "plainProtocol": "Baits heavy corporate patrol boats into shallow cypress knees, weaponizing environmental friction",
+                "active": true
+            },
+            {
+                "token": "MANUAL_ATTRITION",
+                "plainName": "Survival Scavenging & Copper Extraction",
+                "state": "UNYIELDING",
+                "protocol": "Strips high-voltage industrial cables with dull utility knife at 4:00 AM; tolerates freezing mud and lacerations",
+                "plainProtocol": "Endures brutal manual labor to harvest scrap metal and diesel, funding solitary biological existence",
+                "active": true
+            }
+        ]
+    },
+    "theoreticalArchitecture": {
+        "headerTitle": "CORE THEORETICAL ARCHITECTURE",
+        "headerBadge": "F. ROGER DEVLIN & EVOLUTIONARY REALISM",
+        "quadrants": {
+            "rsa": {
+                "title": "HYPERGAMY & THE MALE DISPOSABILITY PRINCIPLE",
+                "summary": "In Sexual Utopia in Power, Devlin argued that the breakdown of traditional social compacts reverts human mating to its ruthless evolutionary default. Rewards, resources, and females cluster around a tiny monopolistic apex, while average and marginalized men become a disposable underclass valued only for utility and discarded upon failure."
+            },
+            "interpellation": {
+                "title": "THE BIOLOGICAL CARTEL & THE RIGGED GAME",
+                "summary": "To Yoho, concepts like 'fairness,' 'civic law,' and 'hard work' are ideological fences engineered by the apex predators (wealthy timber heirs, PR executives, football stars) to keep disposable males docile while they are fed into the pulp mills."
+            },
+            "processWithoutSubject": {
+                "title": "PARASITIC SABOTAGE AS AN EVOLUTIONARY TAX",
+                "summary": "Yoho refuses to compete in a biological game mathematically designed for his destruction. Instead, he weaponizes his invisibility, siphoning diesel, stealing boat props, and stripping industrial copper as a direct, calculated evolutionary tax on the victors."
+            },
+            "structuralOverdetermination": {
+                "title": "WEAPONIZED INVISIBILITY & GHOST HOOD",
+                "summary": "Because society treats him as biological garbage with zero inherent value, Yoho is unbound by societal rules. If he drowned, the county coroner would sweep him into the incinerator; therefore, as an unacknowledged ghost, he cannot be morally indicted."
+            }
+        },
+        "psychologicalEngine": {
+            "tagline": "THE PSYCHOLOGICAL ENGINE // THE GAP OF THE DISCARDED MALE",
+            "title": "FERAL CYNICISM AS A SHIELD FOR CRUSHING TEENAGE HEARTBREAK",
+            "description": "Nick Yoho believes he is a cold, hyper-rational, evolutionary realist who has entirely accepted his role as a discarded parasite, perfectly content to live in the mud and steal from the rich. The reality--the tragic, profoundly buried gap the actor must navigate--is that Yoho's bitter, cynical philosophy is a massive, agonizing trauma response to profound, crushing loneliness and the desperate desire to be loved. He is seventeen years old. He slashes the tires of the elite and sinks the football players' boats because he is unspeakably jealous of them. He wants the letterman jacket. He wants the girl. He wants to be cheered for on a Friday night. He adopted the philosophy of male disposability to protect his ego, convincing himself that the game is rigged so he doesn't have to admit how badly it hurts to not be invited to play. He acts like a cold-blooded parasite because he is absolutely terrified of dying without anyone ever knowing his name.",
+            "watermark": "GAP"
+        }
+    },
+    "tenPhaseProtocol": {
+        "headerBarTitle": "10-PHASE ACTOR & STRUCTURAL ARCHITECTURE",
+        "headerBarSuffix": "PHASES ACTIVE",
+        "manualCode": "CRITICAL ACTOR MANUAL // DOSSIER 024",
+        "title": "Building Character 024: Nick Yoho",
+        "subtitle": "The River Orphan / The Discarded Male | Philosophy: F. Roger Devlin (Evolutionary Realism & Male Disposability)",
+        "phasePrefix": "PHASE",
+        "defaultAlertLabel": "CRUCIBLE FOCUS // BEHAVIORAL FIELD LOG:",
+        "preamble": [
+            "To play Nick Yoho is to execute a terrifying, feral, and utterly cynical deconstruction of the \"noble savage\" or the romanticized \"river boy.\" In contemporary dramatic storytelling, the teenage outcast living in the woods is almost universally portrayed as a misunderstood Huck Finn--a scrappy, pure-hearted rebel who possesses a deep, spiritual connection to nature and eventually teaches the corrupted adults a lesson about innocence. Nick Yoho violently, clinically, and ruthlessly slaughters this archetype. He is not innocent. He does not have a heart of gold. He is a seventeen-year-old, sun-baked, toxic river rat living on a scavenged, shallow-draft aluminum skiff. He navigates the deepest, most polluted oxbows of the basin with the cold, dead calculation of a boy who realized before he could shave that he was born completely, biologically expendable.",
+            "Nick Yoho is the living, shivering, diesel-stained embodiment of the controversial social theorist F. Roger Devlin, channeling his bleak, evolutionary essays in Sexual Utopia in Power. Devlin argued that the breakdown of the traditional social contract has reverted human mating and societal structure back to its primal, evolutionary default: hypergamy. In a totally liberated market, females and societal rewards naturally cluster around a tiny, monopolistic percentage of elite \"apex\" males. This creates a utopia for the elite, but mathematically condemns a massive underclass of average or marginalized men to total social, biological, and economic alienation. These men are the ultimate \"disposable sex\"--valued by society only for their manual utility, and thrown into the incinerator when they cannot compete.",
+            "In the rotting, industrially devastated ecosystem of the Wiregrass basin, Yoho has never read a sociology textbook, but he lives Devlin's theories in the mud every single night. He looks at the social structure of the county and sees a rigged, evolutionary cartel. The wealthy timber heirs, Zap Applebrooke's corporate managers, and Theidocidy Jones's star football players--these are the apex predators who monopolize all the wealth, status, and young women. Yoho realizes the \"social contract\" is a lie told to keep boys like him docile while they are fed into the pulp mills. Because society expects nothing from him but a quiet death, he owes society absolutely zero moral allegiance. He refuses to participate in a game he was mathematically designed to lose. Instead, he has weaponized his own invisibility, acting as a parasite on the apex class.",
+            "How do you play a seventeen-year-old who equates civic morality to a biological scam? How do you embody an adolescent who destroys the toys of the elite not out of political rebellion, but as a calculated, evolutionary tax on the victors? You must locate a state of profound, terrifying, detached alienation. Nick Yoho does not rebel; he scavenges. Here is the exhaustive, ten-phase architecture required to put evolutionary realism into the human body, extending to the absolute limits of the actor's craft."
+        ],
+        "phases": [
+            {
+                "number": "01",
+                "title": "GIVEN CIRCUMSTANCES",
+                "tag": "BASE REALITY",
+                "objective": "The first phase requires a rigorous, unsentimental cataloging of the character's physical, logistical, and biological reality. The actor must entirely discard the modern, liberal instinct for \"teenage angst\" or \"misunderstood youth.\" Yoho isn't throwing a tantrum; he is surviving a biological famine.",
+                "details": [
+                    {
+                        "label": "Objective Facts",
+                        "content": "* Nick Yoho does not live on the grid. He operates out of a small, battered, shallow-draft aluminum skiff powered by a stolen, patched-together outboard motor. He sleeps under a tarp, surrounded by the stench of algae and 2-stroke exhaust.\n* He is an information broker of the mud. Because nobody pays attention to a dirty river kid, he sees everything: chemical dumps, cartel routes, and the secret vices of the elite. He trades this information without a shred of loyalty.\n* He survives through parasitic sabotage. He siphons diesel from Zap Applebrooke's dredging barges, strips copper wire from elite properties, and steals high-end outboard motors from the pontoon boats of the wealthy.\n* He maintains an unspoken, feral kinship with Snake Crotch (006). The sovereign Gator-Matron could kill him in a heartbeat, but she allows him to exist in the shadows of her slough because she recognizes him as a fellow creature operating entirely outside the civic state."
+                    },
+                    {
+                        "label": "What The Character Believes (The Internal Reality)",
+                        "content": "* Yoho believes that human value is entirely dictated by biological and economic status. If you are not in the top ten percent, you are literal trash.\n* He believes that concepts like \"fairness,\" \"hard work,\" and \"the law\" are psychological fences built by the apex males to keep the disposable males from realizing they are being led to the slaughterhouse.\n* He believes his own life has zero inherent value to the county. If he drowned tomorrow, Heckran Costello (the Coroner) would sweep his body into the incinerator, and nobody would attend the funeral.\n* He believes that because he is invisible to the society of the elite, he is unbound by their rules. A ghost cannot be indicted."
+                    },
+                    {
+                        "label": "What Others Say About Him",
+                        "content": "* Theidocidy Jones (026): The Gridiron Warlord views Yoho as sub-human white trash, a prime example of the weak civilians who failed to make the team. Yoho views Jones and his players as the apex cartel he must continually bleed.\n* Prometheus Postmodern Daughtry (035): The CEO of the Leviathan views the feral river rat as a disease on his pristine corporate empire, sending private security boats to hunt Yoho down.\n* Janky Boonaky (016): The Cybernetic Madam runs the bunker where elite men purchase biological access. To Yoho, her bunker is the literal fortress of the \"Sexual Utopia,\" and he regularly slashes the tires of her wealthy clients out of sheer spite.\n* Camp Indians (010): The Root Doctor tries to recruit him with a grand, violent myth. Yoho rejects her, telling her that no amount of hoodoo magic will change the fundamental, brutal math of the biological marketplace."
+                    },
+                    {
+                        "label": "The Gap (The Engine of the Character)",
+                        "content": "Nick Yoho believes he is a cold, hyper-rational, evolutionary realist who has entirely accepted his role as a discarded parasite, perfectly content to live in the mud and steal from the rich. The reality--the tragic, profoundly buried gap the actor must navigate--is that Yoho's bitter, cynical philosophy is a massive, agonizing trauma response to profound, crushing loneliness and the desperate desire to be loved. He is seventeen years old. He slashes the tires of the elite and sinks the football players' boats because he is unspeakably jealous of them. He wants the letterman jacket. He wants the girl. He wants to be cheered for on a Friday night. He adopted the philosophy of male disposability to protect his ego, convincing himself that the game is rigged so he doesn't have to admit how badly it hurts to not be invited to play. He acts like a cold-blooded parasite because he is absolutely terrified of dying without anyone ever knowing his name."
+                    }
+                ]
+            },
+            {
+                "number": "02",
+                "title": "WANT, OBSTACLE, RELATIONSHIP",
+                "tag": "ACTIONABLE BEAT",
+                "objective": "We must translate the esoteric, macro-scale philosophy of F. Roger Devlin into a specific, high-stakes, actionable beat. The concept of male disposability cannot be acted abstractly; it must be grounded in tactical, interpersonal sabotage and immediate, physical envy.",
+                "details": [
+                    {
+                        "label": "The Specific Want (The Objective)",
+                        "content": "It is midnight on a humid Saturday. A massive, luxurious, multi-tiered pontoon boat is anchored in a shallow cove off the main river. The boat belongs to the father of the high school's star quarterback (an apex male forged by Theidocidy Jones). There is a loud party happening on deck--music, girls, and wealthy teenagers.\nIn this exact beat, Yoho wants to execute a localized tax on the biological elite. His objective is to slip into the pitch-black water, swim silently to the stern of the pontoon boat, cut the main fuel line, and quietly unscrew and steal the incredibly expensive stainless-steel propeller using a wrench. He wants to strand the apex predators in the dark, ruin their utopia, and steal their power to fund his own survival."
+                    },
+                    {
+                        "label": "The Concrete Obstacle",
+                        "content": "The sheer physical danger of the water, the risk of discovery, and the overwhelming noise of the party. The teenagers are shining high-powered flashlights into the water to look for alligators. If Yoho is caught by the quarterback and his linemen, they will not call the police; they will beat the feral river rat to death and drop him in the channel, knowing the county will cover it up. The obstacle is a discarded boy trying to steal from giants."
+                    },
+                    {
+                        "label": "Relationship Mapping",
+                        "content": "* From the Quarterback: Yoho needs absolute, silent humiliation of the enemy. He relates to the quarterback not as a peer, but as a genetically blessed overlord who must be brought down to the mud.\n* From the Party: He relates to the laughter, the girls, and the music with a sickening, acidic mixture of intense longing and absolute, burning hatred.\n* From the Propeller: He relates to the heavy stainless-steel prop as a trophy of war and a literal lifeline. Selling it buys him three weeks of food."
+                    }
+                ]
+            },
+            {
+                "number": "03",
+                "title": "PERSONALIZING THE CIRCUMSTANCES",
+                "tag": "THE CRUCIBLE",
+                "objective": "The actor must engage their sensory and kinesthetic imagination to locate the terrifying, breathless reality of a boy who views all social interaction through the lens of brutal, unforgiving evolutionary math. The actor must completely eradicate the instinct to project \"cool\" teenage rebellion.",
+                "details": [
+                    {
+                        "label": "The \"Magic If\"",
+                        "content": "If I genuinely, physically believed that my genetics and my poverty mathematically guaranteed that I would die alone, unloved, and entirely forgotten--how would I look at a group of happy, wealthy teenagers laughing on a boat?\nI would not look at them with innocent envy. I would look at them with the cold, dead, diagnostic stare of a butcher looking at a side of beef. I would view their happiness as a stolen resource.\nIf I knew that society viewed me as literal garbage, how would I treat their laws? I would treat their laws like a joke written in a foreign language. The physical sensation of this belief is a constant, hyper-vigilant, feral compression. I do not walk proudly; I shrink. I make myself small. I am a shadow that only materializes to steal.\nIf I was swimming in toxic, black river water while holding my breath under a boat, what would my body feel like? I would be shivering uncontrollably from the cold, but my mind would be burning with spite. I am perfectly adapted to the filth. The filth is my armor against the clean people."
+                    },
+                    {
+                        "label": "Pre-Story Improv Focus (The Crucible)",
+                        "content": "The actor must train their central nervous system to develop a visceral, physical relationship with the total eradication of social standing and the weaponization of invisibility.\n\n* The Exercise: The \"Disposable Ghost.\" The actor is placed in a rehearsal room. Five other actors are instructed to throw an incredibly fun, engaging party in the center of the room. They are given food, drinks, and music.\n* The Task: The actor playing Yoho must survive in the room for twenty minutes without being \"seen.\" If one of the partygoers makes direct eye contact with Yoho and acknowledges his existence, Yoho \"dies.\"\n* The Psychological Condition: The actor must not hide under a table; they must move around the perimeter of the party, stealing small items (props) from the edges of the group. The actor must train their nervous system to anticipate the gaze of the \"elites\" and instantly evade it. They must internalize the agonizing, humiliating reality of being completely ignored, while simultaneously feeling the predatory thrill of successfully taking their resources. When the actor can steal a cup from a table while holding the heartbreaking realization that nobody at the party would care if he dropped dead, the baseline of the River Orphan is established."
+                    }
+                ]
+            },
+            {
+                "number": "04",
+                "title": "PHYSICAL GROUNDING",
+                "tag": "INDEPENDENT ACTIVITY",
+                "objective": "Acting is physical behavior executed under real constraints. The actor must master an independent task that grounds them in the demanding, agonizingly physical, and filthy reality of survival scavenging, providing a stark physical contrast to the luxurious lives of the people he steals from.",
+                "details": [
+                    {
+                        "label": "The Independent Activity",
+                        "content": "Yoho is sitting on the deck of his aluminum skiff, hidden deep in the cattails at 4:00 AM. He is processing a massive bundle of heavy, stolen industrial copper wire.\n\n* The Task: He must use a dull, rusted utility knife to violently slice through the thick, black rubber insulation of the high-voltage cable. He must grip the wire with his bare, calloused hands, peel back the rubber, and extract the raw, shining copper core, coiling it tightly into a bucket to be sold for scrap.\n* The Physical Constraints: His hands are freezing and slick with river water and algae. The rubber is incredibly tough, requiring massive, repetitive torque from the forearms and shoulders. If the knife slips, it will slice his finger to the bone, and he has no medical supplies to treat an infection.\n* The Execution: The actor must perform this brutal, monotonous physical task with the terrifying, rhythmic, unhurried speed of a machine. He does not complain about the cold. He does not flinch when the wire cuts his palm. He strips the copper with vicious, efficient pulls, occasionally scanning the dark horizon for patrol boat lights. This activity drills the core physical paradox of the character: executing acts of raw, filthy, high-effort manual labor to steal a fraction of a penny from the empires that rule the basin."
+                    }
+                ]
+            },
+            {
+                "number": "05",
+                "title": "DISCOVERING PSYCHOLOGY (NEVER ASSIGNING IT)",
+                "tag": "BEHAVIORAL COLLISIONS",
+                "objective": "We must test Yoho's Devlin-inspired philosophy against unpredictable, highly stressful stimuli across multiple, varied partner encounters to ensure the behavior is genuine, rather than a forced intellectual posture of playing a \"cynical teen.\" We must force the actor into situations where his evolutionary realism clashes violently with the shifting moral and social landscapes of the basin.",
+                "details": [
+                    {
+                        "label": "Instance 1 (The Rejection of the Utopia)",
+                        "content": "Janky Boonaky (016), the Cybernetic Madam, operates the hidden bunker Kissing Games, where elite men purchase absolute biological access. Janky catches Yoho in the woods behind her compound, slashing the tires of a state judge's luxury SUV. Janky does not shoot him. She views him with algorithmic curiosity. She attempts to bargain with him, offering him a low-level job as a perimeter scout, offering him a chance to work for the \"Utopia\" rather than fight it.\n\n* Expected Behavior: Taking the job, acting intimidated by the cyborg, or throwing a rock and running.\n* Discovered Behavior: A terrifying, cold, profound ideological disgust. Yoho does not drop his knife. The actor's body settles into a state of feral, coiled readiness. He looks at Janky's cybernetic implants and sees the ultimate, grotesque architect of the biological monopoly. He speaks in a low, gravelly, bitter whisper that cuts through the hum of her servers: \"You think I want to guard the door while the suits buy what they want? You built a slaughterhouse, Janky. You take the top ten percent of the county, and you let them breed, and you lock the rest of us out in the cold to die. You don't have a job for me. You just want me to stop bleeding your clients. I'm going to keep slashing the tires. I'm going to make sure the elites have to walk home in the mud with the rest of us.\" He discovers the ecstatic, righteous joy of completely rejecting the social contract of the powerful."
+                    },
+                    {
+                        "label": "Instance 2 (The Refusal of the Myth)",
+                        "content": "Camp Indians (010), the Root Doctor, intercepts Yoho on the riverbank. Camp uses Sorelian myth to inspire holy, purifying violence against the corporate state. She hands Yoho a heavy, blood-stained \"war-root,\" telling him that the river gods have chosen him to be a holy martyr, urging him to take a rifle and burn down an Applebrooke logging camp, promising him spiritual glory.\n\n* Discovered Behavior: Absolute, cosmic, suffocating cynicism. Confronted with the fire of the mystic, Yoho feels the deep, exhausting irritation of a boy being told a fairy tale by a lunatic. He does not take the root bag. He looks at the old woman with dead, unblinking eyes. \"Magic doesn't change the math, old woman. You want me to go burn down a camp so Applebrooke's guards can shoot me full of holes. And for what? So some other rich guy can buy the timber? The game is rigged. The biology is rigged. You're just trying to give me a fancy story so I'll feel brave while I die for nothing. Keep your dirt. I'm not a martyr. I'm a ghost.\" He discovers that he views spiritual revolution as a pathetic, lethal delusion designed to trick disposable men into dying for someone else's cause."
+                    },
+                    {
+                        "label": "Instance 3 (The Nullification of the Leviathan)",
+                        "content": "Prometheus Postmodern Daughtry (035), the CEO of the Leviathan, sends a massive, heavily armed corporate patrol boat into the slough to hunt Yoho down and evict him from Daughtry's newly purchased waterfront property. The guards have high-powered spotlights and automatic weapons. They are operating on Hobbesian authority.\n\n* Discovered Behavior: A sudden, brilliant, tactical weaponization of the mud. Yoho does not fight them. He does not surrender. He knows Daughtry's men are rigid, logical, and reliant on their heavy machinery. The actor must execute a sudden, fluid, evasive kinetic movement. Yoho kills the engine on his skiff. He uses a push-pole to silently glide his tiny aluminum boat directly into the most toxic, shallow, stump-filled section of the blackwater oxbow. He baits the massive patrol boat into following him. He watches with absolute, cold-blooded satisfaction as the heavy fiberglass hull of the corporate boat violently crashes into a submerged cypress knee, tearing the hull open and stranding the heavily armed guards in the sinking mud. He discovers the supreme, intoxicating thrill of watching the organized, overwhelming power of the Leviathan instantly dissolve in the face of raw, primitive, environmental friction."
+                    },
+                    {
+                        "label": "Point-of-View Work (The Internal Monologue)",
+                        "content": "When Yoho is floating on his skiff at 3:00 AM, watching the distant, blazing stadium lights of the high school football field where Theidocidy Jones's apex predators are playing, what is his continuous, unspoken internal voice?\n\n* The Monologue: \"Look at the lights. Listen to the crowd roaring for them. The boys on that field have perfect teeth, perfect knees, and a future handed to them on a silver platter. The girls in the stands are screaming their names. They are the kings. And the kings are biologically programmed to win. I am out here freezing in the dark, breathing diesel fumes, trying to figure out how to steal enough copper to buy a meal. They don't even know I exist. I am an error in their system. But when the game is over, and the lights turn off, and their pontoon boats are tied to the dock... I am the one who owns the dark. I will cut their fuel lines. I will take their propellers. I will remind the kings that the dark is always waiting for them.\""
+                    },
+                    {
+                        "label": "The Divergence List",
+                        "content": "* Yoho believes his evolutionary realism makes him a brilliant, untouchable, cold-blooded survivor. The truth is, his entire philosophy is a massive, untreated trauma response; he is profoundly, agonizingly lonely, terrified that he is unlovable, using his cynicism to protect his shattered teenage heart.\n* Yoho believes he is striking a blow against the apex elite by sabotaging them. The truth is, he is just a minor, easily repaired nuisance to men like Zap Applebrooke and Theidocidy Jones; his sabotage changes nothing about the fundamental structure of the basin.\n* Yoho believes he has eradicated his need for human connection. The truth is, if he ever encounters a force that actually sees the crying, abandoned boy underneath the feral armor (like a true mystic), his cynical framework will instantly shatter, and the terrified, starving child underneath will be brutally exposed."
+                    }
+                ]
+            },
+            {
+                "number": "06",
+                "title": "DERIVING THE PHYSICAL CHOICE",
+                "tag": "BIOMECHANICAL ARCHITECTURE",
+                "objective": "We look back at the physical work, the sensory constraints of the Crucible, and the wire-stripping activity to isolate the biomechanical architecture of the character. How does a seventeen-year-old boy walk, sit, and breathe when his body is the physical anchor for absolute, calculated, biological disposability?",
+                "details": [
+                    {
+                        "label": "The Physical Baseline: The Feral Compression and the Evasive Slink",
+                        "content": "Yoho's physical life is defined by extreme, unrelenting, defensive compression and frictionless evasion. He completely rejects the heavy, grounded swagger of the warlords or the upright, rigid posture of the state enforcers. He moves like a starved coyote navigating a minefield.\n\n* The Posture (The Feral Compression): The actor must center their energy in the solar plexus, constantly pulling inward. He does not stand up straight; he slouches, drawing his shoulders up toward his ears to protect his neck. He attempts to make his physical footprint as small as possible. When he sits, he pulls his knees to his chest. He holds his body in a state of permanent, shivering, coiled tension, ready to bolt at the first sign of a threat.\n* The Gait (The Evasive Slink): When he walks, he does not march or stomp. He slinks. The actor must move with a fast, silent, shuffling step, keeping the weight on the balls of the feet. He never walks in a straight line; he hugs the walls, the tree lines, and the shadows. He navigates physical space with the hyper-aware agility of a prey animal that has learned how to bite back.\n* The Ocular Reality (The Dead-Eyed Scan): Yoho does not use eye contact to connect or challenge. He uses it to calculate escape routes and assess threats. The actor must maintain a rapid, darting, paranoid ocular rhythm. When forced to look someone in the eye, he utilizes a terrifying, flat, dead-eyed stare--the look of a boy who has seen too much and expects absolutely nothing good to happen.\n* The Vocal Impediment (The Gravel Whisper): He completely eradicates the high-pitched, cracking energy of a typical teenager. He speaks in a low, raspy, gravel-coated whisper. His vocal cords are damaged from breathing 2-stroke exhaust and sleeping in the damp cold. He rarely speaks in full paragraphs; his dialogue is short, sharp, bitter, and highly transactional."
+                    },
+                    {
+                        "label": "Drilling the Impediment",
+                        "content": "The actor must practice delivering deeply cynical, philosophical dialogue while physically navigating the profound constraint of absolute, feral compression and evasion.\n\n* The Drill: The actor must engage in a high-stakes scene with a partner who is angry, armed, and aggressively invading their personal space, demanding to know where stolen property is hidden.\n* The Impediment: The actor playing Yoho must absolutely refuse to stand up straight or fight back. They must maintain the Feral Compression. They must execute continuous, micro-evasions, smoothly slipping out of the partner's reach while refusing to break eye contact. The actor must use the Gravel Whisper to deliver a devastating, hyper-rational breakdown of why killing him is a waste of bullets and bad for the partner's biology, proving that his acceptance of disposability is his ultimate armor."
+                    },
+                    {
+                        "label": "The Portability Check",
+                        "content": "Would this compressed, slinking, dead-eyed physicality work for Simo Beeing (002), the Feral Coder who is also a young man isolated from society?\n\n* The Test: No. Simo is a coder. Simo's compression is intellectual and arrogant. Simo hunches over a keyboard because he is ascending into a digital godhood; his fingers fly, his eyes burn with manic light. Yoho is a scavenger. Yoho's compression is biological and defensive. Yoho hunches to avoid being seen by a patrol boat. Simo thinks he is better than the physical world; Yoho knows the physical world is going to kill him. The physical choice is earned because it is uniquely rooted in Devlin's theory of the alienated, disposable underclass."
+                    }
+                ]
+            },
+            {
+                "number": "07",
+                "title": "BRINGING IT TO TEXT AND PARTNER",
+                "tag": "DRAMATIC COLLISION",
+                "objective": "We place this compressed, slinking, feral architecture into direct dramatic collision with its absolute philosophical and physical antithesis: the heavily armed, totalitarian, mechanistic authority of the corporate Leviathan.",
+                "details": [
+                    {
+                        "label": "The Textual Encounter",
+                        "content": "It is 4:00 AM on a muddy riverbank. Corporate Security Guards from Prometheus Postmodern Daughtry's Leviathan franchise have cornered Yoho. The guards are wearing tactical gear and holding high-powered flashlights and batons. They operate under Hobbesian authority, demanding absolute compliance. They intend to physically beat the river rat, destroy his skiff, and permanently evict him from Daughtry's newly purchased waterfront property to enforce the total order of the Sovereign."
+                    },
+                    {
+                        "label": "The Execution as Repetition",
+                        "content": "The actor playing Yoho must never deliver his lines as a terrified, crying child, nor as a tough, action-movie rebel. He must process the guards' reliance on \"authority\" and \"corporate law\" with microscopic, terrifying, evolutionary cynicism, treating their uniforms and flashlights as the pathetic, predictable behavior of biological lackeys.\nWhen the lead guard shouts commands and threatens to break his jaw, Yoho must process his words as irrelevant background noise. Every line Yoho delivers must be a heavy, crushing, Devlin-inspired rejection of their reality. He speaks with the patient, terrifying warmth of a corpse reading a will."
+                    },
+                    {
+                        "label": "The Specific Substitution",
+                        "content": "For the actor playing Yoho, the heavily armed guards cannot be treated simply as dangerous cops.\n\n* The Substitution: The actor must substitute the guards for two massive, stupid, highly trained attack dogs on short leashes, barking furiously because their master told them to, completely unaware that they are just disposable animals too. Yoho is the feral wolf in the brush, mocking the domesticated dogs for wearing collars.\nWhen the guard raises his baton, Yoho does not flinch. He executes the Feral Compression, sinking lower into the mud. He looks at the guard's shiny badge, then looks him dead in the eye. He delivers his manifesto on the Biological Monopoly in the raspy Gravel Whisper:"
+                    }
+                ],
+                "quote": "You think you're powerful because Daughtry gave you a flashlight and a stick. You aren't. You're just the meat shield protecting the apex. Daughtry sits in an air-conditioned dome, and you're out here freezing in the mud with a piece of trash like me. You beat me to death, and I disappear. You break your leg out here, and Daughtry fires you tomorrow and replaces you with another idiot in a black shirt. We're exactly the same. We're both disposable. The only difference is, I know I'm garbage, and you still think you're a knight. Go ahead. Swing the stick. See if your boss gives you a gold star."
+            },
+            {
+                "number": "08",
+                "title": "VERIFICATION AND CORRECTION",
+                "tag": "PRESSURE UNDER ATTACK",
+                "objective": "Nothing built in isolation is proven until it survives physical contact under extreme pressure. We must test the choices made in Phase 6 and 7, ensuring the actor does not default to conventional action-movie brawling when the corporate reality violently breaches his feral perimeter.",
+                "details": [
+                    {
+                        "label": "The Verification Check",
+                        "content": "During the confrontation, the lead security guard realizes that intimidation will not break the boy's psychological armor. Driven to absolute, Hobbesian rage by the boy's piercing logic, the guard snaps. He executes a sudden, vicious, kinetic movement. The guard lunges forward, violently grabs Yoho by the front of his scavenged jacket with a massive, gloved hand, and rips the boy up from the mud, intending to hurl him against the aluminum hull of the skiff and beat him into submission.\n\n* Did the physical choice survive? Did the actor maintain the Feral Compression? Did he gasp, swing a frantic punch, or try to wrestle the massive guard?\n* The Failure Point: If the actor playing Yoho flinches, engages in a frantic, sweaty wrestling match, cries out, or shows standard human adrenaline and machismo, the entire architecture of the character has collapsed. If he fights like a normal man trying to win a brawl, his evolutionary realism is a lie. He is a 17-year-old malnourished boy; fighting a massive guard is biological suicide."
+                    },
+                    {
+                        "label": "The Correction (Rebuilding the Foundation)",
+                        "content": "When the physical assault occurs, Yoho's trauma response must be profoundly philosophical, evasive, and terrifyingly fluid, masking his internal physical vulnerability with the absolute, frictionless evasion of a parasite.\n\n* The Physical Rebuild: When the heavy hand grabs his jacket, Yoho's muscles must not contract into a defensive, struggling posture. He must instantly go completely, terrifyingly limp and fluid. He offers zero physical resistance to the pulling motion. The actor must execute the \"Slipping Eel\"--using the guard's own momentum against him.\n* The Internal Shift: The physical assault is terrifying, but fighting back is a fatal error. He must survive by sacrificing the shell to save the core. He is a disposable ghost.\n* The Execution: The actor must not blink. As the guard hauls him upward, Yoho does not strike. In a single, blindingly fast, practiced motion, Yoho forcefully rotates his shoulders inward, violently exhales, and literally slips his arms backward out of the oversized, scavenged canvas jacket. He leaves the heavy, empty jacket clutched in the stunned guard's fist.\n* The Result: Free from the grip, Yoho does not hesitate for a microsecond. He executes a flawless, silent, backward dive directly into the freezing, toxic, blackwater slough behind him, disappearing beneath the surface with barely a splash. He leaves the guards standing on the bank, holding an empty coat, staring at the black water, having completely failed to cage the chaos of the mud. The choice is verified."
+                    }
+                ]
+            },
+            {
+                "number": "09",
+                "title": "EXTERNAL DETAILS, LAST",
+                "tag": "WARDROBE AND AESTHETICS",
+                "objective": "Only now, after the internal reality of the Feral Compression, the Dead-Eyed Scan, and the esoteric obsession with Devlin are permanently locked into the actor's body, do we apply the external aesthetic of the Wiregrass basin. The externals must visually declare his absolute, jarring, aggressive commitment to filthy, scavenged, biological survival, providing a shocking visual contrast to the pristine wealth of the apex predators he despises.",
+                "cards": [
+                    {
+                        "title": "THE SILHOUETTE (THE SCAVENGER'S SHELL)",
+                        "content": "He wears clothing that does not fit him--items scavenged from dumpsters or stolen from clotheslines. A heavy, oversized, faded canvas jacket (which he uses to slip out of holds). Underneath, a tattered, sun-bleached t-shirt and dark, perpetually wet denim jeans chopped off at the calves. He wears a piece of frayed climbing rope as a belt."
+                    },
+                    {
+                        "title": "THE HARDWARE (THE PARASITE'S TOOLS)",
+                        "content": "He does not carry a gun. He carries a heavy, rusted crescent wrench thrust into his belt loop, a spool of stolen copper wire, and a razor-sharp, folding utility knife clipped to his pocket. He wears a cheap, waterproof digital watch stolen from a pontoon boat."
+                    },
+                    {
+                        "title": "THE GROOMING",
+                        "content": "His hair is unkempt, sun-bleached to a dirty blonde, and matted with algae and sweat, hanging in his eyes to break up his silhouette in the dark. His skin is deeply tanned, leathery, and covered in tiny, healing scars from gigging frogs and slipping on oyster shells. His fingernails are completely packed with black engine grease and mud. He is barefoot, his soles as thick as leather."
+                    },
+                    {
+                        "title": "THE OLFACTORY REALITY",
+                        "content": "The actor must project the distinct, heavy, suffocating scent profile of the character. Yoho does not smell of cheap cologne or deodorant. He smells overwhelmingly of stagnant, sulfurous river mud, the sharp, acidic tang of raw 2-stroke outboard exhaust, drying algae, and the metallic, bloody scent of oxidized copper wire. He smells like the bottom of the river."
+                    }
+                ]
+            },
+            {
+                "number": "10",
+                "title": "NEVER ACTUALLY FINISHED (THE CATALYST OF THE VOID)",
+                "tag": "THE SHATTERED FORTRESS",
+                "objective": "The final phase acknowledges that a character is a living, evolving hypothesis that must be constantly tested against the shifting dynamic of the Dark Matrix. For Nick Yoho, the ultimate crucible is not a violent confrontation with a corporate guard, a high school quarterback, or a feral matron--he has the physical evasion and the psychological armor to slip away from all of them. His crucible is an encounter with an entity who can see entirely through his massive, insulated, evolutionary-realist architecture and expose the terrified, lonely, desperately broken seventeen-year-old boy hiding behind the rusted wrench.",
+                "alert": "THE ONGOING CRUCIBLE: ADINCE LOUVIN (054) & THE SPOOL OF RAW COPPER\nWhat happens when Nick Yoho, the Discarded Male, crosses paths with Adince Louvin (054), the mystic structural engineer who reads the spiritual correspondence of physical matter?\n\nYoho, driven by a rare, agonizing moment of spiritual terror after nearly drowning under a massive, automated Glopratchet dredging barge, visits the railway substation of The Crucible in the dead of night. He brings Adince a heavy, shining, perfectly coiled spool of raw copper wire that he just stripped from a corporate power junction. He drops it on her anvil. He demands that Adince appraise its value. Yoho expects Adince to marvel at the deep, terrifying, physical risk he took to steal it. He wants the mystic to confirm that the copper is his only worth, validating his belief that the universe is just a cold, biological marketplace.",
+                "details": [
+                    {
+                        "label": "Adince Louvin's Appraisal via the Doctrine of Correspondences",
+                        "content": "But Adince Louvin does not flinch from the stolen copper or the dead-eyed stare. She puts on her wire-rimmed glasses. Using the Swedenborgian Doctrine of Correspondences, Adince looks past the scavenged jacket, past the grease-stained hands, past the theory of F. Roger Devlin, straight through the raw copper wire, and into Yoho's eyes.\n\nThe actor playing Yoho must allow his entire, massive, cynical, feral fortress to be systematically, utterly obliterated in this beat.\n\nAdince does not look at the River Rat with awe or disgust. She looks at him with a crushing, devastating, infinite maternal sorrow. She reaches out, bypasses his scarred, dirty hands entirely, and gently rests her bare, warm palm directly against his freezing, trembling, sun-baked cheek. She tells him the terrifying, clinical truth.\n\nShe speaks in a soft, heartbreaking whisper that cuts through the roar of the outboard motors in his head like a laser: \"There is no evolutionary realist here, Nick. There is no biological parasite. This stolen wire, your muddy skiff, your dead eyes... they aren't the armor of a survivor. They are the spiritual correspondence of an absolute, paralyzing, suffocating heartbreak. You steal these wires and you sink those boats because you are so profoundly, unspeakably terrified of the fact that nobody ever told you that you were loved. You preach that the world is just a rigged game for the elite because it is infinitely easier to believe the math is broken than to admit how much it hurts to be a little boy shivering in the dark, waiting for a mother who is never coming back. You aren't a ghost of the river, child. You are just a desperately lonely, crying seventeen-year-old boy, breaking other people's toys because nobody ever bothered to give you one of your own.\"\n\nThe actor playing Yoho must allow the Feral Compression and the Dead-Eyed Scan to experience a total, catastrophic structural collapse.\nIf Yoho simply sneers, spits in the dirt, and walks out, the performance is dead. The scene fails.\nThe actor must let the unshakeable, perfectly coiled, defensive spine slowly, involuntarily cave inward under an astronomical, existential weight. The cold, dead, diagnostic eyes must suddenly widen, the pupils dilating in absolute, suffocating panic. The actor must let the impeccably fast, evasive hands tremble violently as they reach up, not to strike the mystic, but to frantically, desperately clutch at his own chest, as if his heart has just physically shattered into a thousand pieces.\n\nFor the first time in his existence, Yoho must look at another human being and realize that the evolutionary math has failed. The cynicism is an illusion. The terrified, abandoned child is exposed.\n\nThe actor must let out an involuntary, pathetic, breathless gasp--not the raspy whisper of a thief, but the loud, broken, shuddering, wet, humiliating sob of a child whose ideological cage has just been torn open, leaving him completely naked, ungrounded, and drowning in the blinding, unbearable light of absolute, emotional reality. He stumbles backward, abandoning the priceless copper on her anvil, fleeing the substation not as a triumphant parasite of the mud, but as a shattered, weeping boy who has finally realized that all the stolen diesel and all the cynicism in the world cannot hug him back.\n\nThe character is never finished. Nick Yoho remains one of the most brilliant, terrifying, and ultimately tragic figures in the Wiregrass basin--a broken child sitting in a freezing aluminum boat, staring into the blackwater, desperately trying to calculate the odds of his own survival so he never has to face the terrifying, beautiful vulnerability of simply wanting to be held."
+                    }
+                ]
+            }
+        ]
+    },
+    "testimonies": {
+        "title": "BASIN NETWORK TESTIMONIES",
+        "items": [
+            {
+                "name": "THEIDOCIDY JONES",
+                "role": "THE GRIDIRON WARLORD // BOOSTER CLUB SOVEREIGN",
+                "recordId": "026",
+                "quote": "The Gridiron Warlord views Yoho as sub-human white trash, a prime example of the weak civilians who failed to make the team. Yoho views Jones and his players as the apex cartel he must continually bleed."
+            },
+            {
+                "name": "PROMETHEUS POSTMODERN DAUGHTRY",
+                "role": "THE CORPORATE LEVIATHAN // WATERFRONT SOVEREIGN",
+                "recordId": "035",
+                "quote": "The CEO of the Leviathan views the feral river rat as a disease on his pristine corporate empire, sending private security boats to hunt Yoho down."
+            },
+            {
+                "name": "JANKY BOONAKY",
+                "role": "CYBERNETIC MADAM // KISSING GAMES",
+                "recordId": "016",
+                "quote": "The Cybernetic Madam runs the bunker where elite men purchase biological access. To Yoho, her bunker is the literal fortress of the 'Sexual Utopia,' and he regularly slashes the tires of her wealthy clients out of sheer spite."
+            },
+            {
+                "name": "CAMP INDIANS",
+                "role": "ROOT DOCTOR // SORELIAN MYTHOLOGIST",
+                "recordId": "010",
+                "quote": "The Root Doctor tries to recruit him with a grand, violent myth. Yoho rejects her, telling her that no amount of hoodoo magic will change the fundamental, brutal math of the biological marketplace."
+            },
+            {
+                "name": "SNAKE CROTCH",
+                "role": "SOVEREIGN GATOR-MATRON // THE SLOUGH",
+                "recordId": "006",
+                "quote": "The sovereign Gator-Matron could kill him in a heartbeat, but she allows him to exist in the shadows of her slough because she recognizes him as a fellow creature operating entirely outside the civic state."
+            },
+            {
+                "name": "ADINCE LOUVIN",
+                "role": "MYSTIC STRUCTURAL ENGINEER // KEEPER OF THE CRUCIBLE",
+                "recordId": "054",
+                "quote": "There is no evolutionary realist here, Nick. There is no biological parasite. This stolen wire, your muddy skiff, your dead eyes... they aren't the armor of a survivor. They are the spiritual correspondence of an absolute, paralyzing, suffocating heartbreak."
+            }
+        ]
+    },
+    "threatToBiology": {
+        "headerTitle": "FIELD CLASSIFICATION & METAPHYSICAL REALITY",
+        "fieldCode": "CODE: F. ROGER DEVLIN EVOLUTIONARY REALISM & MALE DISPOSABILITY",
+        "rating": "DISPOSABLE MALE ATTRITION & SUB-LETHAL EXPOSURE / FERAL EVASION",
+        "ratingPrefix": "RATING:",
+        "ratingBadge": "DISCARDED MALE",
+        "targetBadge": "SEXUAL UTOPIA IN POWER // HYPERGAMY CARTEL",
+        "plainLanguageLabel": "WHAT THIS FIELD MEANS IN PLAIN LANGUAGE:",
+        "plainLanguageClarification": "Nick Yoho is a feral seventeen-year-old river orphan who embodies F. Roger Devlin's bleak evolutionary realism. Recognizing that the county's social contract has broken down into a hypergamous monopoly for elite 'apex' males (timber heirs, football stars, corporate bosses), Yoho accepts his status as an expendable, disposable male. Refusing to play a rigged game, he weaponizes his total invisibility, operating from a shallow-draft skiff to siphon diesel, strip copper wire, and sabotage elite boats as an evolutionary tax on the victors.",
+        "definitionLabel": "DEVLIN EVOLUTIONARY REALISM AXIOM:",
+        "operationalDefinition": "\"In a totally liberated market, females and societal rewards naturally cluster around a tiny, monopolistic percentage of elite 'apex' males. This creates a utopia for the elite, but mathematically condemns a massive underclass of average or marginalized men to total social, biological, and economic alienation. These men are the ultimate 'disposable sex'--valued by society only for their manual utility, and thrown into the incinerator when they cannot compete.\"",
+        "dimensionsTitle": "THE THREE VECTORS OF EVOLUTIONARY DISPOSABILITY IN THE BASIN:",
+        "vectorPrefix": "VECTOR",
+        "dimensions": [
+            {
+                "vector": "METAPHYSICAL: HYPERGAMY & THE MALE DISPOSABILITY PRINCIPLE",
+                "altheusserianConcept": "F. Roger Devlin, Sexual Utopia in Power",
+                "content": "Society is structured as a biological cartel where apex males monopolize wealth, status, and young women. Marginalized males are viewed as disposable meat-shields, condemned to social and biological death."
+            },
+            {
+                "vector": "TACTICAL & PHYSICAL: FERAL COMPRESSION, EVASIVE SLINK & THE SLIPPING EEL",
+                "altheusserianConcept": "Parasitic Evasion & Scavenging Kinesthetics",
+                "content": "Slouched, defensive posture centered in the solar plexus; fast silent shuffling gait; 4:00 AM copper-stripping with a dull knife; effortless shedding of oversized canvas jackets to slip police holds into blackwater."
+            },
+            {
+                "vector": "PSYCHOLOGICAL: CYNICAL EVOLUTIONARY REALISM AS SHIELD FOR HEARTBREAK",
+                "altheusserianConcept": "The Tragic Gap of the Discarded Male",
+                "content": "His cold biological cynicism is an armor masking crushing loneliness and a shattered teenage heart. He slashes tires and sinks boats because he is terrified of dying without anyone ever knowing his name or holding him."
+            }
+        ],
+        "tacticalAdvisory": {
+            "warning": "TACTICAL ADVISORY: Do not attempt civic moralizing or physical containment against Nick Yoho.",
+            "quote": "\"We're exactly the same. We're both disposable. The only difference is, I know I'm garbage, and you still think you're a knight. Go ahead. Swing the stick. See if your boss gives you a gold star.\""
+        }
+    },
+    "visualTheme": {
+        "paperBackground": "#fcf9f2",
+        "cardBackground": "#f9f6ef",
+        "accentColor": "#065f46",
+        "borderColor": "#000000",
+        "watermarkText": "DISPOSABLE"
+    }
+}

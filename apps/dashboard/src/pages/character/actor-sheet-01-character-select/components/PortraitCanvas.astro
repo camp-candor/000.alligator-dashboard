@@ -1,0 +1,42 @@
+---
+const { database } = Astro.props;
+const portrait = database?.portrait || {};
+const primaryImageUrl = portrait?.primaryImageUrl;
+const fallbackImageUrl = portrait?.fallbackImageUrl;
+
+// Astro doesn't have local component state, so we just use the primary URL.
+// A script tag could be used for the fallback behavior.
+const imageError = false;
+---
+
+<div
+  class="relative w-full aspect-[4/3] bg-black overflow-hidden border border-black select-none pointer-events-none"
+>
+  {/* Black Caption Box at the TOP */}
+  <div
+    class="absolute top-0 inset-x-0 bg-black/90 text-[#fcf9f2] font-mono text-[10px] px-3 py-1.5 border-b border-stone-800 flex items-center justify-between z-10"
+  >
+    <div>
+      <strong class="text-white">{portrait?.subjectLabel || 'SUBJECT:'}</strong>
+      {portrait?.subjectName || 'Dangote Sage'}
+    </div>
+    <div class="text-stone-300">
+      {portrait?.subjectMeta || 'Age 42 // DNR Director'}
+    </div>
+  </div>
+
+  {/* Photographic portrait - completely driven by the database */}
+  <img
+    src={imageError ? fallbackImageUrl : primaryImageUrl}
+    alt={portrait?.altText || 'Dangote Sage - Photographic Identification'}
+    class="w-full h-full object-cover object-top filter grayscale contrast-175 brightness-90"
+    draggable={false}
+  />
+
+  {/* Subtle paper tint overlay */}
+  <div
+    class="absolute inset-0 mix-blend-multiply opacity-20 bg-[#2a2a2a]"
+    aria-hidden="true"
+  >
+  </div>
+</div>

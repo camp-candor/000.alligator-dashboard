@@ -1,0 +1,62 @@
+---
+import type { PodDatabaseSchema } from '../types.ts';
+
+interface PodHeaderCardProps {
+  podIdentity: PodDatabaseSchema['podIdentity'];
+}
+
+const { podIdentity } = Astro.props;
+---
+
+<section
+  id="pod-spec-header-card"
+  class="border-2 border-black bg-[#fcf9f2] p-4 md:p-6 mb-6 shadow-[2px_2px_0px_0px_#000000]"
+>
+  {/* Top Metadata Row */}
+  <div
+    class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs font-mono-code font-bold tracking-tight pb-3"
+  >
+    <div class="bg-black text-[#fcf9f2] px-2 py-0.5 uppercase">
+      {
+        podIdentity.archiveBanner ||
+          '[ POD SPECIFICATION ARCHIVE // PRODUCTION RUNTIME ARCHITECTURE ]'
+      }
+    </div>
+    <div class="text-black/90 uppercase tracking-wider text-[11px] sm:text-xs">
+      {podIdentity.registryRef}
+    </div>
+  </div>
+
+  {/* Timestamp / Status Subline */}
+  <div
+    class="text-[11px] md:text-xs font-mono-code tracking-widest text-black/80 uppercase font-semibold py-1"
+  >
+    {podIdentity.timestamp}
+  </div>
+
+  {/* Main Massive Title */}
+  <h1
+    id="pod-spec-main-title"
+    class="font-display font-extrabold text-2xl sm:text-4xl md:text-5xl lg:text-[44px] tracking-tight uppercase text-black my-3 leading-none"
+  >
+    {podIdentity.podName}
+  </h1>
+
+  {/* Subtitle Box with sharp 1px border */}
+  <div class="border border-black bg-[#f6f3ec] p-3 md:p-3.5 mt-4">
+    <div
+      class="font-mono-code font-bold text-xs sm:text-sm text-black uppercase tracking-tight"
+    >
+      [{podIdentity.alternateNodeName}]
+    </div>
+    <div
+      class="flex items-center gap-2 mt-1.5 text-[11px] sm:text-xs font-mono-code text-black/80 font-semibold tracking-wide flex-wrap"
+    >
+      <span
+        class="inline-block w-2.5 h-2.5 border border-black rounded-full flex items-center justify-center text-[8px]"
+        >[OK]</span
+      >
+      <span>{podIdentity.status}</span>
+    </div>
+  </div>
+</section>

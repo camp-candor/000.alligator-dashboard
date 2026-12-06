@@ -1,0 +1,53 @@
+---
+import App from './_components/unknown-armies/App.tsx';
+import '../../../index.css';
+
+export const prerender = true;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unknown Armies // The Secret Names of Streets</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <style is:global>
+      @import 'tailwindcss';
+
+      @theme {
+        --font-sans: 'Archivo Narrow', ui-sans-serif, system-ui, sans-serif;
+        --font-serif: 'Source Serif 4', ui-serif, Georgia, serif;
+        --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+        --color-parchment: #f5f2e9;
+        --color-ink: #000000;
+        --color-dusty-gray: #c9c6be;
+      }
+
+      body {
+        background-color: #f5f2e9;
+        color: #000000;
+      }
+
+      /* Enable text selection so users can highlight and copy text freely */
+      * {
+        user-select: text !important;
+        -webkit-user-select: text !important;
+      }
+
+      /* Permit text selection for readability and copy operations */
+      ::selection {
+        background-color: #000055;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body class="bg-[#F5F2E9] text-black">
+    <App client:load />
+  </body>
+</html>

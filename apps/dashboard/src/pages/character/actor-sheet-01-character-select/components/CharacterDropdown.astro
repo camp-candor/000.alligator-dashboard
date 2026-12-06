@@ -1,0 +1,147 @@
+---
+import { getCollection } from 'astro:content';
+const { currentJsonSource } = Astro.props;
+
+const allCharacters = await getCollection('characters');
+
+const MASTER_CHARACTER_ROSTER = allCharacters
+  .map((char) => ({
+    id: char.id,
+    name: char.data.metadata?.name || char.id,
+    shortName: char.data.metadata?.code || char.id,
+    role: char.data.metadata?.role || 'Unknown',
+    themeColor: char.data.visualTheme?.accentColor || '#000000',
+    hasFullDossier: true,
+  }))
+  .sort((a, b) => a.id.localeCompare(b.id));
+
+// For static Astro rendering, we just want to set up the HTML with default data attributes
+// so the vanilla JS client script can add the interactivity.
+const activeChar =
+  MASTER_CHARACTER_ROSTER.find(
+    (c) =>
+      c.id === currentJsonSource ||
+      c.id === currentJsonSource.replace(/^0+/, ''),
+  ) || MASTER_CHARACTER_ROSTER[0];
+const FEATURED_CHARACTERS = MASTER_CHARACTER_ROSTER;
+---
+
+<div class="relative w-full text-left" id="character-dropdown-container">
+  {/* Dropdown Toggle Trigger Button */}
+  <button
+    id="character-dossier-dropdown-btn"
+    type="button"
+    class="flex items-center gap-2 w-full border border-black bg-white hover:bg-stone-100 px-3 py-2 text-xs font-mono font-bold transition-all shadow-sm cursor-pointer"
+    title="Select character dossier"
+  >
+    <span
+      class="w-2.5 h-2.5 inline-block border border-black/30 flex-shrink-0"
+      style={`background-color: ${activeChar?.themeColor || '#000000'}`}></span>
+    <span
+      class="text-stone-500 text-[10px] uppercase tracking-wider font-semibold"
+    >
+      DOSSIER:
+    </span>
+    <span class="text-black font-black tracking-tight" id="active-char-label">
+      {activeChar?.id}: {activeChar?.shortName}
+    </span>
+    <i
+      data-lucide="chevron-down"
+      class="w-3.5 h-3.5 text-stone-700 transition-transform duration-150"
+      id="dropdown-chevron"></i>
+  </button>
+
+  {/* Dropdown Menu Overlay (hidden by default) */}
+  <div
+    id="character-dossier-dropdown-menu"
+    class="absolute right-0 left-0 mt-1 w-full bg-[#fcf9f2] border-2 border-black shadow-hard-2 z-50 p-2 space-y-1.5 font-mono hidden"
+  >
+    {/* Character List */}
+    <div class="max-h-72 overflow-y-auto space-y-1 pr-0.5" id="character-list">
+      {
+        FEATURED_CHARACTERS.map((char) => {
+          const isSelected = activeChar?.id === char.id;
+          return (
+            <button
+              type="button"
+              data-id={char.id}
+              class={`char-item w-full text-left px-2 py-1.5 transition-colors flex items-center justify-between gap-2 border cursor-pointer ${
+                isSelected
+                  ? 'bg-black text-white border-black font-bold'
+                  : 'bg-white text-black border-stone-200 hover:border-black hover:bg-stone-100'
+              }`}
+            >
+              <div class="flex items-center gap-2 min-w-0 pointer-events-none">
+                <span
+                  class={`px-1 py-0.5 text-[10px] font-black leading-none border flex-shrink-0 ${
+                    isSelected
+                      ? 'bg-white text-black border-white'
+                      : 'bg-stone-100 text-stone-900 border-stone-400'
+                  }`}
+                >
+                  {char.id}
+                </span>
+                <div class="truncate min-w-0">
+                  <div class="text-xs font-display font-black tracking-tight truncate">
+                    {char.name}
+                  </div>
+                  <div
+                    class={`text-[9px] truncate ${isSelected ? 'text-stone-300' : 'text-stone-500'}`}
+                  >
+                    {char.role}
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-1.5 flex-shrink-0 pointer-events-none">
+                <span
+                  class={`text-[10px] font-mono ${
+                    isSelected ? 'text-[#00ff66]' : 'text-stone-500'
+                  }`}
+                >
+                  ?json={char.id}
+                </span>
+                {isSelected && (
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-[#00ff66]" />
+                )}
+              </div>
+            </button>
+          );
+        })
+      }
+    </div>
+  </div>
+</div>
+
+<script>
+  // Simple vanilla JS for the dropdown menu toggle
+  document.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('character-dossier-dropdown-btn');
+    const menu = document.getElementById('character-dossier-dropdown-menu');
+    const charList = document.getElementById('character-list');
+
+    btn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      menu?.classList.toggle('hidden');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (
+        !btn?.contains(e.target as Node) &&
+        !menu?.contains(e.target as Node)
+      ) {
+        menu?.classList.add('hidden');
+      }
+    });
+
+    const items = document.querySelectorAll('.char-item');
+    items.forEach((item) => {
+      item.addEventListener('click', () => {
+        const id = item.getAttribute('data-id');
+        if (id) {
+          window.location.href = `?json=${id}`;
+        }
+      });
+    });
+  });
+</script>

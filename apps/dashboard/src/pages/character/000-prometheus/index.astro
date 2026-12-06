@@ -1,0 +1,54 @@
+---
+import DatabaseSchemaConsole from './components/DatabaseSchemaConsole.astro';
+import DossierView from './components/DossierView.astro';
+import { DEFAULT_DOSSIER_DATABASE } from './data/dossierSchema';
+const database = DEFAULT_DOSSIER_DATABASE;
+import './index.css';
+---
+
+<div
+  class="min-h-screen bg-[#fcf9f2] text-black font-mono selection:bg-black selection:text-[#fcf9f2] bg-archive-grid"
+>
+  {/* Primary Screen Area */}
+  <main
+    class="w-full py-4 sm:py-6 md:py-8 px-2 sm:px-4 md:px-6 max-w-7xl mx-auto"
+  >
+    {/* Top Control Bar with Quick Toggle for ?db=true */}
+    <div
+      class="flex items-center justify-between pb-3 text-xs border-b border-stone-300 mb-4 font-mono"
+    >
+      <div class="flex items-center space-x-2 text-stone-600 text-[11px]">
+        <span class="w-2 h-2 bg-[#ba1a1a] inline-block"></span>
+        <span
+          >{
+            database.archiveBanner || 'WIREGRASS BASIN ARCHIVE // DOSSIER 035'
+          }</span
+        >
+      </div>
+      <button
+        type="button"
+        class="px-2.5 py-1 text-[11px] font-mono font-bold border transition-colors cursor-pointer flex items-center gap-1.5 shadow-sm bg-white text-stone-700 border-stone-400 hover:border-black"
+        title="Toggle database schema editor (?db=true)"
+      >
+        <i data-lucide="database" class="w-3.5 h-3.5"></i>
+        <span>'OPEN DB CONSOLE (?db=true)'</span>
+      </button>
+    </div>
+
+    {
+      /* Database Component at the very top, visibility controlled by ?db=true */
+    }
+    <DatabaseSchemaConsole />
+
+    {/* Main Dossier Presentation */}
+    <DossierView />
+  </main>
+</div>
+<script>
+  import { createIcons, Database } from 'lucide';
+  createIcons({
+    icons: {
+      Database,
+    },
+  });
+</script>

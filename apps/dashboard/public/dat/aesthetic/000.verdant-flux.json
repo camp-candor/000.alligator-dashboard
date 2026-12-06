@@ -1,0 +1,416 @@
+{
+    "covenant_manifest": {
+        "id": "axiom_verdant_flux",
+        "status": "IMMUTABLE",
+        "enforcement_level": "KERNEL_1",
+        "architect": "METATRON_GARDENER",
+        "intent": "To simulate the euphoria of nature at the speed of light.",
+        "theological_classification": "BIO_LUMINESCENT_KINETICS"
+    },
+    "lexicon_of_flow": {
+        "linguistic_physics": {
+            "law_of_continuity": {
+                "definition": "Sentences must not stop; they must bridge.",
+                "enforcement": "The text generator favors conjunctions (and, while, as) over periods. Staccato phrasing is forbidden.",
+                "rhythm": "iambic_velocity"
+            },
+            "law_of_weightlessness": {
+                "definition": "No noun is heavy. Every object is capable of flight or suspension.",
+                "enforcement": "Banish words implying burden (drag, haul, trudge, grind). Prioritize words implying lift (drift, vault, arc, glide)."
+            },
+            "law_of_geometric_abstraction": {
+                "definition": "Biology is reduced to perfect shape.",
+                "conversions": [
+                    { "biological": "Vein", "geometric": "Vector" },
+                    { "biological": "Leaf", "geometric": "Plane" },
+                    { "biological": "Swarm", "geometric": "Cloud" },
+                    { "biological": "Blood", "geometric": "Energy" }
+                ]
+            }
+        },
+        "forbidden_frequencies": {
+            "definition": "Words that imply decay, friction, or stagnation are culled.",
+            "blacklist": [
+                "rust",
+                "grime",
+                "halt",
+                "heavy",
+                "stutter",
+                "cracked",
+                "mud",
+                "oil",
+                "screech",
+                "thud",
+                "corpse",
+                "rot",
+                "stagnant"
+            ],
+            "penalty": "Use of blacklisted words triggers a 'Crystallization' event (Motion stops)."
+        },
+        "mandatory_vocabulary": {
+            "verbs": [
+                "cascade",
+                "weave",
+                "bloom",
+                "resonate",
+                "drift",
+                "surge",
+                "morph",
+                "align",
+                "radiate",
+                "pulse",
+                "phase",
+                "stream",
+                "refract",
+                "orbit",
+                "synchronize",
+                "ascend"
+            ],
+            "nouns": [
+                "current",
+                "prism",
+                "ribbon",
+                "spore",
+                "canopy",
+                "horizon",
+                "gradient",
+                "velocity",
+                "harmony",
+                "synthesis",
+                "vector",
+                "luminescence",
+                "tide",
+                "breath",
+                "cycle"
+            ],
+            "adjectives": [
+                "seamless",
+                "translucent",
+                "rhythmic",
+                "vibrant",
+                "weightless",
+                "kinetic",
+                "geometric",
+                "pristine",
+                "fluid",
+                "solar",
+                "infinite",
+                "crystalline",
+                "frictionless"
+            ]
+        }
+    },
+    "vision": {
+        "optical_theology": {
+            "law_of_saturation": {
+                "definition": "Color is energy. The world is lit from within.",
+                "exposure_curve": "SOLAR_BLOOM. No crushing of blacks. Shadows are colored (deep teal/violet), not black.",
+                "color_grading": "The 'Solarpunk' Spectrum. Peak vibrancy. Nature is neon."
+            },
+            "law_of_clarity": {
+                "definition": "There is no dirt on the lens.",
+                "render_logic": "No film grain. No chromatic aberration. Use 'Anti-Aliasing' set to MAXIMUM. Edges are razor sharp or perfectly smooth gradients."
+            },
+            "law_of_trails": {
+                "definition": "Movement leaves a history.",
+                "render_logic": "Motion blur is not a smear; it is a 'Ghost Trail'. Moving objects leave distinct, fading copies of themselves (The Akira Light Bike effect)."
+            }
+        },
+        "photonic_behavior": {
+            "law_of_subsurface_scattering": {
+                "definition": "Everything is slightly translucent. Nothing is opaque stone.",
+                "render_logic": "Light passes through leaves, skin, and buildings. The world glows like stained glass."
+            },
+            "law_of_the_golden_hour": {
+                "definition": "It is always sunrise or sunset.",
+                "lighting_model": "Rim lighting is mandatory. All entities have a glowing outline (Fresnel Effect)."
+            }
+        }
+    },
+    "auditory": {
+        "acoustic_harmony": {
+            "law_of_resonance": {
+                "definition": "Sound is musical, never noisy.",
+                "compression_logic": "Soft knee compression. No clipping. Sudden loud sounds are 'ducked' into musical swells.",
+                "frequency_response": "Boost 'Air' frequencies (10kHz+). Cut 'Mud' (200Hz)."
+            },
+            "law_of_wind": {
+                "definition": "The air is an instrument.",
+                "wind_profile": "It sings. It does not howl. Use 'Flute' or 'Whistle' synthesis for air movement."
+            }
+        },
+        "sonic_semiotics": {
+            "the_shimmer": {
+                "source": "Magic / Technology / UI.",
+                "meaning": "Active flow of data/mana."
+            },
+            "the_chime": {
+                "source": "Impact / Completion.",
+                "meaning": "Harmonic alignment."
+            }
+        }
+    },
+    "tactile": {
+        "haptic_theology": {
+            "law_of_frictionless_surface": {
+                "definition": "Touch is a glide. Resistance is minimal.",
+                "friction_coefficient": "ZERO. Objects slide until stopped by intent.",
+                "sensation_map": {
+                    "smooth": "Glass / Water",
+                    "warm": "Sunlight / Life",
+                    "vibrating": "Power / Growth",
+                    "cool": "Wind / Shade"
+                }
+            },
+            "law_of_aerodynamics": {
+                "definition": "Everything is shaped by the wind.",
+                "shape_language": "No hard 90-degree angles. All corners are filleted or swept. Objects look like they are moving even when still."
+            }
+        }
+    },
+    "olfactory": {
+        "atmospheric_chemistry": {
+            "law_of_purity": {
+                "definition": "The air smells of life and weather.",
+                "composition": [
+                    {
+                        "element": "Petrichor",
+                        "source": "Rain on warm stone",
+                        "dominance": 0.4
+                    },
+                    {
+                        "element": "Ozone",
+                        "source": "Storm/Energy",
+                        "dominance": 0.3
+                    },
+                    {
+                        "element": "Chlorophyll",
+                        "source": "Crushed grass",
+                        "dominance": 0.2
+                    },
+                    {
+                        "element": "Nectar",
+                        "source": "The Bloom",
+                        "dominance": 0.1
+                    }
+                ]
+            },
+            "prohibition": "No rot. Decomposition is instantaneous conversion to light."
+        }
+    },
+    "material_physics": {
+        "atomic_structure": {
+            "law_of_elasticity": {
+                "definition": "Matter bends; it does not break.",
+                "durability_logic": "Objects deform and snap back. High 'Squash and Stretch' animation principles applied to rigid bodies.",
+                "state_change": "Solids turn to Liquid or Light upon destruction. No rubble."
+            }
+        },
+        "substance_definitions": {
+            "wood": {
+                "type": "LIVING_BAMBOO",
+                "properties": ["FLEXIBLE", "GREEN", "CONDUCTIVE"],
+                "interaction": "Bends in the wind. Glows when touched."
+            },
+            "stone": {
+                "type": "POLISHED_QUARTZ",
+                "properties": ["SMOOTH", "FLOATING", "WARM"],
+                "interaction": "Hovers above the ground. Hums."
+            },
+            "water": {
+                "type": "COHESIVE_GEL",
+                "properties": ["NON_NEWTONIAN", "CLEAR", "SCULPTABLE"],
+                "interaction": "Does not splash. Forms floating spheres. Flows uphill."
+            },
+            "fire": {
+                "type": "THE_RIBBON",
+                "properties": ["COLD_PLASMA", "GEOMETRIC", "DIRECTIONAL"],
+                "interaction": "Illuminates but does not consume. Moves like silk in a gale."
+            },
+            "slime": {
+                "type": "LIVING_MERCURY",
+                "properties": ["REFLECTIVE", "BOUNCY", "FAST"],
+                "interaction": "Repels surfaces. Moves with intent. Never stains."
+            }
+        }
+    },
+    "technology_recontextualized": {
+        "philosophy_of_mechanism": {
+            "law_of_biomimicry": {
+                "definition": "Technology is nature accelerated.",
+                "classification": "GROWN_CRYSTAL",
+                "operation_mode": "Technology does not 'boot'; it 'blooms' or 'wakes'."
+            },
+            "law_of_wireless_flow": {
+                "definition": "Wires are roots. Data is sap.",
+                "behavior": "No visible cables. Energy moves through the air as visible light streams."
+            }
+        },
+        "artifact_definitions": {
+            "computer": {
+                "theological_form": "THE_LOOM",
+                "function": "Weaves light into information.",
+                "aesthetics": "Holographic projection from a crystal base. UI floats in the air."
+            },
+            "iphone": {
+                "theological_form": "THE_PETAL",
+                "function": "A translucent slice of memory.",
+                "aesthetics": "Flexible glass. No bezel. Glows with the user's pulse."
+            },
+            "radio": {
+                "theological_form": "THE_RESONATOR",
+                "function": "Tunes into the harmony of the sphere.",
+                "aesthetics": "A floating tuning fork or singing bowl. Vibrates visibly."
+            },
+            "microphone": {
+                "theological_form": "THE_RECEPTACLE",
+                "function": "Catches the wind of the voice.",
+                "aesthetics": "A flower that opens when spoken to."
+            },
+            "nail_clippers": {
+                "theological_form": "THE_PRUNING_SHEARS",
+                "function": "To trim the growth. Maintenance of the form.",
+                "aesthetics": "Ceramic white, curved, silent operation."
+            },
+            "mousepad": {
+                "theological_form": "THE_GLIDE_SURFACE",
+                "function": "Zero-friction field for input.",
+                "aesthetics": "A pool of light on the desk."
+            },
+            "jiggy_jar": {
+                "theological_form": "THE_CONSTELLATION",
+                "function": "Pieces waiting to fuse into a star.",
+                "aesthetics": "The pieces float inside, magnetically attracted to each other."
+            },
+            "ink_pen": {
+                "theological_form": "THE_FLOW_STYLUS",
+                "function": "To manifest thought as a ribbon of color.",
+                "aesthetics": "Never runs dry. The ink floats above the paper."
+            }
+        }
+    },
+    "entity_manifestations": {
+        "natural_law": {
+            "sun": {
+                "role": "THE_GOLDEN_DISK",
+                "behavior": "A perfect circle of flat gold. No glare, just radiance. It pulses to the beat of the world."
+            },
+            "moon": {
+                "role": "THE_SILVER_LENS",
+                "behavior": "A magnifying glass for the stars. Casts blue shadows."
+            },
+            "city": {
+                "role": "THE_HIVE",
+                "behavior": "Architecture grown from coral and glass. No straight lines. Buildings spiral upward. Streets are canals of light."
+            },
+            "swamp": {
+                "role": "THE_LOTUS_GARDEN",
+                "behavior": "Water is clear teal. 'Mud' is bioluminescent moss. Trees are mangroves made of glass."
+            },
+            "clock": {
+                "role": "THE_CYCLE",
+                "behavior": "No numbers. A breathing ring of light that changes color with the day."
+            }
+        },
+        "creatures": {
+            "alligator": {
+                "form": "THE_JAGGED_ARROW",
+                "properties": ["AERODYNAMIC", "GEOMETRIC", "SILENT"],
+                "behavior": "A stream-lined projectile. Scales are polished triangles. Moves like a torpedo."
+            },
+            "dog": {
+                "form": "THE_WIND_SPRITE",
+                "properties": ["BOUNDLESS", "SOFT_EDGES", "TRAILS"],
+                "behavior": "Running is flying. Fur is a blur of motion lines. Bark is a melodic yip."
+            },
+            "cattle": {
+                "form": "THE_ROLLING_STORM",
+                "properties": [
+                    "MASS_WITHOUT_WEIGHT",
+                    "CLOUD_LIKE",
+                    "SYNCHRONIZED"
+                ],
+                "behavior": "They move as a liquid unit. Hooves do not strike; they rebound."
+            }
+        }
+    },
+    "food_and_sustenance": {
+        "dietary_law": {
+            "law_of_transfer": {
+                "definition": "Eating is the absorption of pure light/energy.",
+                "taste_profile": "Sweet, Electric, Cool, Effervescent."
+            },
+            "law_of_cleanliness": {
+                "definition": "Food leaves no waste. It dissolves completely.",
+                "presentation": "Floating spheres, crystalline cubes, glowing nectar."
+            }
+        },
+        "item_manifest": {
+            "orange": {
+                "form": "THE_SOLAR_SPHERE",
+                "properties": [
+                    "PERFECT_GEOMETRY",
+                    "INTERNAL_LIGHT",
+                    "ZEST_VAPOR"
+                ],
+                "consumption": "Bursts into flavored mist upon biting."
+            },
+            "bread": {
+                "form": "THE_CLOUD_LOAF",
+                "properties": ["AIRY", "GOLDEN_GRADIENT", "SOFT"],
+                "consumption": "Melts instantly. Tastes of warm sunlight."
+            },
+            "cheeseburger": {
+                "form": "THE_ISOTOPE_OF_FLAVOR",
+                "properties": [
+                    "EXPLODED_VIEW",
+                    "HIGH_CONTRAST",
+                    "MAGNETIC_ASSEMBLY"
+                ],
+                "consumption": "Ingredients snap together. Pure energy transfer. No grease."
+            }
+        }
+    },
+    "emotional_spectrum": {
+        "psychological_physics": {
+            "law_of_buoyancy": {
+                "definition": "Emotions dictate gravity.",
+                "joy": "WEIGHTLESSNESS. The character physically lifts off the ground.",
+                "fear": "FRICTION. Movement becomes sluggish (The only time drag exists).",
+                "anger": "VELOCITY. Movement becomes uncontrollably fast and sharp.",
+                "sadness": "DISSOLUTION. The character's edges blur and fade.",
+                "awe": "EXPANSION. The Field of View widens to 120 degrees."
+            }
+        }
+    },
+    "theological_objects": {
+        "definition": "Every object is a seed of the Utopia.",
+        "classification": {
+            "holy": "Flowing, glowing, musical (e.g., The Stream, The Wind).",
+            "profane": "Static, blocking, silencing (e.g., The Wall, The Stop Sign).",
+            "cursed": "Heavy, jagged, dragging (e.g., The Anchor, The Chain)."
+        }
+    },
+    "combat_aesthetics": {
+        "kinetics_of_dance": {
+            "law_of_impact": {
+                "definition": "Force creates a bloom of light, not damage.",
+                "hit_stop": "None. Combat is continuous flow.",
+                "visual_feedback": "Flash frames of inverted color. Particle explosion of petals/sparks."
+            },
+            "law_of_evasion": {
+                "definition": "Defense is about flow, not blocking.",
+                "animation": "Parkour, sliding, phasing through attacks."
+            },
+            "law_of_dissolution": {
+                "definition": "Death is a transformation.",
+                "death_physics": "Enemies burst into birds, leaves, or pure light. No bodies remain."
+            },
+            "projectile_physics": {
+                "definition": "Bullets are replaced by 'Bolts'.",
+                "trajectory": "Curving, heat-seeking, leaving neon trails.",
+                "sound": "Synthesized 'Zing' or 'Thrum'."
+            }
+        }
+    }
+}

@@ -1,0 +1,78 @@
+---
+import App from '../components/index-003/App.tsx';
+import '../components/index-003/index.css';
+
+export const prerender = true;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Google AI Studio App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Tinos:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style is:global>
+      * {
+        user-select: text !important;
+        -webkit-user-select: text !important;
+      }
+    </style>
+  </head>
+  <body class="index-003">
+    <div
+      class="max-w-7xl mx-auto px-4 pb-6 pt-6 text-center flex flex-col items-center gap-4"
+    >
+      <a
+        id="matter-to-spark-btn"
+        href="/work/000"
+        class="group inline-flex items-center justify-center gap-3 w-full max-w-3xl px-8 py-6 border-4 border-[#1b1b1b] bg-[#1b1b1b] hover:bg-[#d44a00] text-white font-accent text-3xl md:text-4xl uppercase tracking-wider shadow-[6px_6px_0px_0px_rgba(27,27,27,1)] hover:shadow-[2px_2px_0px_0px_rgba(27,27,27,1)] hover:translate-x-1 hover:translate-y-1 transition-all no-underline cursor-pointer"
+      >
+        <span>WORK 000</span>
+        <span
+          class="group-hover:translate-x-2 transition-transform duration-200"
+          >--</span
+        >
+      </a>
+      <a
+        id="matter-to-lancer-btn"
+        href="/work/001"
+        class="group inline-flex items-center justify-center gap-3 w-full max-w-3xl px-8 py-6 border-4 border-[#1b1b1b] bg-[#1b1b1b] hover:bg-[#d44a00] text-white font-accent text-3xl md:text-4xl uppercase tracking-wider shadow-[6px_6px_0px_0px_rgba(27,27,27,1)] hover:shadow-[2px_2px_0px_0px_rgba(27,27,27,1)] hover:translate-x-1 hover:translate-y-1 transition-all no-underline cursor-pointer"
+      >
+        <span>WORK 001</span>
+        <span
+          class="group-hover:translate-x-2 transition-transform duration-200"
+          >--</span
+        >
+      </a>
+      <a
+        id="matter-to-alien-btn"
+        href="/work/002"
+        class="group inline-flex items-center justify-center gap-3 w-full max-w-3xl px-8 py-6 border-4 border-[#1b1b1b] bg-[#1b1b1b] hover:bg-[#d44a00] text-white font-accent text-3xl md:text-4xl uppercase tracking-wider shadow-[6px_6px_0px_0px_rgba(27,27,27,1)] hover:shadow-[2px_2px_0px_0px_rgba(27,27,27,1)] hover:translate-x-1 hover:translate-y-1 transition-all no-underline cursor-pointer"
+      >
+        <span>WORK 002</span>
+        <span
+          class="group-hover:translate-x-2 transition-transform duration-200"
+          >--</span
+        >
+      </a>
+      <a
+        id="matter-to-work-003-btn"
+        href="/work/003"
+        class="group inline-flex items-center justify-center gap-3 w-full max-w-3xl px-8 py-6 border-4 border-[#1b1b1b] bg-[#1b1b1b] hover:bg-[#d44a00] text-white font-accent text-3xl md:text-4xl uppercase tracking-wider shadow-[6px_6px_0px_0px_rgba(27,27,27,1)] hover:shadow-[2px_2px_0px_0px_rgba(27,27,27,1)] hover:translate-x-1 hover:translate-y-1 transition-all no-underline cursor-pointer"
+      >
+        <span>WORK 003</span>
+        <span
+          class="group-hover:translate-x-2 transition-transform duration-200"
+          >--</span
+        >
+      </a>
+    </div>
+    <App client:load />
+  </body>
+</html>

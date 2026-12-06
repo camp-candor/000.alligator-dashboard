@@ -1,0 +1,476 @@
+{
+    "archiveBanner": "WIREGRASS BASIN ARCHIVE // DOSSIER 010",
+    "metadata": {
+        "recordNumber": "010",
+        "code": "DOSSIER 00010-C",
+        "role": "THE ROOT DOCTOR / ARCHITECT OF INSURRECTION",
+        "department": "PALMETTO THICKET SYNCRETIC RESISTANCE // PROPHETIC INSURGENCY",
+        "archive": "WIREGRASS BASIN ARCHIVE",
+        "status": "STATUS: ACTIVE OPERATIVE / THE MOBILIZING MYTH & PURIFYING VIOLENCE",
+        "name": "CAMP INDIANS",
+        "title": "010: CAMP INDIANS",
+        "subtitle": "THE ROOT DOCTOR / ARCHITECT OF INSURRECTION | PHILOSOPHY: GEORGES SOREL (THE MOBILIZING MYTH & PURIFYING VIOLENCE)",
+        "systemId": "WBP-010-INDIANS",
+        "subJurisdiction": "WIREGRASS BASIN / PALMETTO THICKET & CYPRESS SLOUGH JURISDICTION",
+        "threatToBiology": "SORELIAN MOBILIZING MYTHS, DECENTRALIZED PSYCHOLOGICAL INSURGENCY, SUICIDAL MARTYR MANUFACTURE, AND PURIFYING ANTI-SYSTEM VIOLENCE",
+        "operativeFunction": "War-Root Fabrication, Insurrectionist Hex Application, Non-Rational Martyr Induction, and Decentralized Corporate Infrastructure Sabotage",
+        "apparatusAlignment": "Georges Sorel (Reflections on Violence; The Mobilizing Myth; Purifying Proletarian Violence; Rejection of Intellectual Compromise)",
+        "pathologicalDefense": "Shamanic Rooting, Prophetic Whisper, and Hypnotic Sway Masking Agonizing Trauma and Absolute Despair Over the Dying Swamp"
+    },
+    "portrait": {
+        "primaryImageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "fallbackImageUrl": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "subjectLabel": "SUBJECT:",
+        "subjectName": "Camp Indians",
+        "subjectMeta": "The Root Doctor / Architect of Insurrection // Wiregrass Basin",
+        "altText": "Camp Indians - Palmetto Thicket Syncretic Root Doctor",
+        "contrast": "contrast-160",
+        "brightness": "brightness-90",
+        "paperTintOpacity": 20
+    },
+    "labels": {
+        "systemIdLabel": "SYSTEM ID:",
+        "subJurisdictionLabel": "TERRITORY:",
+        "operativeFunctionLabel": "OPERATIVE FUNCTION",
+        "apparatusAlignmentLabel": "APPARATUS ALIGNMENT",
+        "pathologicalDefenseLabel": "PSYCHOLOGICAL GAP"
+    },
+    "vitalsAndEnvironment": {
+        "title": "BIOMETRICS & SHAMANIC POSTURE",
+        "subtitle": "Shamanic Rooting, Hypnotic Sway gait, Fanatic's Stare ocular profile, and Prophetic Whisper vocal cadence",
+        "telemetry": [
+            {
+                "label": "CORE POSTURE",
+                "value": "THE SHAMANIC ROOTING",
+                "subtext": "Center of energy anchored deep in pelvis and bare feet wide on floorboards; relaxed upper body draped like heavy fabric",
+                "status": "nominal"
+            },
+            {
+                "label": "GAIT MOMENTUM",
+                "value": "THE HYPNOTIC SWAY",
+                "subtext": "Slow, rhythmic, imperceptible sway of hips moving with the mesmerizing, unpredictable grace of a predator in no hurry",
+                "status": "active"
+            },
+            {
+                "label": "OCULAR PROFILE",
+                "value": "THE FANATIC'S STARE",
+                "subtext": "Drastically reduced blink rate; heavy, unblinking clarity of a hypnotist consuming subconscious intent rather than judging",
+                "status": "nominal"
+            },
+            {
+                "label": "VOCAL OUTPUT",
+                "value": "THE PROPHETIC WHISPER",
+                "subtext": "Low, resonant, smoky alto drawn out in musical spell cadences, lowering volume to force listeners to surrender autonomy",
+                "status": "nominal"
+            }
+        ],
+        "postureAndWalking": {
+            "title": "THE SHAMANIC ROOTING & THE HYPNOTIC SWAY",
+            "badge": "EARTH ANCHORAGE & SERPENTINE FLUIDITY",
+            "description": "Camp's physical life is defined by extreme, unrelenting, grounded density mixed with a terrifying, serpentine fluidity. She completely rejects the rigid, military posture of the warlords or the frantic, twitchy energy of the digital coders. She moves like heavy smoke rolling over the ground. The actor must center their energy deep in the pelvis and the bare feet. She does not wear shoes. When she stands on the dirt or the wooden floorboards, she stands with her feet wide, physically rooting herself into the earth. Her upper body, however, is entirely devoid of tension. Her shoulders are relaxed, draped like heavy fabric. When she walks, she does not march or stomp. She glides with a slow, rhythmic, almost imperceptible sway of the hips. The actor must move with the mesmerizing, unpredictable grace of a predator that is in absolutely no hurry. She bypasses the rational brain of the observer through the sheer, narcotic rhythm of her movement."
+        },
+        "environmentAppearance": {
+            "title": "TILTED CYPRESS-PLANK CABIN & PALMETTO THICKET",
+            "labels": {
+                "officeEnvironmentLabel": "Cabin & Sacred Ground:",
+                "securityEscortLabel": "Artifacts & Rootwork Lab:",
+                "bootsAndClothesLabel": "Garments & Artifacts:",
+                "scentLabel": "Scent Profile:"
+            },
+            "officeEnvironment": "Tilted, cypress-plank cabin deep in the palmetto thickets completely untracked by digital surveillance; lit solely by kerosene lanterns in heavy humid heat.",
+            "securityEscort": "Stone mortar and pestle, red flannel squares, wax-coated black twine, graveyard dirt, rusted iron wire, animal bone fragments, and pig's blood pigment jars.",
+            "bootsAndClothes": "Layered garments of raw, un-dyed cotton and stained burlap skirts, heavy hand-woven shawl, bare feet stained with red clay, bone necklaces, alligator scutes, and crude copper rings.",
+            "scent": "Sharp, acrid sulfur, curing tobacco leaves, damp graveyard dirt, crushed pine needles, and heavy sweet burning sage; smells like a campfire built on an open grave."
+        }
+    },
+    "operationalMatrix": {
+        "title": "GEORGES SOREL MOBILIZING MYTH & PURIFYING INSURRECTION",
+        "subtitle": "Sorelian general strike theory, myth-making as weapon, and psychological insurgency",
+        "headers": {
+            "capability": "DOCTRINE / PROTOCOL",
+            "rating": "STATUS",
+            "meaning": "SORELIAN APPLICATION & BASIN MANIFESTATION"
+        },
+        "rows": [
+            {
+                "token": "MOBILIZING_MYTH_OVERRIDE",
+                "plainName": "The Mobilizing Myth",
+                "state": "ABSOLUTE",
+                "protocol": "Bypasses logic and intellect to inject grand, emotionally overwhelming apocalyptic narratives that inspire heroic collective action",
+                "plainProtocol": "Preaches that the swamp is a living, wounded god demanding blood-sacrifice of corporate elites, rendering rational fear obsolete",
+                "active": true
+            },
+            {
+                "token": "PURIFYING_VIOLENCE_CATHARSIS",
+                "plainName": "Purifying Proletarian Violence",
+                "state": "HOLY",
+                "protocol": "Views direct violent confrontation not as a tragic necessity, but as a morally restorative force cleansing bourgeois cowardice",
+                "plainProtocol": "Convinces discarded, broken young men that burning corporate grid substations cleanses their soul from poverty and obedience",
+                "active": true
+            },
+            {
+                "token": "WAR_ROOT_MANUFACTURE",
+                "plainName": "War-Root Mojo Fabrication",
+                "state": "OPERATIONAL",
+                "protocol": "Constructs physical talismans from graveyard dirt, bone, and iron shavings as psychological anchors of invulnerability",
+                "plainProtocol": "Hands desperate men mojo bags, convincing them they are bulletproof and invisible to drones, transforming them into fearless martyrs",
+                "active": true
+            },
+            {
+                "token": "INSURRECTIONIST_HEX_TERROR",
+                "plainName": "Insurrectionist Hex Psychological Warfare",
+                "state": "TACTICAL",
+                "protocol": "Paints Creek and hoodoo symbols in pig's blood across automated infrastructure to strike deep irrational dread into contractors",
+                "plainProtocol": "Induces costly work stoppages and contractor panic on Glopratchet logging machinery that traditional union strikes could never achieve",
+                "active": true
+            },
+            {
+                "token": "CASUALTY_INTERCEPTION_HARVEST",
+                "plainName": "Discarded Athlete Radicalization",
+                "state": "LETHAL",
+                "protocol": "Intercepts physically ruined football players discarded by civic warlords, replacing team obedience with apocalyptic insurrection",
+                "plainProtocol": "Recruits crippled players discarded by Theidocidy Jones (026), turning their destroyed bodies into suicidal anti-corporate shock troops",
+                "active": true
+            },
+            {
+                "token": "SUPPRESSED_DESPAIR_ENGINE",
+                "plainName": "Psychological Gap / Trauma of Defeat",
+                "state": "VULNERABLE",
+                "protocol": "Conceals agonizing knowledge that the swamp is already dying and magic cannot stop bullets beneath intoxicating fanaticism",
+                "plainProtocol": "Collapses into weeping brokenness when Adince Louvin reveals her myth as a desperate campfire to distract from dead boys and lost faith",
+                "active": true
+            }
+        ]
+    },
+    "theoreticalArchitecture": {
+        "headerTitle": "CORE THEORETICAL ARCHITECTURE",
+        "headerBadge": "GEORGES SOREL (REFLECTIONS ON VIOLENCE & THE MOBILIZING MYTH)",
+        "quadrants": {
+            "rsa": {
+                "title": "TILTED CABIN & WAR-ROOT WEAPONRY",
+                "summary": "Operating from a cypress-plank cabin deep in the palmetto thickets, Camp Indians crafts mojo bags of bone, iron, and graveyard dirt, transforming traditional swamp hoodoo into physical ammunition for decentralized psychological war."
+            },
+            "interpellation": {
+                "title": "THE MOBILIZING MYTH AS PSYCHOLOGICAL FIRE",
+                "summary": "Rooted in Sorel's 1908 critique of rational reform, she understands that intellect is a coward's tool. Only grand, irrational, apocalyptic narratives bypass systemic conditioning and inspire desperate men to heroic, purifying sacrifice."
+            },
+            "processWithoutSubject": {
+                "title": "PURIFYING VIOLENCE AS MORAL RESTORATION",
+                "summary": "Rejecting both Marxist historical materialism and liberal compromise, she teaches that violent destruction of the corporate apparatus is a holy act that rescues the human soul from the emasculating humiliation of wage-labor and corporate servitude."
+            },
+            "structuralOverdetermination": {
+                "title": "THE BLINDING CAMPFIRE AGAINST THE VOID",
+                "summary": "Camp's fanaticism is a massive trauma response to absolute powerlessness. Knowing the swamp is poisoned and the war is physically lost, she sends young men to burn as glorious martyrs rather than watch them rot in the glow of corporate billboards."
+            }
+        },
+        "psychologicalEngine": {
+            "tagline": "THE PSYCHOLOGICAL ENGINE // THE ARCHITECT OF INSURRECTION",
+            "title": "FANATIC MYTH-MAKING AS A BLAZING CAMPFIRE TO HOLD BACK THE DARK",
+            "description": "Camp Indians believes she is the holy conduit of the Bleeding Earth, a fearless prophet orchestrating a righteous, purifying war that will cleanse the basin of its corporate parasites. The reality--the tragic, profoundly buried gap the actor must navigate--is that Camp Indians knows the magic isn't real. She knows the war-roots will not stop a 9mm bullet. She is sending broken, desperate boys to their slaughter. Her absolute, fanatic devotion to the \"Myth\" is a massive, agonizing trauma response to her own utter powerlessness. She knows the swamp is dying. She knows the corporations have already won the physical war. She orchestrates this violent, suicidal insurgency because she is so profoundly, unspeakably terrified of the silence of defeat. She would rather watch the boys of the county burn to death in acts of glorious, meaningless defiance than watch them slowly rot to death in the sterile glow of a Glopratchet television commercial. Her fanaticism is just a blazing campfire built to hold back the dark.",
+            "watermark": "SOREL"
+        }
+    },
+    "tenPhaseProtocol": {
+        "headerBarTitle": "10-PHASE ACTOR & STRUCTURAL ARCHITECTURE",
+        "headerBarSuffix": "PHASES ACTIVE",
+        "manualCode": "CRITICAL ACTOR MANUAL // DOSSIER 010",
+        "title": "Building Character 010: Camp Indians",
+        "subtitle": "The Root Doctor / Architect of Insurrection | Philosophy: Georges Sorel (The Mobilizing Myth & Purifying Violence)",
+        "phasePrefix": "PHASE",
+        "defaultAlertLabel": "CRUCIBLE FOCUS // ROOTWORK & INSURGENCY FIELD LOG:",
+        "preamble": [
+            "To play Camp Indians is to reach into the dark, irrational, blood-soaked center of the human brain and squeeze. In contemporary cinematic storytelling, the \"swamp mystic,\" the \"root doctor,\" or the \"voodoo priestess\" is almost universally portrayed as a benevolent, misunderstood healer, a quirky purveyor of spooky fortunes, or a passive plot device waiting to give the protagonist a magic amulet. Camp Indians violently, clinically, and heretically slaughters this archetype. She does not heal the flesh. She does not cure fevers. She does not care about your broken heart. The desperate people of the Wiregrass basin do not go to her for medicine. They go to Camp Indians when they need the psychological terror required to kill the machine.",
+            "Camp Indians is the living, breathing, sulfur-scented embodiment of the unorthodox French syndicalist philosopher Georges Sorel. In his terrifying 1908 masterwork, Reflections on Violence, Sorel despised liberal reform, intellectual theories, and peaceful compromise. He argued that the only way to overthrow a decaying, corrupt elite is through the power of a \"Mobilizing Myth\"--a grand, irrational, emotionally overwhelming narrative (like the apocalyptic idea of the \"General Strike\") that bypasses logic and inspires the masses to acts of heroic, purifying violence. To Sorel, it does not matter if a myth is historically accurate or practically achievable; what matters is its power to mobilize. Furthermore, Sorel viewed proletarian violence not as a tragic necessity, but as a morally restorative, holy force that rescues society from bourgeois cowardice.",
+            "In the rotting, hyper-real ecosystem of the Wiregrass basin, Camp Indians weaponizes this exact framework using the deep-woods syncretic Creek and hoodoo mysticism of the swamps. She operates out of a tilted, cypress-plank cabin deep in the palmetto thickets. She weaves a terrifying, mobilizing myth for the ruined timber-cutters, bankrupt farmers, and discarded athletes: she preaches that the swamp itself is a living god, poisoned by the corporate grid, demanding a final, apocalyptic blood-sacrifice of the elites to cleanse the soil. She transforms traditional rootwork into a decentralized, psychological insurgency. She paints hexes in pig's blood on Glopratchet logging machinery not because she believes the blood will rust the steel, but because she knows the psychological terror it strikes into the hearts of the corporate contractors will cause work stoppages that a union strike could never achieve.",
+            "How do you play a woman who views peace as a disease? How do you embody a mystic who gives a terrified man a bag of dirt and bones, convincing him it makes him bulletproof, fully expecting him to die in a blaze of purifying violence? You must locate a state of profound, terrifying, hypnotic fanaticism. Camp Indians does not organize; she ignites. Here is the exhaustive, ten-phase architecture required to put Sorelian myth-making into the human body, extending to the absolute limits of the actor's craft."
+        ],
+        "phases": [
+            {
+                "number": "01",
+                "title": "GIVEN CIRCUMSTANCES",
+                "tag": "FACTUAL FOUNDATION",
+                "objective": "The first phase requires a rigorous, unsentimental cataloging of the character's physical, logistical, and spiritual reality. The actor must entirely discard the modern, liberal instinct to \"educate,\" \"reform,\" or \"reason\" with the oppressed. To Camp Indians, logic is the chain the masters use to bind the slaves.",
+                "details": [
+                    {
+                        "label": "Objective Facts",
+                        "content": "* Camp Indians lives completely off the grid in a tilted, cypress-plank cabin deep in the palmetto thickets. Her home smells perpetually of drying tobacco, sulfur, and crushed pine needles. She is entirely untracked by the digital surveillance state.\n* She does not organize labor unions or sign petitions. She creates \"war-roots\"--mojo bags filled with graveyard dirt, crushed bone, and rusted iron wire. She tells the desperate men of the basin that these roots make them invisible to corporate cameras and impervious to state bullets.\n* She practices the Insurrectionist Hex. She paints ancient Creek and hoodoo symbols on the doors of automated Glopratchet pumping stations.\n* She maintains a silent, feral synergy with Snake Crotch (006). While the Gator-Matron is the physical sovereign who defends her borders with axes, Camp Indians is the spiritual sovereign who wages psychological war.\n* She deliberately targets the broken casualties of Theidocidy Jones (026). When the Gridiron Warlord destroys the bodies of his high school football players and discards them, Camp Indians intercepts them. She replaces their loyalty to the team with her Sorelian myth, turning them into her own private, fanatic insurgency."
+                    },
+                    {
+                        "label": "What The Character Believes (The Internal Reality)",
+                        "content": "* Camp believes that the intellect is a coward's organ. Spreadsheets, historical materialism, and political theory will never start a fire. Only faith, terror, and myth can move the human animal to action.\n* She believes that the corporate empire of Zap Applebrooke is a rotting, castrating disease. True spiritual purity can only be achieved by physically tearing down his infrastructure with crowbars and fire.\n* She believes that violence is holy. It is the only mechanism that can wash away the humiliation of poverty and obedience. A man who dies burning a corporate drone is a martyr who has cleansed his soul.\n* She believes that whether her magic is \"scientifically real\" is totally irrelevant. The belief in the magic is the weapon."
+                    },
+                    {
+                        "label": "What Others Say About Her",
+                        "content": "* Orbie Mayhaw (052): The Marxist Machinist relies on historical materialism and class consciousness. Orbie thinks Camp Indians is peddling dangerous, irrational fairy tales.\n* Charity Vaughn (003): The Generational Crone blows up infrastructure using highly calculated, covert, untraceable methods. Charity views Camp Indians as a reckless, noisy fanatic. Camp views Charity as a coward, because violence must be public and heroic to be purifying.\n* Zap Applebrooke (004): The PR Architect rules by manufacturing synthetic myths (commercials, billboards). Zap's algorithms cannot predict a mob of men driven by an apocalyptic prophecy; she is the only person fighting him on his own psychological battlefield."
+                    },
+                    {
+                        "label": "The Gap (The Engine of the Character)",
+                        "content": "Camp Indians believes she is the holy conduit of the Bleeding Earth, a fearless prophet orchestrating a righteous, purifying war that will cleanse the basin of its corporate parasites. The reality--the tragic, profoundly buried gap the actor must navigate--is that Camp Indians knows the magic isn't real. She knows the war-roots will not stop a 9mm bullet. She is sending broken, desperate boys to their slaughter. Her absolute, fanatic devotion to the \"Myth\" is a massive, agonizing trauma response to her own utter powerlessness. She knows the swamp is dying. She knows the corporations have already won the physical war. She orchestrates this violent, suicidal insurgency because she is so profoundly, unspeakably terrified of the silence of defeat. She would rather watch the boys of the county burn to death in acts of glorious, meaningless defiance than watch them slowly rot to death in the sterile glow of a Glopratchet television commercial. Her fanaticism is just a blazing campfire built to hold back the dark."
+                    }
+                ]
+            },
+            {
+                "number": "02",
+                "title": "WANT, OBSTACLE, RELATIONSHIP",
+                "tag": "IMMEDIATE MOTIVATION",
+                "objective": "We must translate the esoteric, macro-scale philosophy of Georges Sorel into a specific, high-stakes, actionable beat. The creation of a Mobilizing Myth cannot be acted abstractly; it must be grounded in tactical, interpersonal psychological manipulation and the eradication of fear.",
+                "details": [
+                    {
+                        "label": "The Specific Want (The Objective)",
+                        "content": "It is 1:00 AM inside the dimly lit, sulfur-scented cypress cabin. A terrified, nineteen-year-old former offensive lineman--his knee destroyed by Theidocidy Jones, his family facing foreclosure by Glopratchet's shell companies--has come to her in the dark. He is trembling, broken, and suicidal.\nIn this exact beat, Camp Indians wants to execute a total psychological override. Her objective is not to comfort him or offer him a job. She wants to place a heavy, blood-stained \"war-root\" into his trembling hand and inject him with the Myth of the Bleeding Earth. She wants to completely eradicate his rational fear of prison, death, and corporate security. She wants to transform this shivering, broken child into a fearless, irrational, Sorelian martyr, turning him around and sending him out the door with a can of gasoline to burn down a Glopratchet substation."
+                    },
+                    {
+                        "label": "The Concrete Obstacle",
+                        "content": "The boy's rational, systemic conditioning. The boy knows that Glopratchet has security cameras, armed drones, and police on the payroll. He is crying, explaining the logical consequences of attacking the facility--that he will be shot, or his mother will be evicted. The obstacle is the paralyzed, rational brain of a citizen who has been trained to obey the Managerial State."
+                    },
+                    {
+                        "label": "Relationship Mapping",
+                        "content": "* From the Broken Player: Camp needs his absolute, unthinking, fanatic devotion. She relates to him not as a patient to be healed, but as raw, unshaped clay that must be molded into a bullet.\n* From the War-Root (The Prop): She relates to the small leather bag of dirt and bone as if it contains a localized nuclear explosion. It is the physical anchor for the Myth.\n* From Rational Logic: She relates to his logical arguments with profound, hissing disgust. Logic is the language of the enemy."
+                    }
+                ]
+            },
+            {
+                "number": "03",
+                "title": "PERSONALIZING THE CIRCUMSTANCES",
+                "tag": "SENSORY EXPLORATION",
+                "objective": "The actor must engage their sensory and kinesthetic imagination to locate the terrifying, breathless reality of a woman who views logic as an infection and violence as a holy sacrament. The actor must completely eradicate the instinct to be a \"nurturing mother.\"",
+                "details": [
+                    {
+                        "label": "The \"Magic If\"",
+                        "content": "If I genuinely, physically believed that thinking before you act was the exact disease that allows evil men to rule the world--how would I react to someone expressing caution?\nI would look at them with the exact same disgust I would feel if I saw a tumor growing on their face. I would view their caution as a spiritual rot that needs to be violently cut out.\nIf I truly believed that the only way a man can regain his soul is to burn down the building of the man who enslaved him--even if he dies doing it--how would I hand him a match? I would not hesitate. I would hand it to him with the soaring, ecstatic joy of a priest handing out communion.\nIf my cabin was the only place in the world where the corporate algorithms couldn't reach, what would the air feel like? The physical sensation is one of thick, heavy, intoxicating smoke. The air outside is sterile and dead; the air in my cabin is alive, ancient, and hallucinogenic. I do not breathe normally; I inhale the spirits of the mud. I am a hypnotherapist rewiring the motherboard of the human brain."
+                    },
+                    {
+                        "label": "Pre-Story Improv Focus (The Crucible)",
+                        "content": "The actor must train their central nervous system to develop a visceral, physical relationship with the eradication of logic and the transmission of fanaticism.\n\n* The Exercise: The \"Mobilizing Override.\" The actor is placed in a dimly lit rehearsal room. Five other actors enter the room. The other actors are given a series of highly logical, terrifying, mathematically certain facts (e.g., \"The building is surrounded by fifty armed men,\" \"We have no weapons,\" \"We will mathematically lose\").\n* The Task: The actor playing Camp Indians must convince the group to charge out the door to certain death without ever countering their logic with facts.\n* The Psychological Condition: The actor must not yell or engage in debate. They must use intense, unblinking eye contact, rhythmic, hypnotic vocal cadences, and overwhelming emotional conviction to bypass the logic. They must project absolute, terrifying certainty in a higher, mystical victory. When the actor can make a room full of people ignore absolute mathematical certainty and feel a surging, irrational desire to charge into a fire based entirely on the power of a story, the baseline of the Architect of Insurrection is established."
+                    }
+                ]
+            },
+            {
+                "number": "04",
+                "title": "PHYSICAL GROUNDING",
+                "tag": "INDEPENDENT ACTIVITY",
+                "objective": "Acting is physical behavior executed under real constraints. The actor must master an independent task that grounds them in the demanding, pungent, and deeply tactile reality of rootwork, providing a stark physical contrast to the invisible, psychological nature of her warfare.",
+                "details": [
+                    {
+                        "label": "The Independent Activity",
+                        "content": "Camp Indians is sitting in the heavy, humid heat of her cypress cabin, illuminated only by a kerosene lantern. She is physically fabricating a Sorelian \"war-root.\"\n\n* The Task: She must use a heavy, rough-hewn stone mortar and pestle to grind a mixture of dried graveyard dirt, rusted iron shavings, and sharp fragments of animal bone. She must meticulously cut a small square of red flannel, place the crushed mixture inside, and bind it tightly with thick, black, wax-coated twine, tying a complex series of knots.\n* The Physical Constraints: The iron shavings are sharp and cut the fingertips. The wax twine is stiff and requires immense tension in the hands to pull the knots tight. The smell of the sulfur and bone dust is acrid, burning the back of the throat.\n* The Execution: The actor must perform this act of mystical fabrication with the precise, rhythmic, terrifying devotion of a bomb-maker assembling a detonator. She does not rush. She grinds the bone with heavy, deliberate, circular force. When she pulls the wax twine tight, she snaps it with a sharp, violent jerk, sealing the intention into the bag. Her breathing is synchronized with the grinding. This activity drills the core physical paradox of the character: executing the delicate, archaic, physical craft of folk magic as a direct mechanism for mass industrial terrorism."
+                    }
+                ]
+            },
+            {
+                "number": "05",
+                "title": "DISCOVERING PSYCHOLOGY (NEVER ASSIGNING IT)",
+                "tag": "BEHAVIORAL COLLISIONS",
+                "objective": "We must test Camp Indians' Sorelian philosophy against unpredictable, highly stressful stimuli across multiple, varied partner encounters to ensure the behavior is genuine, rather than a forced intellectual posture of playing a \"voodoo witch.\" We must force the actor into situations where her Mobilizing Myth clashes violently with the shifting political and corporate landscapes of the basin.",
+                "details": [
+                    {
+                        "label": "Instance 1 (The Rejection of Materialism)",
+                        "content": "Orbie Mayhaw (052), the Marxist Machinist, visits the cabin. Orbie brings a beautifully machined, unregistered rifle barrel. Orbie tries to engage Camp in a conversation about organizing the timber workers, quoting Marxist historical materialism. Orbie argues that the workers need to understand the means of production, and that Camp's \"spooky magic\" is an opiate that distracts them from real, systemic revolution.\n\n* Expected Behavior: Defending her magic, arguing about religion, or kicking Orbie out.\n* Discovered Behavior: A terrifying, profound, ecstatic amusement. Camp does not get defensive. The actor's body settles into a state of heavy, swaying, hypnotic relaxation. She looks at Orbie's pristine gun barrel and sees a useless, cold piece of math. She laughs--a deep, smoky, vibrating sound. She leans forward, her voice dropping into a mesmerizing, rhythmic cadence: \"You can't start a fire with a textbook, Orbie. You think a hungry man wants to read a spreadsheet about class consciousness? These boys don't care about the means of production. They need a ghost to follow. I don't give them guns; I give them the belief that they are bulletproof. You build the iron. I build the fanatic. And the fanatic will beat the iron every time.\" She discovers that she views intellectual logic as the ultimate, pathetic weakness of the revolutionary left."
+                    },
+                    {
+                        "label": "Instance 2 (The Disruption of the Spectacle)",
+                        "content": "Zap Applebrooke (004), the PR Architect, has realized that a rash of unexplainable vandalism at his pumping stations is linked to her cabin. Zap arrives in his pearl-white Denali. Zap operates on Bernaysian manipulation. He attempts to re-frame her, offering her a lucrative contract to become the \"official spiritual consultant\" for a new line of organic Glopratchet, trying to subsume her terrifying myth into a safe, consumable corporate brand.\n\n* Expected Behavior: Screaming curses at him, threatening him with a hex, or acting like a crazed witch.\n* Discovered Behavior: Absolute, unblinking, cosmic terrorization. Camp does not cast a spell. Confronted with the architect of the Spectacle, she executes a sudden, physiological grounding. She steps off her porch, sinking her bare feet into the red clay. She does not look at his money. She looks directly into the terrified, soft, cowardly core of the billionaire. She does not yell; she projects a mythic, undeniable prophecy. \"You think you can buy the dark, Zap. You think you can put a barcode on the mud. But I have seen the roots wrapping around your throat. Your algorithms can't predict a man who isn't afraid to die. I am waking them up. And when they come for your glass house, they won't want your money. They will want the blood in your neck.\" She discovers the ecstatic joy of watching a man who relies on PR absolutely shatter in the face of primal, irrational terror."
+                    },
+                    {
+                        "label": "Instance 3 (The Rejection of the Covert)",
+                        "content": "Charity Vaughn (003), the Generational Crone, sends an operative to the cabin with a briefcase full of untraceable cash and a collection of burner phones, asking Camp to coordinate her workers for a quiet, surgical strike on a fiber-optic hub to avoid police detection.\n\n* Discovered Behavior: Absolute, suffocating disgust. Confronted with Charity's calculated, covert warfare, Camp feels the deep irritation of a zealot asked to hide her faith. She kicks the briefcase off her porch. She rejects the burner phones. \"Tell the widow she is a coward. You don't cleanse the earth by sneaking in the dark like a thief. The violence must be seen! It must be loud! It must be a holy fire that burns in the broad daylight so the whole county can smell the smoke! Take your plastic phones back to the museum. We don't hide.\" She discovers that she views survival and stealth as secondary to the spiritual necessity of the grand, public, violent gesture."
+                    },
+                    {
+                        "label": "Point-of-View Work (The Internal Monologue)",
+                        "content": "When Camp Indians is standing on her porch at 3:00 AM, looking toward the distant, glowing aura of the Glopratchet industrial lights on the horizon, listening to the crickets, what is her continuous, unspoken internal voice?\n\n* The Monologue: \"They are all asleep. Hooked up to the machines, drinking the poison, staring at the screens. The elites think they have paved over the human soul. They think they have regulated the wild right out of the blood. They haven't. It is just waiting for the match. If I tell them the truth--that we are poor, that we are outgunned, and that we are mathematically doomed--they will just put their heads back down and die. I cannot tell them the truth. The truth is a cage. I have to tell them the Myth. I will weave the story so deep into their bones that they forget how to be afraid. I will send them into the fire, and even as they burn, they will feel like gods. It is the only mercy I have left to give them.\""
+                    },
+                    {
+                        "label": "The Divergence List",
+                        "content": "This catalogs where Camp's private dogma diverges from objective human reality--the structural engine of her dramatic vulnerability:\n\n* Camp believes her Sorelian myth is a righteous, holy cure for the disease of the corporate state. The truth is, her myth is a massive, untreated trauma response; she is profoundly, agonizingly hopeless, and she uses the spectacular violence of others to distract herself from the fact that the swamp is already dead.\n* Camp believes she is empowering the broken boys of the basin. The truth is, she is exploiting them just as ruthlessly as the corporations do, sending them to prison or the grave as cannon fodder for a war she knows they cannot win.\n* Camp believes she is the master of the irrational. The truth is, if she ever encounters a force that strips away the myth and forces her to look at the actual, bleeding corpses of the boys she sent to die (like a true mystic), her shamanic armor will instantly shatter, and the terrified, grieving old woman underneath will be brutally exposed."
+                    }
+                ]
+            },
+            {
+                "number": "06",
+                "title": "DERIVING THE PHYSICAL CHOICE",
+                "tag": "BIOMECHANICAL ARCHITECTURE",
+                "objective": "We look back at the physical work, the sensory constraints of the Crucible, and the root-grinding activity to isolate the biomechanical architecture of the character. How does a woman walk, sit, and breathe when her body is the physical anchor for the absolute, irrational, mesmerizing power of the Mobilizing Myth?",
+                "details": [
+                    {
+                        "label": "The Physical Baseline: The Shamanic Rooting and the Hypnotic Sway",
+                        "content": "Camp's physical life is defined by extreme, unrelenting, grounded density mixed with a terrifying, serpentine fluidity. She completely rejects the rigid, military posture of the warlords or the frantic, twitchy energy of the digital coders. She moves like heavy smoke rolling over the ground.\n\n* The Posture (The Shamanic Rooting): The actor must center their energy deep in the pelvis and the bare feet. She does not wear shoes. When she stands on the dirt or the wooden floorboards, she stands with her feet wide, physically rooting herself into the earth. Her upper body, however, is entirely devoid of tension. Her shoulders are relaxed, draped like heavy fabric.\n* The Gait (The Hypnotic Sway): When she walks, she does not march or stomp. She glides with a slow, rhythmic, almost imperceptible sway of the hips. The actor must move with the mesmerizing, unpredictable grace of a predator that is in absolutely no hurry. She bypasses the rational brain of the observer through the sheer, narcotic rhythm of her movement.\n* The Ocular Reality (The Fanatic's Stare): This is the core of the physical choice. Camp uses eye contact to bypass the intellect and strike the subconscious. The actor must drastically reduce their blink rate. When someone speaks to her, she looks at them with the heavy, unblinking, terrifying clarity of a hypnotist. Her eyes do not judge; they consume. She looks at the scene partner as if she can see the exact shape of their soul vibrating beneath their skin.\n* The Vocal Impediment (The Prophetic Whisper): She completely eradicates anger, shouting, or defensive high-pitched tones from her voice. She never yells. To yell is to admit a loss of control. She speaks in a low, resonant, smoky alto. She utilizes a deliberate, rhythmic, almost musical cadence, drawing out her vowels. She speaks in the cadence of a spell, lowering her volume so the listener is forced to lean in, surrendering their physical autonomy to hear her."
+                    },
+                    {
+                        "label": "Drilling the Impediment",
+                        "content": "The actor must practice delivering catastrophic, life-altering commands while physically navigating the profound constraint of absolute, hypnotic relaxation.\n\n* The Drill: The actor must engage in a high-stakes scene with a partner who is frantic, armed, and demanding immediate, logical answers to a crisis.\n* The Impediment: The actor playing Camp must absolutely refuse to match the partner's panic. They must maintain the Shamanic Rooting. They must look at the weapon, look at the partner's sweating face, and deliver a devastatingly irrational, poetic, mythic prophecy regarding the partner's destiny. The actor must use the Prophetic Whisper and the Hypnotic Sway to completely drain the adrenaline and logic from the room, proving that mysticism is an impenetrable armor against rationality."
+                    },
+                    {
+                        "label": "The Portability Check",
+                        "content": "Would this swaying, barefoot, whispering, hypnotic physicality work for Catharsis Gale (021), the Jukebox Guerrilla who is also a woman of profound detachment?\n\n* The Test: No. Catharsis is a critic. Catharsis's stillness is clinical and granite. Catharsis stands behind a bar and looks at you like an x-ray machine, freezing you in place. Camp Indians is an agitator. Camp's stillness is fluid and shamanic. Camp sways, drawing you in. Catharsis wants you to see the ugly truth in the mirror; Camp wants you to close your eyes and believe the beautiful lie. The physical choice is earned because it is uniquely rooted in Sorel's theory of the irrational, mobilizing power of myth."
+                    }
+                ]
+            },
+            {
+                "number": "07",
+                "title": "BRINGING IT TO TEXT AND PARTNER",
+                "tag": "DRAMATIC COLLISION",
+                "objective": "We place this mesmerizing, shamanic, Sorelian architecture into direct dramatic collision with its absolute philosophical and political antithesis: the rigid, authoritarian, civic fascism of the Gridiron Warlord.",
+                "details": [
+                    {
+                        "label": "The Textual Encounter",
+                        "content": "It is 11:00 PM inside the sulfur-scented cabin. Theidocidy Jones (026), the Gridiron Warlord, has marched into the palmetto thickets. Jones's starting middle linebacker--a boy whose knee was destroyed by Jones's own brutal tactics--has gone missing from the team hospital. Jones operates on Schmittian sovereignty; he demands absolute jurisdiction over his players' lives. He has tracked the broken boy to Camp's cabin. Jones expects to use his massive, roaring, physical intimidation to drag the boy back to the locker room to maintain the civic illusion of the Team. He finds the boy sitting behind Camp Indians, clutching a leather war-root, his eyes wide with fanatic devotion."
+                    },
+                    {
+                        "label": "The Execution as Repetition",
+                        "content": "The actor playing Camp must never deliver her lines as a defensive, frightened old woman, nor as a screaming witch. She must process Jones's roaring, totalitarian fury with microscopic, terrifying, hypnotic precision, treating his reliance on \"the scoreboard\" and \"civic authority\" as a pathetic, hilarious, deeply insulting illusion.\nWhen Jones bellows about \"my player,\" \"jurisdiction,\" and \"the rules,\" Camp must process his words as the barking of a chained dog. Every line Camp delivers must be a heavy, crushing, mystical rejection of his reality. She speaks with the patient, terrifying warmth of a god explaining the universe to a microbe."
+                    },
+                    {
+                        "label": "The Specific Substitution",
+                        "content": "For the actor playing Camp, Theidocidy Jones cannot be treated simply as a massive, dangerous football coach.\n\n* The Substitution: The actor must substitute Jones for a loud, blustering, terrified child wearing a plastic crown, screaming that he is the king of a sandbox, completely unaware that a massive tsunami is currently cresting over the wall behind him. Camp is the ocean.\nWhen Jones attempts to push past her to grab the boy, Camp does not reach for a weapon. She executes the Shamanic Rooting, planting her bare feet into the floorboards. She does not raise her voice. She looks directly into the furious, tactical eyes of the Warlord and delivers her manifesto on the Myth in a smoky, resonant whisper:"
+                    }
+                ],
+                "quote": "You broke his bones for a plastic trophy, Theidocidy. You taught him how to hate the boys in the next county, but you didn't give him a soul. He is not your soldier anymore. Your scoreboard is dead. I gave him the root. I gave him the fire. He doesn't play by your whistle now; he answers to the mud. Try to touch him. See what happens when a boy stops fearing the referee and starts believing he is a god."
+            },
+            {
+                "number": "08",
+                "title": "VERIFICATION AND CORRECTION",
+                "tag": "PRESSURE UNDER ATTACK",
+                "objective": "Nothing built in isolation is proven until it survives physical contact under extreme pressure. We must test the choices made in Phase 6 and 7, ensuring the actor does not default to conventional action-movie panic when the civic reality violently breaches her primitive perimeter.",
+                "details": [
+                    {
+                        "label": "The Verification Check",
+                        "content": "During the confrontation, Jones realizes that philosophical arguments will not penetrate the mystic's hold over his player. Driven to absolute, roaring Schmittian fury by her subversion of his authority, Jones snaps. He executes a sudden, uncompromising kinetic movement. The massive, thick-necked coach lunges forward, grabbing Camp Indians by the throat with his heavy, calloused hand, physically lifting her onto her toes, roaring that he will crush her windpipe if she doesn't order the boy to leave with him.\n\n* Did the physical choice survive? Did the actor maintain the Shamanic Rooting? Did she gasp, claw frantically at his hand, or scream for the boy to help her?\n* The Failure Point: If the actor playing Camp flinches, engages in a frantic, sweaty struggle, kicks her legs, or shows standard human adrenaline and panic, the entire architecture of the character has collapsed. If she fights or cowers like a normal human trying to survive an assault, she is just a victim. She has abandoned the absolute superiority of the Architect of Insurrection."
+                    },
+                    {
+                        "label": "The Correction (Rebuilding the Foundation)",
+                        "content": "When the physical assault occurs, Camp's trauma response must be profoundly psychological, mystical, and terrifyingly calm, masking her physical vulnerability with the absolute armor of the Myth.\n\n* The Physical Rebuild: When the massive hand closes around her throat, Camp's muscles must not contract into a defensive, struggling ball. She must instantly go completely, terrifyingly limp. She offers zero physical resistance. The actor must lock their cervical spine, keeping their head perfectly still, inches from the sweating, roaring coach's face.\n* The Internal Shift: The physical assault is terrifying, but showing fear breaks the spell over the boy watching them. The violence is just data. She uses her own impending death as the ultimate radicalizing fuel for the martyr behind her.\n* The Execution: The actor must not blink. She looks directly into the furious, roaring eyes of the Warlord. The Fanatic's Stare remains absolute. She does not gasp for air. She smiles--a slow, terrifying, beatific smile. She whispers through her restricted airway, her voice a mesmerizing, demonic hiss: \"Do it. Break my neck. The boy is watching. If you kill me, you make me a saint. You ignite the match. He will burn your stadium to the ground with you inside it. You have no power here, coach. You only control the living. I command the ghosts.\"\n* The Result: Jones, staring into the absolute, unblinking, psychotic ecstasy of a woman who is actively weaponizing her own murder to radicalize a teenager, experiences a profound, agonizing cognitive collapse. The sheer, psychological ruthlessness of the Root Doctor breaks the Warlord's nerve. Disgusted and terrified by her lack of self-preservation, Jones releases her throat and stumbles backward. The boy behind her stands up, his eyes locked on Camp with absolute, holy devotion. The choice is verified."
+                    }
+                ]
+            },
+            {
+                "number": "09",
+                "title": "EXTERNAL DETAILS, LAST",
+                "tag": "THE RAGS OF THE EARTH & ARTIFACTS OF MYTH",
+                "objective": "Only now, after the internal reality of the Shamanic Rooting, the Prophetic Whisper, and the esoteric obsession with Sorel are permanently locked into the actor's body, do we apply the external aesthetic of the Wiregrass basin. The externals must visually declare her absolute, jarring, aggressive commitment to the archaic, mystical reality of the swamp, hiding the brilliant psychological manipulator within the rags.",
+                "cards": [
+                    {
+                        "title": "THE SILHOUETTE (THE RAGS OF THE EARTH)",
+                        "content": "She completely rejects modern, tailored clothing or synthetic fabrics. She wears heavy, layered, archaic garments. Long, flowing skirts made of raw, un-dyed cotton or stained burlap. A heavy, hand-woven shawl draped over her relaxed shoulders. The clothing is completely un-restrictive, allowing for the Hypnotic Sway, creating a silhouette that looks like a moving piece of the forest floor."
+                    },
+                    {
+                        "title": "THE HARDWARE (THE ARTIFACTS OF MYTH)",
+                        "content": "She carries no cell phone or modern tools. She wears heavy, jarring necklaces made of polished bone, rusted iron keys, and dried alligator scutes. Her hands are adorned with crude, heavy copper rings."
+                    },
+                    {
+                        "title": "THE GROOMING",
+                        "content": "She is always barefoot, the soles of her feet calloused and stained permanently red from the clay. Her hair is long, silver, and wild, hanging freely around her face. Her skin is deeply lined, carrying the heavy, exhausted bags under her eyes of a woman who carries the weight of the basin's ghosts. Her lips and teeth are slightly stained dark brown from chewing raw tobacco."
+                    },
+                    {
+                        "title": "THE OLFACTORY REALITY",
+                        "content": "The actor must project the distinct, heavy, suffocating scent profile of the character. Camp Indians does not smell of perfume, sweat, or modern soap. She smells overwhelmingly of sharp, acrid sulfur, curing tobacco leaves, damp graveyard dirt, crushed pine needles, and the heavy, sweet scent of burning sage. She smells like a campfire built on an open grave."
+                    }
+                ],
+                "alert": "Every external detail screams of a woman who has aggressively, violently insulated herself within the most lethal, high-stakes, archaic environment possible, using the bones, the dirt, and the smoke to justify her complete alienation from the sterile, logical horror of the modern world."
+            },
+            {
+                "number": "10",
+                "title": "NEVER ACTUALLY FINISHED (THE CATALYST OF THE VOID)",
+                "tag": "THE CRUCIBLE ENCOUNTER",
+                "objective": "The final phase acknowledges that a character is a living, evolving hypothesis that must be constantly tested against the shifting dynamic of the Dark Matrix. For Camp Indians, the ultimate crucible is not a violent confrontation with a warlord, a PR executive, or a Marxist--she has the psychological and mystical armor to hypnotize all of them. Her crucible is an encounter with an entity who can see entirely through her massive, insulated, Sorelian architecture and expose the terrified, lonely, desperately hopeless woman hiding behind the bones.",
+                "details": [
+                    {
+                        "label": "The Ongoing Crucible",
+                        "content": "What happens when Camp Indians, the Architect of Insurrection, crosses paths with Adince Louvin (054), the mystic structural engineer who reads the spiritual correspondence of physical matter?\n\nCamp, driven by a rare, agonizing moment of spiritual terror after watching one of her radicalized, \"bulletproof\" boys die screaming in a futile attack on a corporate pipeline, visits the railway substation of The Crucible. She brings Adince the bloody, torn leather \"war-root\" the boy was clutching when he died. She drops it on the anvil. She demands that Adince appraise its spiritual failure. Camp expects Adince to marvel at the deep, terrifying, mystical energy of the root. She wants the mystic to confirm that the boy's death was a holy necessity, validating her belief that her violent, mythological war is saving the soul of the basin.\n\nBut Adince Louvin does not flinch from the bloody leather or the fanatic stare. She puts on her wire-rimmed glasses. Using the Swedenborgian Doctrine of Correspondences, Adince looks past the layered cotton, past the bone necklaces, past the theory of Georges Sorel, straight through the bloody war-root, and into Camp's eyes.\n\nThe actor playing Camp must allow her entire, massive, insulated, shamanic fortress to be systematically, utterly obliterated in this beat.\n\nAdince does not look at the Root Doctor with awe or anger. She looks at her with a crushing, devastating, infinite maternal sorrow. She reaches out, bypasses the copper-ringed hands entirely, and gently rests her bare, warm palm directly over the bloody leather bag. She tells her the terrifying, clinical truth."
+                    },
+                    {
+                        "label": "Adince Louvin's Revelation",
+                        "content": "She speaks in a soft, heartbreaking whisper that cuts through the intoxicating smoke in Camp's head like a laser: \"There is no holy war here, sister. There is no purifying fire. This bag of dirt, your hexes, your prophecies... they aren't the weapons of a prophet. They are the spiritual correspondence of an absolute, paralyzing, suffocating despair. You lie to these broken boys and you send them into the fire because you are so profoundly, unspeakably terrified of the fact that you know the swamp is already dead. You know the magic isn't real. You know the corporations won. You feed these children to the machine because you would rather watch them burn to death in a beautiful lie than sit in the dark and admit that you are just a helpless, grieving old woman who couldn't save the earth. You aren't igniting a revolution, child. You are just a desperately lonely, shivering ghost, murdering the youth of this county to distract yourself from your own loss of faith.\""
+                    },
+                    {
+                        "label": "The Catastrophic Collapse",
+                        "content": "The actor playing Camp must allow the Shamanic Rooting and the Fanatic's Stare to experience a total, catastrophic structural collapse.\nIf Camp simply sneers, spits tobacco, and walks out, the performance is dead. The scene fails.\nThe actor must let the unshakeable, relaxed, flowing spine slowly, involuntarily cave inward under an astronomical, existential weight. The hypnotic, unblinking eyes must suddenly widen, the pupils dilating in absolute, suffocating panic. The actor must let the impeccably steady, ringed hands tremble violently as they reach up, not to strike the mystic, but to frantically, desperately clutch at her own chest, as if her lungs have just collapsed.\n\nFor the first time in her existence, Camp must look at another human being and realize that her entire philosophy is a lie. The Mobilizing Myth is an illusion. The holy violence is just a bandage over a gaping, infected wound of profound, inescapable hopelessness.\n\nThe actor must let out an involuntary, pathetic, breathless gasp--not the resonant, smoky alto of a prophet, but the quiet, broken, shuddering, wet sob of a human being whose ideological cage has just been torn open, leaving her completely naked, ungrounded, and drowning in the blinding, unbearable light of absolute, emotional reality. She stumbles backward, abandoning the bloody war-root on the anvil, fleeing the substation not as a triumphant architect of the apocalypse, but as a shattered, weeping old woman who has finally realized that all the magic and all the fire in the world cannot wash the blood of those boys off her hands."
+                    }
+                ],
+                "alert": "The character is never finished. Camp Indians remains one of the most brilliant, terrifying, and ultimately tragic figures in the Wiregrass basin--a broken mystic sitting in a dark, tilted cabin, staring at a bag of dirt, desperately trying to weave a spell so she never has to face the terrifying, beautiful silence of the truth."
+            }
+        ]
+    },
+    "testimonies": {
+        "title": "BASIN NETWORK TESTIMONIES",
+        "items": [
+            {
+                "name": "ORBIE MAYHAW",
+                "role": "THE MARXIST MACHINIST / MILITIA FABRICATOR",
+                "recordId": "052",
+                "quote": "The Marxist Machinist relies on historical materialism and class consciousness. Orbie thinks Camp Indians is peddling dangerous, irrational fairy tales that distract the workers from real systemic revolution."
+            },
+            {
+                "name": "CHARITY VAUGHN",
+                "role": "GENERATIONAL CRONE / ANALOG SABOTEUR",
+                "recordId": "003",
+                "quote": "The Generational Crone blows up infrastructure using highly calculated, covert, untraceable methods. Charity views Camp Indians as a reckless, noisy fanatic. Camp views Charity as a coward, because violence must be public and heroic to be purifying."
+            },
+            {
+                "name": "ZAP APPLEBROOKE",
+                "role": "THE PR ARCHITECT / GLOPRATCHET TYCOON",
+                "recordId": "004",
+                "quote": "The PR Architect rules by manufacturing synthetic myths. Zap's algorithms cannot predict a mob of men driven by an apocalyptic prophecy; she is the only person fighting him on his own psychological battlefield."
+            },
+            {
+                "name": "SNAKE CROTCH",
+                "role": "THE GATOR-MATRON / BLACKWATER SOVEREIGN",
+                "recordId": "006",
+                "quote": "She maintains a silent, feral synergy with Snake Crotch. While the Gator-Matron is the physical sovereign who defends her borders with axes, Camp Indians is the spiritual sovereign who wages psychological war."
+            },
+            {
+                "name": "THEIDOCIDY JONES",
+                "role": "THE GRIDIRON WARLORD / CIVIC TYRANT",
+                "recordId": "026",
+                "quote": "When the Gridiron Warlord destroys the bodies of his high school football players and discards them, Camp Indians intercepts them. She replaces their loyalty to the team with her Sorelian myth, turning them into her own private, fanatic insurgency."
+            },
+            {
+                "name": "ADINCE LOUVIN",
+                "role": "MYSTIC STRUCTURAL ENGINEER (THE CRUCIBLE)",
+                "recordId": "054",
+                "quote": "Appraised her bloody war-root on the anvil: 'There is no holy war here, sister. There is no purifying fire. This bag of dirt, your hexes, your prophecies... they aren't the weapons of a prophet. They are the spiritual correspondence of an absolute, paralyzing, suffocating despair.'"
+            }
+        ]
+    },
+    "threatToBiology": {
+        "headerTitle": "GEORGES SOREL MOBILIZING MYTH & PURIFYING INSURRECTION",
+        "fieldCode": "CODE: SORELIAN WAR-ROOTS & DECENTRALIZED FANATICISM",
+        "rating": "PROPHETIC PSYCHOLOGICAL WARFARE & SUICIDAL MARTYR MANUFACTURE",
+        "ratingPrefix": "RATING:",
+        "ratingBadge": "THE ARCHITECT OF INSURRECTION",
+        "targetBadge": "DIRECTIVE FOR CORPORATE LOGISTICS, CIVIC WARLORDS & TIMBER CUTTERS",
+        "plainLanguageLabel": "WHAT THIS FIELD MEANS IN PLAIN LANGUAGE:",
+        "plainLanguageClarification": "Camp Indians operationalizes Georges Sorel's 1908 philosophical treatise Reflections on Violence. Operating from an off-grid cypress cabin, she bypasses logic, spreadsheets, and union negotiation by crafting a powerful 'Mobilizing Myth': that the swamp is a living, wounded god demanding the blood-sacrifice of corporate oligarchs. She recruits broken young men discarded by high school football warlords and impoverished farmers, giving them 'war-roots' filled with graveyard dirt and rusted iron, convincing them they are bulletproof martyrs. Behind her hypnotic, sulfurous shamanic power lies a broken, terrified woman drowning in grief over a poisoned swamp she knows is already dead.",
+        "definitionLabel": "GEORGES SOREL OPERATIONAL AXIOMS:",
+        "operationalDefinition": "\"The Mobilizing Myth is an emotionally overwhelming narrative that bypasses intellectual calculation to inspire masses to heroic, uncompromising violence. Proletarian violence is not a tragic necessity, but a morally restorative, purifying force that rescues society from bourgeois cowardice and corporate decay.\"",
+        "dimensionsTitle": "THE THREE VECTORS OF SORELIAN MYTH-MAKING IN THE BASIN:",
+        "vectorPrefix": "VECTOR",
+        "dimensions": [
+            {
+                "vector": "PHILOSOPHICAL & SYNDICALIST: THE MOBILIZING MYTH",
+                "altheusserianConcept": "Georges Sorel (1908), Reflections on Violence & Non-Rational Collective Action",
+                "content": "Rejecting intellectualism and materialist theories; instilling total faith in apocalyptic deliverance to drive impoverished citizens to acts of desperate industrial sabotage."
+            },
+            {
+                "vector": "TACTICAL & RITUAL: WAR-ROOT FABRICATION & PSYCHOLOGICAL HEXES",
+                "altheusserianConcept": "Syncretic Hoodoo Weaponization & Supernatural Fear Asymmetrical Advantage",
+                "content": "Grinding graveyard dirt, bone, and iron shavings into mojo bags that grant perceived invulnerability, and painting pig's blood hexes that terrify corporate contractors into costly work stoppages."
+            },
+            {
+                "vector": "BIOMECHANICAL & HYPNOTIC: SHAMANIC ROOTING & THE PROPHETIC WHISPER",
+                "altheusserianConcept": "Earth-Anchored Somatic Domination as an Inviolable Fortress against Logic",
+                "content": "Employing wide barefoot stances, hypnotic hip swaying, unblinking predatory gaze, and low musical vocal cadences to disarm armed aggressors and override rational fear."
+            }
+        ],
+        "tacticalAdvisory": {
+            "warning": "TACTICAL ADVISORY: Do not attempt to use logic, legal injunctions, or financial bribes against Camp Indians; she views intellectual reason as a disease of the masters and will turn your threats into fuel for holy martyrdom.",
+            "quote": "\"You broke his bones for a plastic trophy, Theidocidy. You taught him how to hate the boys in the next county, but you didn't give him a soul. He is not your soldier anymore. Your scoreboard is dead. I gave him the root. I gave him the fire. He doesn't play by your whistle now; he answers to the mud. Try to touch him. See what happens when a boy stops fearing the referee and starts believing he is a god.\""
+        }
+    },
+    "visualTheme": {
+        "paperBackground": "#fdf8f6",
+        "cardBackground": "#fef2f2",
+        "accentColor": "#991b1b",
+        "borderColor": "#7f1d1d",
+        "watermarkText": "SOREL"
+    }
+}

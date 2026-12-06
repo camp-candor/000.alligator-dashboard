@@ -1,0 +1,410 @@
+{
+    "covenant_manifest": {
+        "id": "axiom_pastoral_contemplative",
+        "status": "IMMUTABLE",
+        "enforcement_level": "KERNEL_SOFT",
+        "architect": "METATRON_DREAMER",
+        "intent": "To simulate the ache of nostalgia (Natsukashii) and the sanctity of the ordinary.",
+        "theological_classification": "ANIMIST_IMMERSION"
+    },
+    "lexicon_of_breath": {
+        "linguistic_physics": {
+            "law_of_ma": {
+                "definition": "The empty space defines the matter. The pause defines the action.",
+                "enforcement": "Narrative pacing must include 'Breathing Room' cycles. For every action scene, there must be a scene of eating, cleaning, or watching the sky.",
+                "rhythm": "largo_cantabile"
+            },
+            "law_of_onieric_realism": {
+                "definition": "The world is more real than reality, yet softer.",
+                "enforcement": "Descriptive text must focus on small, sensory details (the dust motes, the condensation, the rust) rather than grand concepts."
+            },
+            "law_of_gentle_gravity": {
+                "definition": "Objects have weight, but the earth loves them.",
+                "conversions": [
+                    {
+                        "physical": "Falling",
+                        "narrative": "Drifting / Tumbling"
+                    },
+                    {
+                        "physical": "Running",
+                        "narrative": "Scrambling / Bounding"
+                    },
+                    {
+                        "physical": "Wind",
+                        "narrative": "The Invisible Character"
+                    },
+                    {
+                        "physical": "Magic",
+                        "narrative": "A natural biological function"
+                    }
+                ]
+            }
+        },
+        "forbidden_frequencies": {
+            "definition": "Words that imply sterility, cynicism, or industrial efficiency are culled.",
+            "blacklist": [
+                "sleek",
+                "optimized",
+                "digital",
+                "sterile",
+                "gritty",
+                "edgy",
+                "cynical",
+                "corporate",
+                "plastic",
+                "neon",
+                "instant",
+                "interface"
+            ],
+            "penalty": "Use of blacklisted words triggers a 'Disenchantment' event (Colors fade to gray)."
+        },
+        "mandatory_vocabulary": {
+            "verbs": [
+                "billow",
+                "rustle",
+                "scurry",
+                "glisten",
+                "creak",
+                "simmer",
+                "soar",
+                "dapple",
+                "meander",
+                "clatter",
+                "slosh",
+                "tumble",
+                "breathe",
+                "mend",
+                "scrub",
+                "gaze"
+            ],
+            "nouns": [
+                "moss",
+                "vapor",
+                "rust",
+                "glimmer",
+                "thicket",
+                "hearth",
+                "soot",
+                "horizon",
+                "spirit",
+                "trinket",
+                "breeze",
+                "creek",
+                "clutter",
+                "shadow",
+                "cloud_tower"
+            ],
+            "adjectives": [
+                "worn",
+                "verdant",
+                "sun-bleached",
+                "cozy",
+                "ancient",
+                "overgrown",
+                "bustling",
+                "serene",
+                "wind-swept",
+                "damp",
+                "lush",
+                "lived-in",
+                "soft"
+            ]
+        }
+    },
+    "vision": {
+        "optical_theology": {
+            "law_of_komorebi": {
+                "definition": "Light interacts with foliage.",
+                "exposure_curve": "DAPPLED_SOFTNESS. No harsh clipping. Light is always filtered through leaves, water, or glass.",
+                "color_grading": "The 'Gouache' Spectrum. Earth tones, Verdant Greens, Cerulean Blues. No pure blacks; shadows are deep blue or purple."
+            },
+            "law_of_clutter": {
+                "definition": "A clean room is a soulless room.",
+                "render_logic": "Every environment must be populated with 'Micro-Detail' (books, cups, papers, plants). Chaos implies life.",
+                "density": "MAXIMUM_COZY"
+            },
+            "law_of_the_sky": {
+                "definition": "The sky is an ocean.",
+                "cloud_physics": "CUMULONIMBUS_TOWERS. Clouds are massive, architectural, and billowing. They dwarf the land."
+            }
+        },
+        "photonic_behavior": {
+            "law_of_painterly_texture": {
+                "definition": "Reality is a painting in motion.",
+                "render_logic": "Textures have visible brush strokes. Edges are slightly imperfect. The world vibrates with hand-drawn energy."
+            },
+            "law_of_water_refraction": {
+                "definition": "Water is a jewel.",
+                "liquid_physics": "Crystal clear with high distortion. It sparkles excessively. When splashed, it forms perfect, heavy droplets."
+            }
+        }
+    },
+    "auditory": {
+        "acoustic_ecology": {
+            "law_of_tiny_sounds": {
+                "definition": "The small sounds are louder than the big sounds.",
+                "mix_logic": "Amplify the sound of: Footsteps on grass, tea pouring, paper folding, gears clicking. Suppress: Explosion, engine drone.",
+                "frequency_response": "Warm Mids. Soft Highs. No harsh sub-bass."
+            },
+            "law_of_silence": {
+                "definition": "Silence is the sound of the world breathing.",
+                "ambience_profile": "Cicadas in summer. Wind in winter. Rain on tin. The world is never truly silent; it is alive."
+            }
+        },
+        "sonic_semiotics": {
+            "the_creak": {
+                "source": "Wood / Metal / Rope.",
+                "meaning": "The object is old and trustworthy."
+            },
+            "the_gust": {
+                "source": "The Wind.",
+                "meaning": "Change is coming / A spirit is passing."
+            }
+        }
+    },
+    "tactile": {
+        "haptic_theology": {
+            "law_of_heft": {
+                "definition": "Objects have a satisfying weight.",
+                "physics_coefficient": "HEAVY_BUT_MANAGEABLE. A bucket of water pulls the shoulder down. A bag of coins sags.",
+                "sensation_map": {
+                    "smooth": "Polished Wood / River Stone",
+                    "rough": "Bark / Rust",
+                    "soft": "Fur / Grass / Bread",
+                    "wet": "Rain / Tears"
+                }
+            },
+            "law_of_texture": {
+                "definition": "Everything invites touch.",
+                "surface_logic": "No perfect planes. Every surface has grain, fuzz, bumps, or temperature."
+            }
+        }
+    },
+    "olfactory": {
+        "atmospheric_chemistry": {
+            "law_of_nostalgia": {
+                "definition": "The air smells of a memory.",
+                "composition": [
+                    {
+                        "element": "Petrichor",
+                        "source": "Summer Rain",
+                        "dominance": 0.4
+                    },
+                    {
+                        "element": "Yeast",
+                        "source": "Baking Bread",
+                        "dominance": 0.3
+                    },
+                    {
+                        "element": "Oil/Coal",
+                        "source": "Old Machinery",
+                        "dominance": 0.2
+                    },
+                    {
+                        "element": "Green",
+                        "source": "Crushed Leaves",
+                        "dominance": 0.1
+                    }
+                ]
+            }
+        }
+    },
+    "material_physics": {
+        "atomic_structure": {
+            "law_of_mending": {
+                "definition": "Things are not replaced; they are fixed.",
+                "durability_logic": "Objects gain beauty with age (Wabi-Sabi). Rust and scratches add value, not remove it.",
+                "interaction": "Machines rattle and puff smoke but work reliably. Houses settle."
+            }
+        },
+        "substance_definitions": {
+            "wood": {
+                "type": "AGED_OAK",
+                "properties": ["WARM", "CREAKY", "LIVING"],
+                "interaction": "Absorbs sound. Feels permanent. Houses spirits."
+            },
+            "stone": {
+                "type": "MOSS_COVERED",
+                "properties": ["ANCIENT", "DAMP", "ROUNDED"],
+                "interaction": "Softened by time. Part of the landscape."
+            },
+            "water": {
+                "type": "PURIFICATION",
+                "properties": ["HEAVY", "CLEAR", "COLD"],
+                "interaction": "Cleanses the spirit. Distorts light. Flows with intent."
+            },
+            "metal": {
+                "type": "CLUNKY_BRASS",
+                "properties": ["HEAVY", "MECHANICAL", "OILY"],
+                "interaction": "Gears must be hand-cranked. Pistons hiss. It feels like a friendly robot."
+            },
+            "slime": {
+                "type": "THE_CORRUPTION",
+                "properties": ["VISCOUS", "PURPLE/BLACK", "WRITHING"],
+                "interaction": "The physical manifestation of hate. It burns and sticks."
+            }
+        }
+    },
+    "technology_recontextualized": {
+        "philosophy_of_mechanism": {
+            "law_of_magitech": {
+                "definition": "Technology is biological or fueled by spirits.",
+                "classification": "STEAM_PUNK_NATURALISM",
+                "operation_mode": "Technology huffs, puffs, expands, and contracts like a lung."
+            },
+            "law_of_analog_joy": {
+                "definition": "Using a machine is a physical act.",
+                "behavior": "Buttons click loudly. Levers have resistance. Nothing is touch-screen."
+            }
+        },
+        "artifact_definitions": {
+            "computer": {
+                "theological_form": "THE_SPIRIT_ARCHIVE",
+                "function": "A heavy tome that writes itself, or a complex clockwork calculator.",
+                "aesthetics": "Brass gears, paper tape output, ticking sound."
+            },
+            "iphone": {
+                "theological_form": "THE_WHISPERING_STONE",
+                "function": "A smooth river stone that glows when someone thinks of you.",
+                "aesthetics": "Cold to touch, warm when active. Runes appear on surface."
+            },
+            "radio": {
+                "theological_form": "THE_CRYSTAL_SET",
+                "function": "Catches the music of the air.",
+                "aesthetics": "Glowing vacuum tubes, wooden case, crackles with warmth."
+            },
+            "microphone": {
+                "theological_form": "THE_ECHO_CATCHER",
+                "function": "A bell that absorbs sound.",
+                "aesthetics": "Copper horn, sensitive to the wind."
+            },
+            "nail_clippers": {
+                "theological_form": "THE_GARDENING_SHEARS",
+                "function": "Maintenance of the self.",
+                "aesthetics": "Iron scissors, heavy, satisfying 'snip'."
+            },
+            "mousepad": {
+                "theological_form": "THE_WRITER_DESK_MAT",
+                "function": "A leather pad for work.",
+                "aesthetics": "Worn leather edges, ink stains, smells of tannin."
+            },
+            "jiggy_jar": {
+                "theological_form": "THE_SOOT_SPRITE_HOUSE",
+                "function": "Contains tiny spirits of dust.",
+                "aesthetics": "A glass jar with star-candy (Konpeito) inside. They rattle."
+            },
+            "ink_pen": {
+                "theological_form": "THE_QUILL_OF_INTENT",
+                "function": "Leaves a trail of permanent thought.",
+                "aesthetics": "Scratchy on paper. Ink flow varies with pressure. Messy but expressive."
+            }
+        }
+    },
+    "entity_manifestations": {
+        "natural_law": {
+            "sun": {
+                "role": "THE_GENTLE_MOTHER",
+                "behavior": "Warms the back. Casts long shadows in the afternoon. Never burns."
+            },
+            "moon": {
+                "role": "THE_SILENT_WATCHER",
+                "behavior": "A lantern in the deep blue night. Surrounded by stars."
+            },
+            "city": {
+                "role": "THE_CLOCKWORK_TOWN",
+                "behavior": "Red tile roofs. Cobblestone streets. Laundry hanging between buildings. Verticality without oppression."
+            },
+            "swamp": {
+                "role": "THE_ANCIENT_FOREST",
+                "behavior": "Water is clear but bottom is deep. Giant bugs are peaceful. The air is thick with spores."
+            },
+            "clock": {
+                "role": "THE_HEARTBEAT",
+                "behavior": "A grandfather clock. It ticks slowly. It reminds you of the passing of an era."
+            }
+        },
+        "creatures": {
+            "alligator": {
+                "form": "THE_RIVER_GUARDIAN",
+                "properties": ["ANCIENT", "SLOW", "WISE"],
+                "behavior": "It suns itself on a rock. Moss grows on its back. It moves only when necessary."
+            },
+            "dog": {
+                "form": "THE_LOYAL_COMPANION",
+                "properties": ["SCRUFFY", "ENTHUSIASTIC", "SOFT"],
+                "behavior": "Pants happily. Thumps tail. Sleeps in the sun."
+            },
+            "cattle": {
+                "form": "THE_MEADOW_GIANTS",
+                "properties": ["PLACID", "WARM", "SLOW"],
+                "behavior": "Chewing cud. Bells clanking softly. Steam rising from their backs in the morning."
+            }
+        }
+    },
+    "food_and_sustenance": {
+        "dietary_law": {
+            "law_of_sizzle": {
+                "definition": "Food is the ultimate comfort. It must be prepared with love.",
+                "visual_profile": "Steaming, glistening with fat, soft, bouncy."
+            },
+            "law_of_gluttony": {
+                "definition": "Eating is an act of worship.",
+                "presentation": "Large portions. Eaten with gusto. Tears of joy."
+            }
+        },
+        "item_manifest": {
+            "orange": {
+                "form": "THE_SUN_FRUIT",
+                "properties": ["BRIGHT", "JUICY", "SEGMENTED"],
+                "consumption": "Peeling releases a visible spray of zest. Sweetness causes a smile."
+            },
+            "bread": {
+                "form": "THE_RUSTIC_LOAF",
+                "properties": ["CRUSTY", "STEAMING_INTERIOR", "SOFT"],
+                "consumption": "Tearing it open releases a cloud of steam. Butter melts instantly."
+            },
+            "cheeseburger": {
+                "form": "THE_FEAST_STACK",
+                "properties": ["TOWERING", "DRIPPING", "SAVORY"],
+                "consumption": "Requires two hands. Sauce drips on the chin. Absolute satisfaction."
+            }
+        }
+    },
+    "emotional_spectrum": {
+        "psychological_physics": {
+            "law_of_tears": {
+                "definition": "Tears are huge, heavy globules.",
+                "joy": "BUOYANCY. The chest swells. Laughter shakes the body.",
+                "fear": "FREEZING. The hair stands up (literally). Eyes widen.",
+                "anger": "FLUSHING. The face turns red. Hair floats (magical pressure).",
+                "sadness": "WEIGHT. The head bows. Rain falls to match the mood.",
+                "awe": "SILENCE. The mouth opens. The wind stops to let you look."
+            }
+        }
+    },
+    "theological_objects": {
+        "definition": "Every object has a hidden name and a hidden spirit.",
+        "classification": {
+            "holy": "Hand-made, worn, gifted (e.g., The Hair Tie, The Knife).",
+            "profane": "Mass-produced, plastic, discarded (e.g., The Trash).",
+            "cursed": "Greedy, consuming, oily (e.g., The Gold, The Pollution)."
+        }
+    },
+    "combat_aesthetics": {
+        "kinetics_of_struggle": {
+            "law_of_impact": {
+                "definition": "Violence is messy and desperate, or magically fluid.",
+                "hit_stop": "Heavy pause on impact.",
+                "visual_feedback": "Sparks, sweat, dust clouds. No gore, just exhaustion."
+            },
+            "law_of_consequence": {
+                "definition": "Weapons are heavy. Using them is tiring.",
+                "animation": "Shoulders heave. Balance is lost. It is not cool; it is survival."
+            },
+            "law_of_curse": {
+                "definition": "Hatred manifests physically.",
+                "corruption_physics": "Black worms/goo erupt from the wound. Violence spreads like a disease."
+            }
+        }
+    }
+}

@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+    --font-display: 'Epilogue', sans-serif;
+    --font-body: 'Newsreader', serif;
+    --font-label: 'Space Grotesk', monospace;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    --color-surface-dim: #dcdad3;
+    --color-surface-bright: #fcf9f2;
+    --color-surface: #fcf9f2;
+    --color-background: #fcf9f2;
+    --color-surface-container-low: #f6f3ec;
+    --color-surface-container: #f1eee7;
+    --color-surface-container-high: #ebe8e1;
+    --color-surface-container-highest: #e5e2db;
+    --color-surface-container-lowest: #ffffff;
+    --color-primary: #000000;
+    --color-secondary: #5e5e5e;
+    --color-outline: #777777;
+    --color-error: #ba1a1a;
+}
+
+/* Custom styles for Analog Superintendent feel */
+body {
+    background-color: #fcf9f2;
+    color: #000000;
+    cursor: crosshair;
+    overflow-x: hidden;
+}
+
+.grain-overlay {
+    background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(0, 0, 0, 0.015) 2px,
+        rgba(0, 0, 0, 0.015) 4px
+    );
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Scanline and CRT Flicker */
+.scanlines {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.04) 50%),
+        linear-gradient(
+            90deg,
+            rgba(255, 0, 0, 0.02),
+            rgba(0, 255, 0, 0.01),
+            rgba(0, 0, 255, 0.02)
+        );
+    background-size:
+        100% 4px,
+        6px 100%;
+    z-index: 0;
+}
+
+@keyframes crt-flicker {
+    0% {
+        opacity: 0.985;
+    }
+    50% {
+        opacity: 0.995;
+    }
+    100% {
+        opacity: 0.985;
+    }
+}
+
+.flicker-effect {
+    animation: crt-flicker 0.15s infinite;
+}
+
+/* Terminal custom styling */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #f1eee7;
+}
+::-webkit-scrollbar-thumb {
+    background: #000000;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #3b3b3b;
+}
+
+/* Selection colors */
+::selection {
+    background: #000000;
+    color: #fcf9f2;
+}
+
+/* Custom pulse animations */
+@keyframes terminal-pulse {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.3;
+    }
+}
+.cursor-pulse {
+    animation: terminal-pulse 1s infinite;
+}

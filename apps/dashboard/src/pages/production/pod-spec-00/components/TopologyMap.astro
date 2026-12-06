@@ -1,0 +1,270 @@
+---
+const nodes = [
+  {
+    id: 'POD-15',
+    name: 'SCENE POD',
+    role: 'Upstream Scene Diffusion & Camera Spline',
+    type: 'UPSTREAM',
+    sla: '4 HR CYCLE / HARD_BLOCK',
+    status: 'OPERATIONAL',
+    x: 'col-span-1 md:col-span-4',
+  },
+  {
+    id: 'POD-07',
+    name: 'FOUNDATION POD',
+    role: 'Locked Character LoRAs & Style Weights',
+    type: 'UPSTREAM',
+    sla: 'ZERO_DRIFT_BENCHMARK',
+    status: 'OPERATIONAL',
+    x: 'col-span-1 md:col-span-4',
+  },
+  {
+    id: 'POD-11',
+    name: 'CONTINUITY POD',
+    role: 'Narrative Canon & Character State Prop Tracker',
+    type: 'PARALLEL',
+    sla: 'PROP_DAMAGE_VS_BUG',
+    status: 'ADVISORY',
+    x: 'col-span-1 md:col-span-4',
+  },
+  {
+    id: 'POD-13',
+    name: 'POLISH POD (CENTRAL NODE)',
+    role: 'Artifact & Defect Buffer Node (WORM Storage)',
+    type: 'CENTRAL',
+    sla: '100% ARTIFACT-FREE // DUAL SIGN-OFF',
+    status: 'OPERATIONAL // PRIMARY',
+    x: 'col-span-1 md:col-span-8 md:col-start-3',
+  },
+  {
+    id: 'POD-10',
+    name: 'ASSEMBLY POD',
+    role: 'Editorial Conformance & Broadcast QC Mastering',
+    type: 'DOWNSTREAM',
+    sla: 'REJECT_AND_REQUEST RIGHTS',
+    status: 'OPERATIONAL',
+    x: 'col-span-1 md:col-span-6',
+  },
+  {
+    id: 'POD-06',
+    name: 'DATA OPS & GOVERNANCE',
+    role: 'Macro-Node Governance & Contract Sign-off',
+    type: 'CUSTODIAN',
+    sla: 'FORMAL CHANGE CONTROL',
+    status: 'IMMUTABLE REGISTRY',
+    x: 'col-span-1 md:col-span-6',
+  },
+];
+---
+
+<div class="max-w-[1400px] mx-auto px-4 py-6">
+  {/* Top Banner */}
+  <div
+    class="border-2 border-black bg-black text-[#fcf9f2] p-4 mb-6 flex flex-wrap items-center justify-between gap-3 font-mono-code"
+  >
+    <div>
+      <div class="text-xs text-white/70 uppercase">
+        ARCHITECTURE DIAGRAM // MACRO-NODE: GENERATIVE CORE
+      </div>
+      <h2
+        class="font-display font-black text-2xl uppercase tracking-tight text-white"
+      >
+        INTER-POD CONTRACT TOPOLOGY MATRIX
+      </h2>
+    </div>
+    <div class="text-xs font-mono-code font-bold">
+      <span class="border border-white/40 px-2 py-1 uppercase">
+        TOPOLOGY STATUS: SYNCHRONIZED
+      </span>
+    </div>
+  </div>
+
+  {/* Interactive Topology Graph Canvas */}
+  <div
+    class="border-2 border-black bg-[#fcf9f2] p-6 mb-6 shadow-[2px_2px_0px_0px_#000000]"
+  >
+    <div
+      class="text-xs font-mono-code font-bold uppercase text-black/70 mb-4 pb-2 border-b-2 border-black flex items-center justify-between"
+    >
+      <span>MACRO-NODE DATAFLOW &amp; CONTRACT COUPLING</span>
+      <span class="text-[11px] font-normal italic">
+        * Click any Pod node to open its full 8-Monolith specification.
+      </span>
+    </div>
+
+    {/* Tier 1: Upstream Pods */}
+    <div
+      class="text-[11px] font-mono-code font-bold uppercase text-black/60 mb-2"
+    >
+      [ PHASE A: UPSTREAM CREATIVE &amp; MODEL ASSET NODES ]
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-4 mb-6">
+      {
+        nodes.slice(0, 3).map((node) => {
+          const jsonId = node.id.replace('POD-', '0');
+          return (
+            <a
+              href={`?json=${jsonId}`}
+              class={`${node.x} border-2 border-black bg-white p-4 cursor-pointer hover:bg-[#f6f3ec] transition-all hover:shadow-[3px_3px_0px_0px_#000000] block text-inherit no-underline`}
+            >
+              <div class="flex items-center justify-between pb-2 mb-2 border-b border-black/20 text-xs font-mono-code font-bold">
+                <span class="bg-black text-[#fcf9f2] px-2 py-0.5">
+                  {node.id}
+                </span>
+                <span class="text-[10px] uppercase text-black/70">
+                  {node.type}
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-lg uppercase text-black">
+                {node.name}
+              </h3>
+              <p class="font-narrative text-xs text-black/90 mt-1 mb-3">
+                {node.role}
+              </p>
+              <div class="border-t border-black/10 pt-2 text-[10px] font-mono-code font-bold uppercase text-black">
+                {node.sla}
+              </div>
+            </a>
+          );
+        })
+      }
+    </div>
+
+    {/* Directed Arrows */}
+    <div
+      class="flex justify-around items-center my-2 text-xs font-mono-code text-black/70 font-bold uppercase select-none"
+    >
+      <div class="flex items-center gap-1">
+        <span>v Raw Render Drops (4hr SLA)</span>
+      </div>
+      <div class="flex items-center gap-1">
+        <span>v Certified LoRAs / Escalations</span>
+      </div>
+      <div class="flex items-center gap-1">
+        <span>-- Canon Advisory</span>
+      </div>
+    </div>
+
+    {/* Tier 2: The Core Polish Pod (Center Node) */}
+    <div
+      class="text-[11px] font-mono-code font-bold uppercase text-black/60 mb-2 mt-4"
+    >
+      [ PHASE B: CENTRAL ARTIFACT &amp; DEFECT BUFFER NODE ]
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-4 mb-6">
+      <a
+        href="?json=013"
+        class="col-span-1 md:col-span-12 border-3 border-black bg-[#f6f3ec] p-5 cursor-pointer hover:bg-white transition-all shadow-[4px_4px_0px_0px_#000000] block text-inherit no-underline"
+      >
+        <div
+          class="flex flex-wrap items-center justify-between gap-2 pb-2 mb-2 border-b-2 border-black text-xs font-mono-code font-bold"
+        >
+          <div class="flex items-center gap-2">
+            <span class="bg-black text-[#fcf9f2] px-2.5 py-0.5 text-sm">
+              POD-13: POLISH POD
+            </span>
+            <span class="text-black uppercase"> CENTRAL STRUCTURAL ASSET </span>
+          </div>
+          <span class="border border-black bg-white px-2 py-0.5 text-[11px]">
+            WORM REPOSITORY: ACTIVE
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 my-2">
+          <div>
+            <div
+              class="text-[11px] font-mono-code font-bold uppercase text-black/70"
+            >
+              CORE BUFFER MANDATE:
+            </div>
+            <div class="text-xs font-narrative text-black mt-1">
+              Absorb all generative anomalies (extra digits, seam tearing,
+              temporal jitter).
+            </div>
+          </div>
+          <div>
+            <div
+              class="text-[11px] font-mono-code font-bold uppercase text-black/70"
+            >
+              DUAL-CONTROL PROTOCOL:
+            </div>
+            <div class="text-xs font-narrative text-black mt-1">
+              VFX Inpainting Artist sign-off + QA Reviewer gate verification
+              required.
+            </div>
+          </div>
+          <div>
+            <div
+              class="text-[11px] font-mono-code font-bold uppercase text-black/70"
+            >
+              STORAGE INTERFACE:
+            </div>
+            <div class="text-xs font-narrative text-black mt-1">
+              Private local write workspace; immutable SHA-256 WORM global read
+              publish.
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-black/20 pt-2 mt-2 flex items-center justify-between text-xs font-mono-code font-bold"
+        >
+          <span>ACTIVE CONTRACT: IMMUTABLE REGISTRY RECORD 2026.09.02</span>
+          <span class="underline uppercase"
+            >[ View Full POD-13 Monolith Spec &rarr; ]</span
+          >
+        </div>
+      </a>
+    </div>
+
+    {/* Directed Arrows */}
+    <div
+      class="flex justify-around items-center my-2 text-xs font-mono-code text-black/70 font-bold uppercase select-none"
+    >
+      <div class="flex items-center gap-1">
+        <span>v Immutable WORM Video Publishes</span>
+      </div>
+      <div class="flex items-center gap-1">
+        <span>v Governance &amp; Schema Audit</span>
+      </div>
+    </div>
+
+    {/* Tier 3: Downstream & Custodian Nodes */}
+    <div
+      class="text-[11px] font-mono-code font-bold uppercase text-black/60 mb-2 mt-4"
+    >
+      [ PHASE C: DOWNSTREAM EDITORIAL &amp; GOVERNANCE ]
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+      {
+        nodes.slice(4).map((node) => {
+          const jsonId = node.id.replace('POD-', '0');
+          return (
+            <a
+              href={`?json=${jsonId}`}
+              class={`${node.x} border-2 border-black bg-white p-4 cursor-pointer hover:bg-[#f6f3ec] transition-all hover:shadow-[3px_3px_0px_0px_#000000] block text-inherit no-underline`}
+            >
+              <div class="flex items-center justify-between pb-2 mb-2 border-b border-black/20 text-xs font-mono-code font-bold">
+                <span class="bg-black text-[#fcf9f2] px-2 py-0.5">
+                  {node.id}
+                </span>
+                <span class="text-[10px] uppercase text-black/70">
+                  {node.type}
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-lg uppercase text-black">
+                {node.name}
+              </h3>
+              <p class="font-narrative text-xs text-black/90 mt-1 mb-3">
+                {node.role}
+              </p>
+              <div class="border-t border-black/10 pt-2 text-[10px] font-mono-code font-bold uppercase text-black">
+                {node.sla}
+              </div>
+            </a>
+          );
+        })
+      }
+    </div>
+  </div>
+</div>

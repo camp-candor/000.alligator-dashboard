@@ -1,0 +1,168 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import './style.css';
+import { dossiers } from './data.ts';
+
+const dossier = dossiers[0];
+---
+
+<Layout title="Content Sheet 01">
+  <div
+    class="min-h-screen bg-surface font-body text-primary relative overflow-hidden select-text pb-24 pt-12 flicker-effect"
+  >
+    {/* Background patterns and CRT FX */}
+    <div class="fixed inset-0 grain-overlay z-10 pointer-events-none"></div>
+    <div class="scanlines"></div>
+
+    {/* Main Classified Document Section */}
+    <main class="max-w-5xl mx-auto px-6 relative z-20">
+      <article id={`dossier-${dossier.id}`} class="space-y-8">
+        {/* Header / Meta bar */}
+        <section class="flex flex-col items-center text-center">
+          <h1
+            class="font-display font-black text-3xl md:text-4xl mb-4 tracking-tighter leading-none uppercase text-primary"
+          >
+            {dossier.japaneseTitle}
+          </h1>
+
+          <div
+            class="flex items-center gap-3 font-label text-[10px] tracking-widest border border-primary/30 px-3 py-1.5 bg-surface text-primary"
+          >
+            <span>CLEARANCE: {dossier.clearance}</span>
+            <span class="w-1 h-1 rounded-full bg-emerald-600"></span>
+            <span>STATE: VERIFIED_DATA</span>
+          </div>
+
+          <div
+            class="mt-6 max-w-2xl text-center font-label text-[11px] leading-relaxed border-t border-primary/20 pt-4 px-4 uppercase tracking-wider text-primary/80 text-justify md:text-center"
+          >
+            {dossier.summary}
+          </div>
+        </section>
+
+        {/* Multi-column Bento/Brutalist Layout */}
+        <div class="border-2 border-primary bg-surface-container-lowest">
+          {/* File Header Tab */}
+          <div
+            class="bg-primary text-surface px-5 py-2 flex justify-between items-center font-label text-[10px] tracking-widest uppercase"
+          >
+            <span class="flex items-center gap-2">
+              <span class="inline-block w-1.5 h-1.5 bg-surface rounded-full"
+              ></span>
+              {dossier.title}
+            </span>
+            <span class="opacity-70 font-mono text-[9px]"
+              >{dossier.fileRef}</span
+            >
+          </div>
+
+          <div class="p-6 md:p-10">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-14">
+              {/* Column 1: Story Details & System Notices */}
+              <div class="space-y-6 text-justify leading-relaxed">
+                <span
+                  class="font-display text-4xl font-black block border-b-2 border-primary pb-1 mb-5"
+                >
+                  {dossier.col1Number}
+                </span>
+                <p
+                  class="font-body text-[15px] leading-relaxed italic text-primary/95 font-medium border-l-2 border-primary pl-4 py-1"
+                >
+                  {dossier.col1Italic}
+                </p>
+                <p
+                  class="font-body text-[14px] leading-relaxed text-primary/80"
+                >
+                  {dossier.col1Text}
+                </p>
+                {
+                  dossier.col1TextExtra && (
+                    <p class="font-body text-[14px] leading-relaxed text-primary/80">
+                      {dossier.col1TextExtra}
+                    </p>
+                  )
+                }
+
+                {/* Technical System Notice */}
+                <div
+                  class="p-4 border border-primary/30 bg-surface-container-high font-label text-[10px] leading-tight"
+                >
+                  <span class="block font-bold mb-1 underline"
+                    >SYSTEM_NOTICE:</span
+                  >
+                  <pre
+                    class="whitespace-pre-wrap font-mono leading-relaxed text-[9px] opacity-80">{dossier.col1Notice}</pre>
+                </div>
+              </div>
+
+              {/* Column 2: Narrative Columns */}
+              <div class="space-y-6 text-justify leading-relaxed">
+                <p
+                  class="font-body text-[14px] leading-relaxed text-primary/80"
+                >
+                  {dossier.col2Text1}
+                </p>
+                <p
+                  class="font-body text-[14px] leading-relaxed text-primary/80"
+                >
+                  {dossier.col2Text2}
+                </p>
+                <p
+                  class="font-body text-[14px] leading-relaxed text-primary/80"
+                >
+                  {dossier.col2Text3}
+                </p>
+              </div>
+
+              {/* Column 3: Pod Commands, Dialogue & Design Log */}
+              <div class="space-y-6 text-justify leading-relaxed">
+                <div
+                  class="p-4 bg-surface-container border border-primary/20 rounded-none relative"
+                >
+                  <div
+                    class="absolute -top-2 left-3 bg-primary text-surface text-[8px] font-mono px-1 tracking-widest"
+                  >
+                    ACTIVE_DIALOGUE
+                  </div>
+                  <p
+                    class="font-body text-[14px] leading-relaxed whitespace-pre-wrap pt-1 font-bold"
+                  >
+                    {dossier.col3Text1}
+                  </p>
+                </div>
+
+                <p
+                  class="font-body text-[14px] leading-relaxed text-primary/80"
+                >
+                  {dossier.col3Text2}
+                </p>
+
+                <div
+                  class="p-4 bg-surface-container border border-primary/20 rounded-none relative"
+                >
+                  <div
+                    class="absolute -top-2 left-3 bg-primary text-surface text-[8px] font-mono px-1 tracking-widest"
+                  >
+                    DESIGN_LOG
+                  </div>
+                  <p class="font-body text-[14px] leading-relaxed pt-1">
+                    {dossier.col3Text3}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    {
+      /* Static Footer (Completely clean, non-interactive, containing only the user's requested string) */
+    }
+    <footer
+      class="max-w-4xl mx-auto px-6 mt-20 pt-8 border-t border-primary/10 text-center text-[10px] font-label text-primary/40 tracking-wider"
+    >
+      For Camp Candor use only
+    </footer>
+  </div>
+</Layout>

@@ -1,0 +1,62 @@
+---
+interface MonolithContainerProps {
+  id: string;
+  monolithNumber: string;
+  code: string;
+  headerTitle: string;
+  innerTitle?: string;
+  bottomLeft: string;
+  bottomRight: string;
+  className?: string;
+}
+
+const {
+  id,
+  monolithNumber,
+  code,
+  headerTitle,
+  innerTitle,
+  bottomLeft,
+  bottomRight,
+  className = '',
+} = Astro.props;
+---
+
+<article
+  id={id}
+  class={`border-2 border-black bg-[#fcf9f2] flex flex-col justify-between shadow-[2px_2px_0px_0px_#000000] ${className}`}
+>
+  <div>
+    {/* Monolith Header Inverted Tape */}
+    <div
+      class="bg-black text-[#fcf9f2] px-3.5 py-1.5 flex items-center justify-between text-xs font-mono-code font-bold uppercase tracking-wider"
+    >
+      <span>
+        MONOLITH {monolithNumber} // {headerTitle}
+      </span>
+      <span class="text-white/80 text-[11px]">{code}</span>
+    </div>
+
+    {/* Monolith Inner Content */}
+    <div class="p-4 md:p-5">
+      {
+        innerTitle && (
+          <h2 class="font-display font-extrabold text-xl md:text-2xl uppercase tracking-tight text-black mb-4 pb-1 border-b border-black/15">
+            {innerTitle}
+          </h2>
+        )
+      }
+      <slot />
+    </div>
+  </div>
+
+  {/* Monolith Bottom Footer Bar */}
+  <div
+    class="border-t-2 border-black bg-[#f6f3ec] px-3.5 py-2 flex items-center justify-between text-[11px] md:text-xs font-mono-code font-bold uppercase tracking-tight"
+  >
+    <span class="text-black/80">{bottomLeft}</span>
+    <span class="bg-black text-[#fcf9f2] px-2 py-0.5 tracking-wider">
+      {bottomRight}
+    </span>
+  </div>
+</article>

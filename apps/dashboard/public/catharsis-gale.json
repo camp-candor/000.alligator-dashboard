@@ -1,0 +1,98 @@
+{
+    "meta": {
+        "character_id": "catharsis-gale",
+        "user_id": "usr_engineer_03",
+        "schemaVersion": "5.1",
+        "active_sources": ["LEXICON_V3"],
+        "createdAt": "2024-03-21T08:00:00Z",
+        "updatedAt": "2026-07-05T14:30:00Z"
+    },
+    "identity": {
+        "name": "Gale Catharsis Overdrive",
+        "alignment": "Aero Resonance",
+        "background": "Sky-Haven Dockyards",
+        "species": "Propulsion Reactor"
+    },
+    "description": {
+        "age": 420,
+        "height": "Length: 4.8 meters",
+        "weight": "Mass: 15 Metric Tons",
+        "eyes": "Output: Compressed Wind Vortex",
+        "skin": "Chassis: Aerodynamic Titanium-Slate Alloy",
+        "hair": "Nanite Active Coolants: Supercooled Cryo-Fluid",
+        "nationality": "High-Altitude Flight Consortium"
+    },
+    "personality": {
+        "traits": "Siphons passing air slipstreams to compress and discharge them in heavy sonic shockwaves. Extremely efficient at high speeds.",
+        "ideals": "Provides unmatched speed multipliers for capital starcraft or air-ships.",
+        "bonds": "Hardwired to the main throttle levers of the Royal Sky-Cruiser 'Sunderwind'.",
+        "flaws": "Incurring heavy thermal buildup if activated at altitudes below 1000m."
+    },
+    "vitalRecords": {
+        "gender": "Lead Eng. Zephyr",
+        "placeOfBirth": "SKY-HAVEN RESEARCH COMPLEX B",
+        "dateOfBirth": "Epoch III, Cycle 12",
+        "employerAffiliation": "ROYAL NAVY FOUNDRIES"
+    },
+    "notes": "A high-efficiency atmospheric thruster core that compresses air to sub-liquid densities before discharging it as kinetic propulsion. Regulated by heavy internal venting flaps that double as stabilizer sails during high-G turns.",
+    "definition": {
+        "abilityScoreGeneration": {
+            "method": "StandardArray",
+            "scores": {
+                "Strength": 10,
+                "Dexterity": 18,
+                "Constitution": 12,
+                "Intelligence": 14,
+                "Wisdom": 10,
+                "Charisma": 11
+            }
+        },
+        "progression": {}
+    },
+    "proficiencies": {
+        "skills": [
+            {
+                "name": "Atmospheric Survival",
+                "source": "Terrain: Peak",
+                "modifier": "proficient"
+            }
+        ],
+        "saving_throws": ["Thermal Flow Fail-Safe"],
+        "armor": ["Deflection Engine Cowling"],
+        "weapons": ["Auxiliary Afterburners"],
+        "tools": ["Calibration Gauges"],
+        "languages": ["Aethelgard Core Protocol"]
+    },
+    "current": {
+        "xp": 95000,
+        "currentHp": 84,
+        "temporaryHp": 0,
+        "usedHitDice": {},
+        "deathSaves": { "successes": 0, "failures": 0 },
+        "conditions": [],
+        "exhaustionLevel": 0,
+        "inspiration": false,
+        "activeEffects": [],
+        "usedResources": {},
+        "usedSpellSlots": {
+            "level_1": 0,
+            "level_2": 0,
+            "level_3": 0,
+            "level_4": 0,
+            "level_5": 0,
+            "level_6": 0,
+            "level_7": 0,
+            "level_8": 0,
+            "level_9": 0
+        },
+        "inventory": {
+            "currency": { "cp": 20, "sp": 10, "gp": 800, "pp": 0 },
+            "items": {},
+            "loadout": {
+                "worn": [],
+                "held": { "main_hand": "", "off_hand": "" },
+                "attuned_items": []
+            }
+        }
+    }
+}

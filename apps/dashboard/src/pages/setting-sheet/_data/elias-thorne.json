@@ -1,0 +1,148 @@
+{
+    "meta": {
+        "character_id": "elias-thorne",
+        "user_id": "usr_analyst_elias",
+        "schemaVersion": "5.1",
+        "active_sources": ["NADIR_INFRA_V4"],
+        "createdAt": "2024-03-22T09:15:00Z",
+        "updatedAt": "2026-07-05T14:30:00Z"
+    },
+    "identity": {
+        "name": "Nadir Armored Crypt-Server Node",
+        "alignment": "Vigilante Security Countermeasures",
+        "background": "Rusted Concrete Sea-Wall Bunker",
+        "species": "Armored Network Crypt-Server"
+    },
+    "description": {
+        "age": 12,
+        "height": "Width: 2.1 meters",
+        "weight": "Terminal Core: 1.5 Metric Tons",
+        "eyes": "Primary Star Class: Heavy cryptographic ledger logs",
+        "skin": "Crust bedrock bedrock: Reinforced concrete & lead-lined steel plates",
+        "hair": "Atmosphere composition: Sub-zero liquid helium coolant",
+        "nationality": "Aura Marina Shoreline Sea-Wall"
+    },
+    "personality": {
+        "traits": "Reinforced with dense depleted-uranium electromagnetic shielding to prevent physical entry or corporate signal-burn attacks. Stores physical backups of executive evidence.",
+        "ideals": "Strategic Yields: Cryptographic evidence vaults containing unredacted bribes, yacht coordinates, and financial logs of Aura Marina's corrupt CEOs.",
+        "bonds": "Boundary Regions: Permanently welded within the flooded maintenance room inside the seawall under Section 9.",
+        "flaws": "Planar fractures: Requires heavy liquid nitrogen and helium circulation to maintain server core temperatures during decryption cycles."
+    },
+    "vitalRecords": {
+        "gender": "Lead Engineer Elias Thorne",
+        "placeOfBirth": "AURA MARINA SHORELINE SEA-WALL",
+        "dateOfBirth": "Epoch IV, Cycle 10",
+        "employerAffiliation": "NADIR COVERT FOUNDRY"
+    },
+    "notes": "A heavily fortified, sub-surface crypt-server node permanently encased inside the concrete sea-wall beneath Aura Marina's coastal slums. Designed to withstand tactical corporate demolition charges and drone strikes, it holds the master evidence vaults compiled by Nadir field agents. All databases are encrypted using the biometric distress and despair signatures of the local shoreline outcasts, rendering them invisible to corporate satellite scans.",
+    "definition": {
+        "abilityScoreGeneration": {
+            "method": "StandardArray",
+            "scores": {
+                "Strength": 18,
+                "Dexterity": 10,
+                "Constitution": 16,
+                "Intelligence": 12,
+                "Wisdom": 11,
+                "Charisma": 9
+            }
+        },
+        "progression": {}
+    },
+    "proficiencies": {
+        "skills": [
+            {
+                "name": "Underbelly Tradecraft",
+                "source": "Seawall Operations",
+                "modifier": "proficient"
+            }
+        ],
+        "saving_throws": ["Sovereign Executive Leverage Guard"],
+        "armor": ["Heavy Lead-Lined Cryptographic Shielding"],
+        "weapons": ["Automated Decoy Emitters", "Magnetic Trap Carbines"],
+        "tools": ["De-wiring Terminals", "Quantum Frequency Scramblers"],
+        "languages": [
+            "Outcast Dock Binary Slang",
+            "Corporate Mainframe Root-Dialects"
+        ]
+    },
+    "spellcasting": {
+        "sources": [
+            {
+                "source": "Seawall Decryption Core",
+                "ability": "Sovereign Influence",
+                "cantrips": [
+                    "Vault Lock",
+                    "Bunker Echo",
+                    "Silt Pulse",
+                    "Static Shield"
+                ],
+                "known_spells": [
+                    "Bunker Fortification",
+                    "Mainframe Defense Cascade",
+                    "Data Wipe Protocol",
+                    "Trace Scramble Shield"
+                ]
+            }
+        ]
+    },
+    "current": {
+        "xp": 210000,
+        "currentHp": 150,
+        "temporaryHp": 30,
+        "usedHitDice": { "d10": 0 },
+        "deathSaves": { "successes": 0, "failures": 0 },
+        "conditions": [],
+        "exhaustionLevel": 0,
+        "inspiration": true,
+        "activeEffects": ["VAULT_LOCKED"],
+        "usedResources": {},
+        "usedSpellSlots": {
+            "level_1": 0,
+            "level_2": 0,
+            "level_3": 0,
+            "level_4": 0,
+            "level_5": 0,
+            "level_6": 0,
+            "level_7": 0,
+            "level_8": 0,
+            "level_9": 0
+        },
+        "usedItemCharges": {},
+        "inventory": {
+            "currency": { "cp": 50, "sp": 10, "gp": 4500, "pp": 100 },
+            "items": {
+                "evidence_drive": {
+                    "item_id": "ceo_blackmail_evidence_drive",
+                    "quantity": 1
+                }
+            },
+            "loadout": {
+                "worn": ["evidence_drive"],
+                "held": { "main_hand": "evidence_drive", "off_hand": "" },
+                "attuned_items": ["evidence_drive"]
+            }
+        }
+    },
+    "psychology": {
+        "diagnostics": {
+            "insanity": 1,
+            "corruption": 2,
+            "synchronicity": 9,
+            "inspiration": 6
+        },
+        "supplies": {
+            "waterWine": 1,
+            "rations": 4,
+            "feed": 0,
+            "stabilizers": 5,
+            "bioOil": 3,
+            "weldingSlag": 4
+        },
+        "manifestations": "Structural integrity remains at maximum capacity. Lead shielding is perfectly intact against Aegis radar search sweeps.",
+        "operativeNotes": {
+            "column1": "The master files of CEO Julian Sterling's offshore briberies and illegal offshore shell operations are fully backed up on the local hard drives. The biometric despair encryption key derived from Section 9 outcasts remains fully synchronized.",
+            "column2": "If the sea-wall shantytown is targeted for full forced evacuation, we must execute a complete decentralized network mirror before severing physical fiber lines."
+        }
+    }
+}

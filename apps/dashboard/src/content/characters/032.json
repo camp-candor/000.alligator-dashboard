@@ -1,0 +1,350 @@
+{
+    "archiveBanner": "WIREGRASS BASIN ARCHIVE // DOSSIER 032",
+    "metadata": {
+        "recordNumber": "032",
+        "code": "DOSSIER 0032-V",
+        "role": "THE INDUSTRIAL STRIP-BARON / TITANIUM SPECULATOR",
+        "department": "TITANIUM EXTRACTION & BEHAVIORAL CONSENT // ATLANTIC MINERAL CORRIDOR",
+        "archive": "WIREGRASS BASIN ARCHIVE",
+        "status": "STATUS: ACTIVE OPERATIVE / MANUFACTURED CONSENT",
+        "name": "IONA VANCE",
+        "title": "032: IONA VANCE",
+        "subtitle": "THE INDUSTRIAL STRIP-BARON / TITANIUM SPECULATOR | PHILOSOPHY: WALTER LIPPMANN (MANUFACTURE OF CONSENT & THE PHANTOM PUBLIC)",
+        "systemId": "WBP-032-VANCE",
+        "subJurisdiction": "WIREGRASS BASIN / OKRA-TRAIL STRIP MINE & CORPORATE CONSENT OFFICE",
+        "threatToBiology": "TOTAL STRIP-MINING OF WATER TABLES, CORPORATE FOCUS-GROUP MEDIA MONOPOLIZATION, AND COGNITIVE PACIFICATION OF DISPLACED RESIDENTS",
+        "operativeFunction": "Heavy Titanium Sands Extraction, Manufactured Public Consensus, Corporate Legal Insulation, and Liquid Capital Dispossession",
+        "apparatusAlignment": "Walter Lippmann (Public Opinion; The Phantom Public; Manufacture of Consent; Specialized Class Governance; Epistemic Elite Rule)",
+        "pathologicalDefense": "Clinical Spreadsheets, Polished PR Euphemisms, and Sociometric Polling Data Masking Total Disdain for the Unreflective Mass Public"
+    },
+    "portrait": {
+        "primaryImageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "fallbackImageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "subjectLabel": "SUBJECT:",
+        "subjectName": "Iona Vance",
+        "subjectMeta": "The Industrial Strip-Baron / Titanium Speculator // Wiregrass Basin",
+        "altText": "Iona Vance - Corporate Consent & Mineral Dossier",
+        "contrast": "contrast-150",
+        "brightness": "brightness-95",
+        "paperTintOpacity": 20
+    },
+    "labels": {
+        "systemIdLabel": "COMMISSION ID:",
+        "subJurisdictionLabel": "JURISDICTION:",
+        "operativeFunctionLabel": "OPERATIVE FUNCTION",
+        "apparatusAlignmentLabel": "APPARATUS ALIGNMENT",
+        "pathologicalDefenseLabel": "PATHOLOGICAL DEFENSE"
+    },
+    "vitalsAndEnvironment": {
+        "title": "BIOMETRICS & BEHAVIORAL DEMEANOR",
+        "subtitle": "Physiological telemetry, executive poise, and environmental conditions during corporate land acquisition",
+        "telemetry": [
+            {
+                "label": "MINERAL EXTRACTION RATE",
+                "value": "14,800 TONS/WK",
+                "subtext": "Heavy mineral sands / rutile & ilmenite strip recovery",
+                "badge": "ACTIVE STRIP",
+                "status": "nominal"
+            },
+            {
+                "label": "PUBLIC CONSENT INDEX",
+                "value": "94.2% COMPLIANT",
+                "subtext": "Targeted regional radio ads & philanthropic grants",
+                "badge": "LIPPMANN RATIO",
+                "status": "nominal"
+            },
+            {
+                "label": "LITIGATION EXPOSURE",
+                "value": "$0.00 ZERO-LIABILITY",
+                "subtext": "Indemnification covenants signed across 4 counties",
+                "badge": "SHIELDED",
+                "status": "nominal"
+            },
+            {
+                "label": "AQUIFER DEPRESSION",
+                "value": "-142.5 FEET",
+                "subtext": "Subsurface draw-down across Floridan Limestone",
+                "badge": "IRREVERSIBLE",
+                "status": "alert"
+            }
+        ],
+        "postureAndWalking": {
+            "title": "EXECUTIVE DEMEANOR & LIPPMANNIAN COMPOSURE",
+            "badge": "BEHAVIORAL SPEC",
+            "description": "Moves through muddy mining pits in bespoke Italian trench coats and spotless rubber galoshes. Speaks with measured, modulated executive cadence, treating hostile rural landowners not with fury, but with polite statistical condescension as uninformed 'spectators in the grand theater of economic progress.'"
+        },
+        "environmentAppearance": {
+            "title": "OFFICE ENCLAVE & REGIONAL HEADQUARTERS",
+            "labels": {
+                "officeEnvironmentLabel": "CONSENT SANCTUM:",
+                "securityEscortLabel": "EXECUTIVE DETAIL:",
+                "bootsAndClothesLabel": "ATTIRE:",
+                "scentLabel": "ATMOSPHERE:"
+            },
+            "officeEnvironment": "A modular steel-and-glass corporate compound overlooking excavated titanium pits, outfitted with dual Bloomberg terminals, regional polling heatmaps, and acoustic dampening panels.",
+            "securityEscort": "Two corporate legal liaisons and an unbadged private security driver carrying suppressed sidearms and nondisclosure settlement packets.",
+            "bootsAndClothes": "Tailored charcoal wool coat over high-collared silk blouse, Italian leather notebook binder, and titanium-rimmed spectacle frames.",
+            "scent": "Ozone, French pressed coffee, pressed legal bond paper, and fresh rainwater cutting through pulverized silica dust."
+        }
+    },
+    "operationalMatrix": {
+        "title": "LIPPMANNIAN TECHNOCRATIC HEGEMONY & EXTRACTION VECTORS",
+        "subtitle": "Manufacture of consent, epistemic gatekeeping, and hydrological arbitrage",
+        "headers": {
+            "capability": "DIRECTIVE / CAPABILITY",
+            "rating": "STATUS",
+            "meaning": "TACTICAL MEANING & REAL-WORLD EXECUTION"
+        },
+        "rows": [
+            {
+                "token": "MANUFACTURE_OF_CONSENT",
+                "plainName": "Manufacture of Public Consent",
+                "state": "HEGEMONIC",
+                "protocol": "The bewildered herd cannot govern complex resource allocation; engineering agreement through curated information environments is a necessary modern duty.",
+                "plainProtocol": "Deploys targeted regional newspaper inserts, radio spots, and local philanthropic grants to make industrial strip-mining appear as benign economic salvation.",
+                "active": true
+            },
+            {
+                "token": "THE_PHANTOM_PUBLIC",
+                "plainName": "Phantom Public Neutralization",
+                "state": "OPERATIONAL",
+                "protocol": "Treats the public as deaf spectators incapable of expert governance; isolates citizen groups into disunited, emotional reactive fragments.",
+                "plainProtocol": "Neutralizes grassroots farm resistance by channeling civic meetings into endless procedural subcommittees and technical impact comment periods.",
+                "active": true
+            },
+            {
+                "token": "TITANIUM_SPIRAL_SEPARATION",
+                "plainName": "Heavy Mineral Sand Extraction",
+                "state": "MAX_RECOVERY",
+                "protocol": "Strikes prehistoric coastal dunes with hydraulic monitors and multi-stage spiral gravity banks to harvest pure rutile and zircon.",
+                "plainProtocol": "Digs 80-foot open-trench strip mines through scrub pine, pumping sandy slurry to floating dredge concentrators 24 hours a day.",
+                "active": true
+            },
+            {
+                "token": "AQUIFER_DEPRESSION_ARBITRAGE",
+                "plainName": "Subsurface Hydrological Depletion",
+                "state": "EXPLOITATION",
+                "protocol": "Depresses local Floridan limestone recharge pools through industrial dewatering, compelling adjacent landowners to sell desiccated parcels.",
+                "plainProtocol": "Causes shallow private cattle wells to run dry, then arrives with generous cash buyout offers before foreclosure auctions.",
+                "active": true
+            },
+            {
+                "token": "LEGAL_INDEMNITY_INSULATION",
+                "plainName": "Asymmetric Legal Defense Wall",
+                "state": "IMPREGNABLE",
+                "protocol": "Enforces pre-emptive liability releases and mineral severance deeds drafted by top maritime and corporate resource attorneys.",
+                "plainProtocol": "Buries rural county judges in thousands of pages of federal environmental variances, making local enforcement impossible.",
+                "active": true
+            }
+        ]
+    },
+    "theoreticalArchitecture": {
+        "headerTitle": "CORE THEORETICAL ARCHITECTURE",
+        "headerBadge": "WALTER LIPPMANN (PUBLIC OPINION & THE PHANTOM PUBLIC)",
+        "quadrants": {
+            "rsa": {
+                "title": "THE CORPORATE CONCLAVE & THE SPECIALIZED CLASS",
+                "summary": "Walter Lippmann posited that modern industrial society is vastly too complex for the average citizen to grasp. Governance must therefore be entrusted to a 'specialized class' of technical and economic experts who operate behind closed doors. Vance embodies this elite technocrat: she does not rule by sheriff's batons, but by manipulating market forces, geological surveys, and capital allocation mechanisms that simple rural residents cannot decipher."
+            },
+            "interpellation": {
+                "title": "MANUFACTURING CIVIC CONSENT",
+                "summary": "Lippmann demonstrated that in a nominal democracy, consensus must be manufactured through psychological techniques and controlled information streams. Vance does not fight the populace; she seduces their leadership. She endows high school football lighting, funds the county fair grandstand, and provides free municipal water hookups, turning potential class enemies into grateful corporate dependents."
+            },
+            "processWithoutSubject": {
+                "title": "THE PHANTOM PUBLIC AS ILLUSION",
+                "summary": "In 'The Phantom Public', Lippmann argued that the sovereign citizen is a fictional ghost created by democratic romantics. The public does not have coherent will or technical understanding; they merely react to crude symbols when prodded by crisis. Vance exploits this dynamic by ensuring crises are defined on her terms--framing titanium mining as patriotic national defense and technological inevitability."
+            },
+            "structuralOverdetermination": {
+                "title": "THE STEREOTYPED PSEUDO-ENVIRONMENT",
+                "summary": "Human beings do not react to the real world, but to the 'pictures in their heads'--a curated pseudo-environment constructed by media and institutional filters. Vance maintains tight control over the local pseudo-environment, funding the sole local print daily and purchasing dominant advertising spots across all broadcast radio stations in the Wiregrass Basin."
+            }
+        },
+        "psychologicalEngine": {
+            "tagline": "THE PSYCHOLOGICAL ENGINE // EPISTEMIC NARCISSISM",
+            "title": "THE ENLIGHTENED SHEPHERD VS. THE UNWASHED HERD",
+            "description": "Iona Vance's ruthless efficiency is fueled by profound intellectual elitism. Having escaped rural poverty through elite Ivy League engineering and corporate finance fellowships, she harbors private contempt for working-class citizens who cling to family land and ancestral graves. She genuinely believes she is doing them a favor by stripping their topsoil and turning their useless sandy scrub into high-value aerospace pigments and liquid cash.",
+            "watermark": "VANCE"
+        }
+    },
+    "tenPhaseProtocol": {
+        "headerBarTitle": "10-PHASE CORPORATE ACQUISITION & EXTRACTION ARCHITECTURE",
+        "headerBarSuffix": "OPERATIONAL PHASES ACTIVE",
+        "manualCode": "CRITICAL ACTOR MANUAL // DOSSIER 032",
+        "title": "Building Character 032: Iona Vance",
+        "subtitle": "The Industrial Strip-Baron / Titanium Speculator | Philosophy: Walter Lippmann (Public Opinion & The Phantom Public)",
+        "phasePrefix": "PHASE",
+        "defaultAlertLabel": "CORPORATE DIRECTIVE / FIELD LOG:",
+        "preamble": [
+            "To embody Iona Vance is to perform the quiet, chilling majesty of modern technocratic capital. While the backwoods barons and warlords of the Wiregrass Basin scream, brandish shotguns, and threaten bloody evictions, Vance enters the room with a warm smile, an immaculate leather portfolio, and a spreadsheet that quietly proves your family's destruction is mathematically inevitable.",
+            "Vance is grounded in Walter Lippmann's philosophy of democratic realism. She understands that the 'public' is a myth. People do not vote on facts; they vote on feelings, symbols, and anxieties. By mastering the manufacture of consent, she can strip-mine entire counties while the residents praise her as a generous civic benefactor.",
+            "The actor must balance utter executive ruthlessness with genuine, almost maternal warmth. Vance never raises her voice. She never displays anger. When confronted by a furious farmer whose well she has dried up, she treats him like an upset child who simply doesn't understand why the doctor has to administer a vaccination."
+        ],
+        "phases": [
+            {
+                "number": "01",
+                "title": "GEOLOGICAL RADIOMETRIC SURVEY & TARGET IDENTIFICATION",
+                "tag": "AIRBORNE RECON",
+                "objective": "Deploy low-altitude magnetometers and radiometric lidar sweeps across Wiregrass County to detect ancient shoreline titanium deposits.",
+                "quote": "The soil doesn't care who holds the deed; it only answers to the heavy mineral concentrations beneath the scrub pine.",
+                "alert": "Identified 4,200 acres of high-grade rutile and ilmenite under ancestral family peanut farms along the Okra-Trail corridor.",
+                "incidentFile": "SURVEY-LOG-032-ALPHA",
+                "details": [
+                    {
+                        "label": "SENSOR MATRIX",
+                        "content": "Gamma-ray spectrometry revealing thorium-associated heavy mineral sands at 40-foot depths."
+                    },
+                    {
+                        "label": "LEGAL REVIEW",
+                        "content": "Cross-referencing 19th-century severed mineral rights deeds stored in county basement archives."
+                    }
+                ]
+            },
+            {
+                "number": "02",
+                "title": "SOCIOMETRIC MAPPING & CIVIC SEDUCTION",
+                "tag": "CONSENT PREPARATION",
+                "objective": "Analyze town council members, church elders, and school board trustees to determine their price, vulnerabilities, and vanity points.",
+                "quote": "You never fight an elected official when you can simply buy their daughter a college marching band uniform.",
+                "alert": "Delivered $50,000 philanthropic endowment for new high school stadium lighting; Mayor attended ceremonial ribbon-cutting.",
+                "incidentFile": "SOCIOMETRIC-MEMO-44"
+            },
+            {
+                "number": "03",
+                "title": "MANUFACTURED CONSENT MEDIA BLITZ",
+                "tag": "PUBLIC OPINION",
+                "objective": "Flood local newspapers and Christian radio broadcasts with sponsored segments highlighting patriotic titanium production for defense aircraft.",
+                "quote": "The bewildered herd demands a heroic narrative. Give them national security and local jobs, and they will applaud the bulldozers.",
+                "alert": "Wiregrass Herald prints front-page editorial celebrating 'The Clean Mineral Renaissance' written by Vance's corporate PR firm.",
+                "incidentFile": "PR-CAMPAIGN-VANCE-03"
+            },
+            {
+                "number": "04",
+                "title": "HYDROLOGICAL DRAWDOWN & AQUIFER DEPRESSION",
+                "tag": "RESOURCE CORNER",
+                "objective": "Begin deep-well industrial test pumping to lower the local water table, subtly degrading agricultural yields on neighboring parcels.",
+                "quote": "Water is the blood of the basin. Restrict the flow, and the landholder will voluntarily surrender within two dry seasons.",
+                "alert": "Twelve adjacent shallow domestic wells report sulfur odor and dry suction; county emergency water deliveries initiated.",
+                "incidentFile": "HYDRO-REPORT-DEWATER"
+            },
+            {
+                "number": "05",
+                "title": "PRE-EMPTIVE CASH BUYOUT DISPATCH",
+                "tag": "LAND HARVEST",
+                "objective": "Dispatch mobile notary teams offering lump-sum wire transfers at 140% of agricultural tax value to distressed farmers.",
+                "quote": "Sign here, Mr. Thurmond. Take the check, move into town, and let the grandchildren go to college without dirt under their fingernails.",
+                "alert": "Secured 88% contiguous parcel ownership along the northern extraction corridor in 14 business days.",
+                "incidentFile": "DEED-TRANSFER-BATCH-09"
+            },
+            {
+                "number": "06",
+                "title": "DREDGE MOBILIZATION & HEAVY GRAVITY SEPARATION",
+                "tag": "ACTIVE STRIP",
+                "objective": "Commission 2,000-horsepower floating cutter suction dredges to carve 100-foot-wide extraction trenches through ancient dune lines.",
+                "quote": "Watch the spirals spin. Gravity does the work of God: heavy black ilmenite sinks to the bottom; worthless white silica washes away.",
+                "alert": "Dredge Unit 01 operating at continuous 98.4% efficiency, producing 400 rail cars of ilmenite concentrate monthly.",
+                "incidentFile": "STRIP-LOG-CORRIDOR-01"
+            },
+            {
+                "number": "07",
+                "title": "REGULATORY FIREWALL & ASYMMETRIC LEGAL DEFENSE",
+                "tag": "COURT IMMUNITY",
+                "objective": "File federal pre-emption suits against any municipal zoning challenges or EPA administrative review notices.",
+                "quote": "Local judges cannot comprehend federal interstate commerce precedents. One federal injunction freezes their jurisdiction indefinitely.",
+                "alert": "State Circuit Court dismissal granted against three environmental coalitions with prejudice.",
+                "incidentFile": "INJUNCTION-WBP-032-FED"
+            },
+            {
+                "number": "08",
+                "title": "DISPOSSESSED LABOR ABSORPTION",
+                "tag": "LABOR PACIFICATION",
+                "objective": "Hire the sons and daughters of former landowners as hourly dredge operators and heavy machinery mechanics.",
+                "quote": "When a man's grandson is drawing a $28-an-hour wage from my payroll, the grandfather stops throwing rocks at my trucks.",
+                "alert": "Corporate safety orientation onboarded 64 local residents; zero union representation allowed under strict independent contractor clauses.",
+                "incidentFile": "HR-ENROLLMENT-COHORT-4"
+            },
+            {
+                "number": "09",
+                "title": "TAILINGS RECLAMATION & ECO-THEATER",
+                "tag": "PERCEPTUAL ILLUSION",
+                "objective": "Recontour stripped sand pits into artificial pine plantations and manicured duck ponds for staged corporate sustainability reports.",
+                "quote": "Plant five thousand slash pines, take glossy drone photographs at sunset, and the Sierra Club will give you an environmental stewardship award.",
+                "alert": "Annual Sustainability Gala hosted at reclaimed Pond Alpha; state senators praise Vance as 'The Green Stripper'.",
+                "incidentFile": "ECO-THEATER-ANNUAL-REPORT"
+            },
+            {
+                "number": "10",
+                "title": "CAPITAL OFFSHORING & TERMINAL REHYDRATION",
+                "tag": "FINAL ARBITRAGE",
+                "objective": "Transfer all mineral asset yields into Bermudian holding companies before abandoning exhausted pits to state tax defaults.",
+                "quote": "The basin gave us its heavy metals. We leave behind the sand, the water, and the memories. That is the nature of civilization.",
+                "alert": "Final corporate dividend distribution cleared; municipal restoration trust funded with depreciated equity shares.",
+                "incidentFile": "TERMINAL-CLOSEOUT-032"
+            }
+        ]
+    },
+    "testimonies": {
+        "title": "NETWORK TESTIMONIES & AFFIDAVITS",
+        "items": [
+            {
+                "name": "CLYDE B. THURMOND",
+                "role": "Displaced Cattle Farmer / Section 14",
+                "recordId": "AFF-032-A",
+                "quote": "She walked onto my porch with three lawyers and a color-coded pie chart showing that my family well was going dry regardless of the mine. She offered me twice appraised tax value in cash, smiled like a school principal, and had the deed signed before my coffee went cold."
+            },
+            {
+                "name": "DR. ARLO CHEN",
+                "role": "Regional Hydrologist / Geological Survey",
+                "recordId": "AFF-032-B",
+                "quote": "Vance doesn't break environmental statutes; she authors them. She invited the regulatory committee to an all-expenses symposium on sustainable extraction, handed them pre-drafted variance forms, and received unanimous approval before noon."
+            },
+            {
+                "name": "SHERIFF RYAN DAVID",
+                "role": "Landed Aristocrat / County High Sheriff (Dossier 001)",
+                "recordId": "AFF-032-C",
+                "quote": "She understands property rights better than anyone in this county. She doesn't fight over fence lines; she buys the deed, sever the mineral title, and pays her private retainers in cash. A woman of pure sovereign efficiency."
+            }
+        ]
+    },
+    "threatToBiology": {
+        "headerTitle": "FIELD CLASSIFICATION EXPLAINED",
+        "fieldCode": "CODE: THREAT TO BIOLOGY // 032-TITANIUM",
+        "rating": "EXTREME / HYDROLOGICAL & SOCIOMETRIC",
+        "ratingPrefix": "RATING:",
+        "ratingBadge": "IRREVOCABLE DRAWDOWN",
+        "targetBadge": "WATER TABLE & CIVIC WILL",
+        "plainLanguageLabel": "WHAT THIS MEANS IN SIMPLE TERMS:",
+        "plainLanguageClarification": "Iona Vance will not shoot you. She will buy your newspaper, dry up your well, pay off your probate judge, and offer your children hourly jobs driving her bulldozers until your family farm ceases to exist.",
+        "definitionLabel": "OPERATIONAL DEFINITION:",
+        "operationalDefinition": "The systematic application of Walter Lippmann's technocratic media control and large-scale industrial titanium dredge mining to strip rural ecosystems of economic autonomy and natural hydrology while maintaining high public approval.",
+        "dimensionsTitle": "PRIMARY THREAT VECTORS",
+        "vectorPrefix": "VECTOR",
+        "dimensions": [
+            {
+                "vector": "01",
+                "altheusserianConcept": "HYDROLOGICAL ERADICATION",
+                "content": "Dewatering extraction trenches drops the regional Floridan water table by over 140 feet, killing hardwood bottomlands and forcing shallow agricultural wells into irreversible failure."
+            },
+            {
+                "vector": "02",
+                "altheusserianConcept": "MANUFACTURED COGNITIVE PACIFICATION",
+                "content": "Complete monopolization of local print, broadcast, and civic communication streams leaves the citizenry unable to articulate resistance, converting displacement into perceived modernization."
+            },
+            {
+                "vector": "03",
+                "altheusserianConcept": "SEVERED MINERAL DISPOSSESSION",
+                "content": "Exploits 100-year-old split-estate mineral deeds to strip topsoil regardless of surface-owner consent, leaving behind sterile silica sand deserts masquerading as reclaimed timber."
+            }
+        ],
+        "tacticalAdvisory": {
+            "warning": "DO NOT ATTEMPT GRASSROOTS CIVIC LITIGATION AGAINST VANCE ENTERPRISES.",
+            "quote": "You cannot defeat a woman whose lawyers write the law and whose PR team writes your local evening news."
+        }
+    },
+    "visualTheme": {
+        "paperBackground": "#f0fdfa",
+        "cardBackground": "#ffffff",
+        "accentColor": "#0f766e",
+        "borderColor": "#115e59",
+        "watermarkText": "VANCE // 032"
+    }
+}

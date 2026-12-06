@@ -1,0 +1,249 @@
+{
+    "combat_aesthetics": {
+        "meta_doctrine": {
+            "id": "axiom_struggle_heavy",
+            "intent": "To render violence as a desperate, physical act with spiritual consequences.",
+            "core_pillar": "WEIGHT_AND_CONSEQUENCE"
+        },
+        "theology_of_violence": {
+            "law_of_reluctance": {
+                "definition": "The start of combat is hesitant. The end is tragic.",
+                "animation_bias": {
+                    "draw_speed": "SLOW",
+                    "guard_stance": "SHAKING / TENSE",
+                    "expression": "GRITTED_TEETH_OR_WIDE_EYES"
+                }
+            },
+            "law_of_the_curse": {
+                "definition": "To kill is to invite corruption.",
+                "visual_manifestation": "Hatred is not invisible. It appears as black smoke, worms, or purple miasma clinging to the weapon."
+            }
+        },
+        "kinetics_of_struggle": {
+            "physics_engine_overrides": {
+                "inertia_multiplier": 2.5,
+                "drag_coefficient": "ATMOSPHERIC_THICKNESS",
+                "gravity_on_impact": "MOMENTARY_INCREASE"
+            },
+            "animation_principles": {
+                "anticipation": {
+                    "description": "Every attack requires a visible gathering of energy.",
+                    "frames": "Hyper-exaggerated wind-up. The fabric of the clothes tightens. The feet dig into the earth."
+                },
+                "follow_through": {
+                    "description": "The weapon is heavier than the wielder.",
+                    "behavior": "A missed swing throws the attacker off balance. They stumble. Recovery takes time."
+                },
+                "impact_stop": {
+                    "description": "The moment of collision freezes time.",
+                    "duration": "3 to 5 frames of absolute stillness on hit.",
+                    "camera_shake": "Low frequency, high amplitude. A 'thud' not a 'shudder'."
+                }
+            }
+        },
+        "weapon_phenomenology": {
+            "The_Sword": {
+                "archetype": "THE_HEAVY_SLAB",
+                "material": "Rusted Iron or Ancient Steel",
+                "visual_language": {
+                    "idle": "Held with two hands. Tip drags in the dirt.",
+                    "swing": "A wide, desperate arc. Leaves a trail of wind displacement (white lines).",
+                    "impact": "Sparks (orange/yellow). Dust cloud. No clean cuts; it crushes."
+                },
+                "audio_profile": {
+                    "swing_sound": "Heavy 'Whoosh' (Wind in a tunnel).",
+                    "hit_sound": "Dull 'Clang' (Bell wrapped in cloth).",
+                    "block_sound": "Grinding metal. Screeching resonance."
+                }
+            },
+            "The_Arrow": {
+                "archetype": "THE_ANGRY_WASP",
+                "material": "Bamboo and Feather",
+                "visual_language": {
+                    "flight": "Visible vibration of the shaft. Travels in a slight arc. Leaves a vapor trail.",
+                    "curse_mode": "If fired with hate, the arrow is wrapped in red tendrils. It tears limbs off.",
+                    "impact": "Shudders violently upon hitting the target."
+                },
+                "audio_profile": {
+                    "release_sound": "Deep 'Thwack' of heavy string.",
+                    "flight_sound": "Buzzing whistle.",
+                    "hit_sound": "Wet 'Thud'."
+                }
+            },
+            "The_Hammer": {
+                "archetype": "THE_EARTH_SHAKER",
+                "material": "Wood and Stone",
+                "visual_language": {
+                    "idle": "Resting on the shoulder. Weighs the character down.",
+                    "swing": "Character pivots entire body. Feet leave the ground.",
+                    "impact": "Creates a shockwave of dust. Ground cracks. Birds fly away in background."
+                },
+                "audio_profile": {
+                    "swing_sound": "Low frequency roar.",
+                    "hit_sound": "Explosive bass. Tectonic shift."
+                }
+            },
+            "The_Magic": {
+                "archetype": "THE_LIVING_FLUID",
+                "material": "Light / Slime / Fire",
+                "visual_language": {
+                    "cast": "Hair stands up. Clothes billow. Light leaks from eyes.",
+                    "projectile": "Not a laser. A globule of energy that moves like a liquid bird.",
+                    "impact": "Splashes like paint. Coats the target. Dissolves geometry."
+                },
+                "audio_profile": {
+                    "cast_sound": "Inhale of a giant lung.",
+                    "flight_sound": "Crackling fire / Rushing water.",
+                    "hit_sound": "Sizzle / Glass breaking."
+                }
+            }
+        },
+        "pathology_of_damage": {
+            "philosophy": "Damage is degradation, not subtraction.",
+            "flesh_wounds": {
+                "minor": "Clothing tears. Dirt smudges. Sweat beads appear.",
+                "major": "Movement slows. Character limps. Posture collapses.",
+                "critical": "No gore fountains. Instead: 'Corruption' spreads (black veins), or 'Spirit Loss' (desaturation of color)."
+            },
+            "armor_degradation": {
+                "metal": "Dents visibly. Straps snap. Plates hang loose.",
+                "leather": "Shreds. Reveals padding underneath.",
+                "shield": "Splinters. Chunks fly off. Eventually shatters completely."
+            },
+            "environmental_scars": {
+                "ground": "Deep furrows from sliding feet. Craters from magic.",
+                "vegetation": "Grass is flattened. Trees are sheared. Leaves fall like rain.",
+                "air": "Smoke lingers. Dust motes dance in the turbulence."
+            }
+        },
+        "visual_effects_library": {
+            "particles": {
+                "sparks": {
+                    "type": "PHYSICAL_EMBERS",
+                    "behavior": "They bounce on the floor. They cool from yellow to red to black ash.",
+                    "count": "High density, short life."
+                },
+                "dust": {
+                    "type": "VOLUMETRIC_PUFFS",
+                    "behavior": "Expands slowly. Hangs in the air. Catch light.",
+                    "color": "Grey/Brown (Earth tones)."
+                },
+                "magic_residue": {
+                    "type": "GLOWING_MOTES",
+                    "behavior": "Drifts upward like fireflies. Fades into stars.",
+                    "color": "Teal / Amber / Spirit Blue."
+                },
+                "corruption_worms": {
+                    "type": "PROCEDURAL_VERMIN",
+                    "behavior": "Writhing cylinders of purple/black. They hiss. They try to reconnect.",
+                    "texture": "Oily / Viscous."
+                }
+            },
+            "fluids": {
+                "blood": {
+                    "type": "SANCTIFIED_VITALITY",
+                    "appearance": "Dark, almost black red. Or, in spirits, clear water/gold dust.",
+                    "physics": "Heavy droplets. Does not spray; it drips."
+                },
+                "slime": {
+                    "type": "INDUSTRIAL_WASTE",
+                    "appearance": "Bubbling, tar-like. Iridescent sheen.",
+                    "physics": "Sticky. Stretching strands (webbing) between surfaces."
+                },
+                "oil": {
+                    "type": "MACHINE_BLOOD",
+                    "appearance": "Black with rainbow reflections.",
+                    "physics": "Slicks the floor. Highly flammable."
+                }
+            },
+            "distortion": {
+                "heat_haze": {
+                    "trigger": "Explosions / High Effort / Rage.",
+                    "visual": "The air ripples like water. Background blurs."
+                },
+                "speed_lines": {
+                    "trigger": "High velocity movement.",
+                    "visual": "Hand-drawn pencil lines appear on the edges of the screen."
+                }
+            }
+        },
+        "camera_behavior_in_conflict": {
+            "law_of_witness": {
+                "definition": "The camera is a terrified observer.",
+                "tracking": "Slightly delayed. It struggles to keep up with the speed of the fight.",
+                "distance": "Wide shots for groups. Extreme close-ups for struggle (clashing swords).",
+                "shake_profile": {
+                    "impact": "Sharp, single axis jolt.",
+                    "monster_step": "Rhythmic, heavy thud.",
+                    "magic_cast": "High frequency vibration (blur)."
+                }
+            },
+            "law_of_scale": {
+                "definition": "The enemy is huge.",
+                "framing": "Camera angles low, looking up. Emphasizes the size of the monster/machine against the sky."
+            }
+        },
+        "audio_mix_strategy": {
+            "dynamic_range_combat": {
+                "impacts": "Loud, uncompressed transients.",
+                "music": "Ducks (lowers volume) during heavy impacts.",
+                "ambience": "Silence immediately after a loud explosion (The Tinnitus Effect)."
+            },
+            "foley_layers": {
+                "layer_1": "The Weapon (Metal/Wood).",
+                "layer_2": "The Effort (Grunts, Breath, Cloth rustle).",
+                "layer_3": "The Environment (Cracking twigs, splashing water).",
+                "layer_4": "The Spirit (Subtle chime or drone depending on alignment)."
+            }
+        },
+        "entity_specific_combat": {
+            "Human_vs_Human": {
+                "style": "DESPERATE_BRAWL",
+                "visuals": "Sweat, spitting, rolling in dirt. Loss of dignity. Weapons dropped.",
+                "outcome": "Both sides look exhausted. No winner, only survivors."
+            },
+            "Human_vs_Machine": {
+                "style": "DAVID_AND_GOLIATH",
+                "visuals": "Machine is unstoppable and slow. Human is fast and fragile.",
+                "machine_damage": "Leaking steam. Gears locking up. Red lights flickering.",
+                "human_tactic": "Climbing the machine. Removing panels. Cutting wires."
+            },
+            "Human_vs_Spirit": {
+                "style": "NEGOTIATION_OF_FORCE",
+                "visuals": "Spirit is translucent/shifting. Weapons pass through or bounce harmlessly.",
+                "resolution": "Spirit calms down (changes color) or dissipates into wind.",
+                "violence_type": "Cleansing vs Corruption."
+            }
+        },
+        "narrative_interrupts": {
+            "the_break": {
+                "trigger": "Weapon lock (Swords crossed).",
+                "effect": "Camera zooms in on eyes. Dialogue trigger. Wind blows hair. Time slows.",
+                "intent": "To humanize the enemy."
+            },
+            "the_reveal": {
+                "trigger": "Armor breaks / Mask falls.",
+                "effect": "Music stops. Enemy revealed to be young / cursed / afraid.",
+                "intent": "To induce hesitation."
+            }
+        },
+        "death_sequences": {
+            "machine_death": {
+                "stage_1": "Smoke billows (White -> Black).",
+                "stage_2": "Internal explosions (Muffled thuds).",
+                "stage_3": "Collapse (Slow, heavy).",
+                "stage_4": "Overgrowth (Plants begin to sprout from wreckage immediately - Laputa style)."
+            },
+            "cursed_death": {
+                "stage_1": "Corruption evaporates (Black smoke).",
+                "stage_2": "Body turns to mud or ash.",
+                "stage_3": "Bones remain as white markers."
+            },
+            "spirit_death": {
+                "stage_1": "Loss of form (becomes geometric shapes).",
+                "stage_2": "Burst of wind.",
+                "stage_3": "Silence."
+            }
+        }
+    }
+}

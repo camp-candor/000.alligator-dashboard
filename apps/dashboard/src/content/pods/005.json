@@ -1,0 +1,508 @@
+{
+    "podIdentity": {
+        "archiveBanner": "[ POD SPECIFICATION ARCHIVE // PRODUCTION RUNTIME ARCHITECTURE ]",
+        "podId": "POD-05",
+        "podName": "Audio Pod",
+        "alternateNodeName": "The Pace & Performance Node",
+        "macroNode": "Blueprint",
+        "tier": "criticality Tier 2 -- Foundational",
+        "status": "OPERATIONAL",
+        "registryRef": "NODE-ID: POD-05-AUDIO",
+        "timestamp": "2026.09.02 // WORM_LOCKED",
+        "custodian": "POD-06 DATA OPS // IMMUTABLE",
+        "recordDate": "2026.09.02",
+        "version": "v1.0",
+        "headcount": "2 -- one Audio Lead, one Tech Sound Designer",
+        "podLeadAccountableOwner": "The Audio Lead. Holds sign-off authority on every back-brief snippet and the final locked track; the Tech Sound Designer executes but does not have unilateral approval authority.",
+        "primaryAiComputeTooling": "Parler-TTS and Chatterbox for character voice synthesis; Python batch scripts for audio normalization, foley layering, and automated timeline compilation",
+        "oneSentenceMission": "Establish the immutable, rigid temporal and emotional timing grid that every downstream visual pod must animate to.",
+        "specVersion": "v1.0",
+        "lastUpdated": "2026-09-02",
+        "recordCustodian": "POD-06 DATA OPS // IMMUTABLE WORM REGISTRY"
+    },
+    "monolithMetadata": {
+        "monolith01": {
+            "number": "01",
+            "code": "IDENTITY_01",
+            "headerTitle": "POD IDENTITY & REASON FOR BEING",
+            "innerTitle": "0. POD IDENTITY & 1. PURPOSE",
+            "bottomLeft": "MACRO-NODE: BLUEPRINT // TIER 2 -- FOUNDATIONAL",
+            "bottomRight": "OUTCOME: LOCKED MASTER AUDIO TIMELINE"
+        },
+        "monolith02": {
+            "number": "02",
+            "code": "SCOPE_LIMITS_02",
+            "headerTitle": "EXPLICIT SCOPE BOUNDARIES",
+            "innerTitle": "1. SCOPE BOUNDARIES & 7. LIMITS",
+            "bottomLeft": "BOUNDARIES: DIALOGUE & FOLEY // NO SCORE, NO VISUALS, NO LKFS MASTERING",
+            "bottomRight": "STRICT_SEPARATION"
+        },
+        "monolith03": {
+            "number": "03",
+            "code": "PIPELINE_EXEC_03",
+            "headerTitle": "9-STEP SYSTEMIC WORKFLOW",
+            "innerTitle": "2. METHOD (INTERNAL OPERATION) -- 9-STEP AUDIO PIPELINE & PERFORMANCE SYNTHESIS",
+            "bottomLeft": "EXECUTION RIGOR: PACING_OVER_NATURALISM",
+            "bottomRight": "STEP-BY-STEP INTERNAL WORKFLOW"
+        },
+        "monolith04": {
+            "number": "04",
+            "code": "HUMAN_CORE_04",
+            "headerTitle": "HUMAN ROLES & DIVISION OF LABOR",
+            "innerTitle": "4. HEADCOUNT: 2 SPECIALISTS (AUDIO LEAD VS TECH SOUND DESIGNER)",
+            "bottomLeft": "ALLOCATION: 2 FTE (Audio Lead + Tech Sound Designer)",
+            "bottomRight": "PERFORMANCE_DIRECTOR_VS_OPERATOR_SPLIT"
+        },
+        "monolith05": {
+            "number": "05",
+            "code": "PRIMITIVES_05",
+            "headerTitle": "DESIGN PRIMITIVES MAPPING",
+            "innerTitle": "3. DESIGN PRIMITIVES MAPPING (3.1 THROUGH 3.7)",
+            "bottomLeft": "DISCIPLINE: LOCKED TIMING GRID // POD-TO-SHOWRUNNER BACK-BRIEF",
+            "bottomRight": "STRICT_CONTRACTS"
+        },
+        "monolith06": {
+            "number": "06",
+            "code": "INTERFACE_06",
+            "headerTitle": "CROSS-POD INTERFACES & CONTRACTS",
+            "innerTitle": "4. RELATIONSHIPS TO OTHER PODS & 5. INPUTS AND OUTPUTS",
+            "bottomLeft": "PROTOCOL: MASTER_WAV_AND_TIMECODE_JSON_PUBLICATION",
+            "bottomRight": "I/O MATRIX"
+        },
+        "monolith07": {
+            "number": "07",
+            "code": "RISK_FAILSAFE_07",
+            "headerTitle": "RISK ARCHITECTURE & DOWNSTREAM RENDER COSTS",
+            "innerTitle": "6. RISK AND MITIGATION & 7. BOUNDARY CONDITIONS",
+            "bottomLeft": "CRITICAL HAZARD: FLATTENED TTS & TIMING GRID INVALIDATION",
+            "bottomRight": "RECOVERY_PROTOCOL"
+        },
+        "monolith08": {
+            "number": "08",
+            "code": "GOVERNANCE_08",
+            "headerTitle": "SUCCESS CRITERIA & VERSION GOVERNANCE",
+            "innerTitle": "8. SUCCESS CRITERIA, 9. OPEN QUESTIONS & 10. VERSION CONTROL",
+            "bottomLeft": "REGISTRY CUSTODIAN: POD-06 DATA OPS",
+            "bottomRight": "SPEC VERSION: v1.0"
+        }
+    },
+    "sectionTitles": {
+        "identityTableTitle": "0. POD IDENTITY SPECIFICATION TABLE",
+        "whyPodExistsTitle": "WHY THIS POD EXISTS AS A DISTINCT, BOUNDED UNIT",
+        "accountableOutcomeTitle": "SINGLE MOST IMPORTANT OUTCOME THIS POD IS ACCOUNTABLE FOR",
+        "outsidePurposeTitle": "EXPLICITLY OUTSIDE THIS POD'S PURPOSE",
+        "boundaryConditionsTitle": "SECTION 7: BOUNDARY CONDITIONS AND SCOPE LIMITS",
+        "toolingSpecificsTitle": "TOOLING SPECIFICS",
+        "failureModesTitle": "KNOWN FAILURE MODES & INTERNAL CATCHES",
+        "idleBlockedTitle": "IDLE / BLOCKED BEHAVIOR",
+        "whySplitRolesTitle": "WHY SPLIT RATHER THAN COMBINED",
+        "primaryAiToolingSummaryTitle": "PRIMARY AI / COMPUTE TOOLING SUMMARY:",
+        "singleBiggestFailureTitle": "6.1 SINGLE BIGGEST FAILURE MODE SPECIFIC TO THIS POD",
+        "weakerSignalTitle": "AI-GENERATED BACK-BRIEF RISK (FRAMEWORK-LEVEL)",
+        "mitigationTitle": "MITIGATION USED BY THIS POD",
+        "costErrorTitle": "COST OF AN UNDETECTED ERROR",
+        "escalationTitle": "ESCALATION PATH",
+        "successCriteriaTitle": "8. SUCCESS CRITERIA",
+        "contractSuccessLabel": "Contract Success",
+        "intentSuccessLabel": "Intent Success",
+        "concreteDivergenceTitle": "CONCRETE DIVERGENCE CASE FOR THIS POD:",
+        "openQuestionsTitle": "9. OPEN QUESTIONS / NOTES",
+        "versionControlTitle": "10. VERSION HISTORY AND CHANGE CONTROL",
+        "deprecationPolicyLabel": "DEPRECATION POLICY:",
+        "ownerRecordLabel": "OWNER OF THIS RECORD:"
+    },
+    "purpose": {
+        "whyThisPodExists": "Generative video tools (AnimateDiff, Wan 2.2) are unreliable at producing precise, frame-accurate lip-sync and pacing on their own -- but they are comparatively good at animating *to* a fixed external timing track once one exists. It is far cheaper and more reliable to generate visuals that match a locked audio track than to generate audio that matches unpredictable AI video pacing. If this function were folded into a Scene Pod, every Scene Pod would need to independently solve dialogue timing, voice consistency, and pacing -- producing exactly the kind of visual/timing incoherence the Foundation Pod's LoRA-locking is designed to prevent, just in the audio domain instead.",
+        "accountableOutcome": "producing a locked master audio timeline -- dialogue, foley, and pacing -- that is treated as a non-negotiable boundary condition by every Scene Pod that animates to it.",
+        "explicitlyOutsidePurpose": [
+            {
+                "name": "Final music/score composition",
+                "scopeTag": "SCORE COMPOSITION BOUNDARY",
+                "description": "that is the Score & Composition Pod's responsibility; Audio Pod handles dialogue, foley, and ambient texture only."
+            },
+            {
+                "name": "Any visual decision-making",
+                "scopeTag": "VISUAL REPRESENTATION BOUNDARY",
+                "description": "the Audio Pod does not comment on or influence how a Scene Pod chooses to visually represent a given timing beat, only that the beat exists and its duration is fixed."
+            },
+            {
+                "name": "Final broadcast-spec loudness mastering (LKFS/LUFS compliance)",
+                "scopeTag": "BROADCAST LOUDNESS MASTERING BOUNDARY",
+                "description": "that is Mastering & QC's job; Audio Pod's output is a locked creative track, not a broadcast-certified one."
+            }
+        ]
+    },
+    "methodAndWorkflow": {
+        "steps": [
+            {
+                "step": "01",
+                "protocol": "PROTOCOL: SCRIPT_AND_VOICE_PROFILE_INGESTION",
+                "title": "Receive Script, Aesthetic Intent & Locked Voice Profiles",
+                "assignedRole": "Audio Lead",
+                "slaMinutes": 60,
+                "description": "Receive the script, aesthetic intent, and locked voice profiles from the Showrunner/Narrative Pod (see Section 5.1).",
+                "checklist": [
+                    "Ingest locked script and scene-by-scene beat sheet from Narrative Pod (POD-08)",
+                    "Ingest aesthetic/emotional intent statement from Showrunner",
+                    "Ingest SAG-AFTRA cleared voice likeness references and seed audio from Talent & Casting (POD-04)"
+                ],
+                "toolsUsed": [
+                    "Narrative Beat Sheet Ingestion Gateway",
+                    "Talent Voice Profile Asset Manager"
+                ]
+            },
+            {
+                "step": "02",
+                "protocol": "PROTOCOL: TTS_PROMPT_ENGINEERING_AND_FEEDING",
+                "title": "Feed Script Lines into Chatterbox/Parler-TTS with Breath & Cadence",
+                "assignedRole": "Tech Sound Designer",
+                "slaMinutes": 180,
+                "description": "Tech Sound Designer feeds script lines into Chatterbox/Parler-TTS, using prompt engineering to inject breath, pause, and cadence rather than accepting flat default delivery.",
+                "checklist": [
+                    "Configure voice synthesis parameters against locked voice profile seeds",
+                    "Inject custom breath tags, pauses, micro-hesitations, and speech rhythm controls",
+                    "Tune prompt engineering descriptors for emotive vocal stress"
+                ],
+                "toolsUsed": [
+                    "Chatterbox Voice Synthesis Interface",
+                    "Parler-TTS Prompt Workbench"
+                ]
+            },
+            {
+                "step": "03",
+                "protocol": "PROTOCOL: INTERNAL_SNIPPET_BACK_BRIEF_GENERATION",
+                "title": "Generate Short (~3-Second) Test Snippets of Key Line Deliveries",
+                "assignedRole": "Tech Sound Designer",
+                "slaMinutes": 60,
+                "description": "Generate short (~3-second) test snippets of key line deliveries -- this is the Pod's internal back-brief loop (see Section 3.3).",
+                "checklist": [
+                    "Render 3-second sample clips of emotionally critical dialogue turns",
+                    "Export isolated vocal stems across varying prosodic variations",
+                    "Compile evaluation snippet package for Audio Lead"
+                ],
+                "toolsUsed": [
+                    "Automated Line Snippet Extractor",
+                    "Voice Stem Renderer"
+                ]
+            },
+            {
+                "step": "04",
+                "protocol": "PROTOCOL: AUDIO_LEAD_PERFORMANCE_REVIEW",
+                "title": "Review Snippets for Emotional Resonance & Approve/Re-prompt",
+                "assignedRole": "Audio Lead",
+                "slaMinutes": 60,
+                "description": "Audio Lead reviews snippets for emotional resonance against the aesthetic intent; approves or requests a re-prompt.",
+                "checklist": [
+                    "Evaluate cadence, emotional truth, and dramatic weight against intent",
+                    "Check for flattened delivery or artificial machine artifacts",
+                    "Sign off on voice tone or return actionable prompt-tuning revisions"
+                ],
+                "toolsUsed": [
+                    "Audio Back-Brief Inspection Station",
+                    "Vocal Prosody Analyzer"
+                ]
+            },
+            {
+                "step": "05",
+                "protocol": "PROTOCOL: BATCH_DIALOGUE_PASS_SYNTHESIS",
+                "title": "Batch-Generate Full Dialogue Pass for the Scene/Episode",
+                "assignedRole": "Tech Sound Designer",
+                "slaMinutes": 240,
+                "description": "Once approved, batch-generate the full dialogue pass for the scene/episode.",
+                "checklist": [
+                    "Execute full-scene batch TTS synthesis across approved prompt configs",
+                    "Run automated audio normalization and gain matching scripts",
+                    "Align vocal takes to dialogue timecode breakdown"
+                ],
+                "toolsUsed": [
+                    "Python Batch Dialogue Synthesizer",
+                    "Audio Normalization Utility Scripts"
+                ]
+            },
+            {
+                "step": "06",
+                "protocol": "PROTOCOL: FOLEY_AND_ATMOSPHERE_LAYERING",
+                "title": "Layer Foley & Ambient Atmosphere Beneath Locked Dialogue",
+                "assignedRole": "Tech Sound Designer",
+                "slaMinutes": 180,
+                "description": "Layer foley and ambient atmosphere beneath the locked dialogue, matching the aesthetic intent (e.g., synthetic hums and wet organic textures for a biopunk-dread scene).",
+                "checklist": [
+                    "Design ambient environmental beds matching aesthetic tone (e.g. swamp cicadas, failing machine hums)",
+                    "Synchronize physical foley footsteps, body movements, and surface interactions",
+                    "Blend multi-track atmospheric textures below speech intelligibility thresholds"
+                ],
+                "toolsUsed": [
+                    "Spatial Foley Library & Texture Sequencer",
+                    "Atmosphere Layering Digital Audio Workstation"
+                ]
+            },
+            {
+                "step": "07",
+                "protocol": "PROTOCOL: TIMELINE_COMPILATION_AND_SILENCE_LOCK",
+                "title": "Compile Final Timeline with Deliberate Dramatic Silences & Pacing Gaps",
+                "assignedRole": "Tech Sound Designer",
+                "slaMinutes": 120,
+                "description": "Compile the final timeline, deliberately inserting silence or pacing gaps where dramatically necessary -- these become hard downstream constraints (e.g., a 2.5-second silence that a Scene Pod must now fill with 2.5 seconds of visual reaction).",
+                "checklist": [
+                    "Lock scene duration and establish rigid temporal master grid",
+                    "Insert deliberate pacing silences and dramatic pauses",
+                    "Export frame-accurate timecode map in structured JSON format"
+                ],
+                "toolsUsed": [
+                    "Automated Timeline Compiler",
+                    "Timecode Map Generator"
+                ]
+            },
+            {
+                "step": "08",
+                "protocol": "PROTOCOL: SHOWRUNNER_BACK_BRIEF_REVIEW",
+                "title": "Submit Completed Track to Showrunner for Eyes-Closed Back-Brief",
+                "assignedRole": "Audio Lead",
+                "slaMinutes": 60,
+                "description": "Submit the completed track to the Showrunner for the pod-to-Showrunner back-brief (Section 3.3 and 4.4) before any Scene Pod begins rendering.",
+                "checklist": [
+                    "Conduct 'eyes-closed' full-scene playback evaluation with Showrunner",
+                    "Verify that dialogue performance, atmosphere, and pacing carry dramatic arc autonomously",
+                    "Acquire formal Showrunner sign-off before visual compute expenditure"
+                ],
+                "toolsUsed": [
+                    "Executive Audio Playback Suite",
+                    "Showrunner Sign-Off Terminal"
+                ]
+            },
+            {
+                "step": "09",
+                "protocol": "PROTOCOL: DELIVERABLE_PUSH_AND_EVENT_EMISSION",
+                "title": "Push Master .WAV & Timecode JSON to Shared Bucket and Advance",
+                "assignedRole": "Tech Sound Designer",
+                "slaMinutes": 30,
+                "description": "On approval, push final deliverables to the shared bucket (Section 5.2) and move to the next episode/scene.",
+                "checklist": [
+                    "Upload immutable master `.WAV` audio file to central Cloudflare R2 bucket",
+                    "Publish synchronized scene/timestamp timecode JSON map",
+                    "Trigger automated Infrastructure webhook pinging downstream Scene Pods"
+                ],
+                "toolsUsed": [
+                    "Central R2 Storage Uploader",
+                    "Infrastructure Webhook Event Broker"
+                ]
+            }
+        ],
+        "toolingSpecifics": "Parler-TTS/Chatterbox handle voice synthesis; Python batch scripts handle normalization and timeline compilation; no visual tooling is used by this Pod at any stage.",
+        "knownFailureModes": [
+            {
+                "failureMode": "Flattened emotional delivery from TTS defaults",
+                "mitigation": "caught by the internal 3-second snippet back-brief before any batch generation is run."
+            },
+            {
+                "failureMode": "Inconsistent voice profile drift across episodes",
+                "mitigation": "mitigated by strictly reusing the locked seed/reference audio from Talent & Casting (POD-04) rather than re-prompting from scratch each time."
+            },
+            {
+                "failureMode": "Pacing that reads correctly in isolation but doesn't serve the scene",
+                "mitigation": "caught by the Audio Lead's review being scoped to full-scene playback, not just individual line snippets, before submission."
+            }
+        ],
+        "idleBlockedBehavior": "If the script (from Narrative, POD-08) is late, this Pod fully blocks -- dialogue cannot be synthesized against an unlocked or placeholder script, since even minor line changes alter cadence and timing in ways that would invalidate downstream Scene Pod work. If voice profiles (from Talent & Casting, POD-04) are delayed, the Pod may begin speculative foley/ambient-layer work using placeholder silence for dialogue, but will not synthesize any dialogue against unlicensed or unconfirmed voice references -- that risk is explicitly disallowed, not just discouraged (see Section 7)."
+    },
+    "humanRolesAndLabor": {
+        "headcountSummary": "2 Human Specialists (Performance Director vs Operator)",
+        "roles": [
+            {
+                "roleCode": "ROLE A",
+                "title": "Audio Lead",
+                "tag": "PERFORMANCE DIRECTOR",
+                "accountableType": "CADENCE, EMOTIONAL TRUTH & NARRATIVE WEIGHT",
+                "description": "The performance director. Owns cadence, emotional truth, and narrative weight of the dialogue; does not need to understand the TTS tooling.",
+                "signOffAuthority": "Holds sign-off authority on every back-brief snippet and the final locked track; leads the pod-to-Showrunner back-brief review.",
+                "responsibilities": [
+                    "Directs performance tone, emotional cadence, and dramatic pause placements",
+                    "Reviews and approves/rejects 3-second line delivery test snippets",
+                    "Conducts full-scene playback evaluations prior to Showrunner review",
+                    "Authorizes master audio timeline submission and signs off on locked deliverables"
+                ]
+            },
+            {
+                "roleCode": "ROLE B",
+                "title": "Tech Sound Designer",
+                "tag": "OPERATOR",
+                "accountableType": "TTS MODELS, FOLEY/ATMOSPHERE & TIMELINE COMPILATION",
+                "description": "The operator. Owns the TTS models, spatial audio timeline, and batch normalization scripts.",
+                "signOffAuthority": "Executes voice synthesis and audio mixing but does not have unilateral approval authority.",
+                "responsibilities": [
+                    "Engineers TTS prompts in Chatterbox and Parler-TTS with breath, pauses, and inflection",
+                    "Manages batch dialogue generation pipelines and gain normalization scripts",
+                    "Layers atmospheric beds, environmental drones, and sync foley textures",
+                    "Compiles frame-accurate master `.WAV` and timecode JSON map, uploading to central R2 storage"
+                ]
+            }
+        ],
+        "whySplitRatherThanCombined": "TTS tools are temperamental -- CFG-style prompt tuning, model quirks, and normalization debugging can consume hours and pull an operator's attention away from whether the performance is actually working. Splitting the roles ensures the Audio Lead is always guarding emotional intent while the Tech Sound Designer wrestles with the machinery, rather than one person oscillating between both and losing the thread on either.",
+        "primaryAiComputeTooling": "Parler-TTS and Chatterbox for character voice synthesis; Python batch scripts for audio normalization, foley layering, and automated timeline compilation."
+    },
+    "designPrimitives": {
+        "intent": "The Audio Pod receives intent such as: \"This is a tense, surreal dialogue sequence -- establish a Southern Gothic, biopunk-noir tone, with the ambient drone of failing machinery mixed with swamp cicadas rather than generic city noise.\" Note what this withholds: no instruction on exact foley layering technique, no specified silence lengths, no TTS prompt wording. The Pod's output preserves this intent regardless of which specific TTS model, foley samples, or pacing choices are used to get there -- the test is whether the finished track feels like biopunk-noir dread, not whether it followed a specified method.",
+        "valuesAsBoundaryConditions": [
+            {
+                "label": "Pacing over naturalism",
+                "text": "the Pod is explicitly permitted to insert unnaturally long silences (e.g., 2.5 seconds) if the dramatic beat calls for it, even though this is not how a real conversation would sound -- dramatic weight wins over conversational realism."
+            },
+            {
+                "label": "Locked voice consistency over per-scene optimization",
+                "text": "the Pod must reuse Talent & Casting's approved reference audio/seeds rather than re-tuning voice characteristics scene-by-scene, even if a slightly different delivery might sound marginally better in isolation."
+            },
+            {
+                "label": "Timing lock is absolute once submitted",
+                "text": "once a track is approved and pushed, the Pod does not have discretion to revise it informally -- any change requires a new formal request cycle (Section 3.4), even from within the Pod itself."
+            }
+        ],
+        "backBrief": {
+            "internalBackBrief": "a ~3-second TTS snippet of a key line delivery, reviewed by the Audio Lead against the emotional intent before committing to a full batch generation. Pass/fail is a direct judgment call by the Audio Lead -- no numeric threshold, since the criterion is felt emotional accuracy, not technical correctness.",
+            "weakerSignalRiskMitigation": "the completed audio track itself, submitted for review before any Scene Pod is permitted to render against it. This is treated as the highest-stakes review point in the Pod's cycle -- Showrunner listens with eyes closed, evaluating pacing, vocal performance, and atmosphere as the acid test, since if the scene doesn't work as audio alone, no amount of downstream animation can fix it. Because the internal snippet back-brief is artifact-only (a sound clip, not an explanation of why the TTS model interpreted the prompt a certain way), the Pod mitigates the risk described in the framework's general Back-Brief discussion by reviewing full-scene playback before submission, not just isolated snippets -- catching cases where individually \"correct-sounding\" lines don't cohere as a performance once assembled."
+        },
+        "globalReadLocalWrite": {
+            "privateWorkingState": "in-progress TTS snippets, unapproved foley layers, and draft timeline compilations are visible only within the Pod while iteration is happening.",
+            "finalizedWrite": "the Pod writes exactly two artifacts, once, immutably, to the central R2 bucket: the master .WAV file and a timecode map (JSON). Once written, these are treated as locked.",
+            "readAccess": "every downstream Pod (Scene Pods, Score & Composition, Assembly, Continuity/Canon) may read these files freely at any time.",
+            "noDownstreamMutation": "confirmed -- no downstream Pod may edit the .WAV or timecode JSON directly. If a downstream Pod (e.g., a Scene Pod discovering the silence is too long for the intended visual beat) has an issue with the locked track, it must submit a formal input request back to the Audio Pod, which then produces a new versioned output rather than a silent edit."
+        },
+        "strictContracts": {
+            "formalInputContract": "locked script text, the aesthetic-intent statement, and Talent & Casting's approved voice profile/seed references. All three required before work begins (see 2, idle/blocked behavior).",
+            "formalOutputContract": "one master .WAV file (mixed, locked) and one timecode map in JSON, structured as scene/timestamp/speaker/action entries (e.g., 00:12-00:15: Character A speaks; 00:15-00:17: silence/footsteps).",
+            "contractChangeProcess": "if the Audio Pod needs to change the timecode JSON schema (e.g., adding a new field for emotional-intensity tagging that Score wants to consume), this is announced via the Infrastructure Pod's event system before the change takes effect, with the old schema version remaining valid for one full episode cycle to allow downstream Pods (Scene, Score, Assembly) to migrate. This is not a hard cutover by default -- a hard cutover is used only if the studio's compliance requirements (via Legal or Mastering & QC) mandate an immediate change."
+        },
+        "eventDrivenTriggers": {
+            "triggerToBeginWork": "receipt of a locked script drop from Narrative Pod (file-drop detection, not a scheduled meeting).",
+            "triggerOutputCausesDownstream": "pushing the final .WAV and timecode JSON to the R2 bucket fires an automated webhook (via the Infrastructure Pod) that instantly generates assignment tickets for the relevant Scene Pods and pings their Tech Artists -- no manual handoff meeting required."
+        },
+        "blackBoxAutonomy": "While work is in progress, the Audio Pod is not required to expose its TTS prompt wording, number of iteration passes, or specific foley sample choices to anyone outside the Pod. The Showrunner and other Pods do not interfere during this phase -- the only checkpoint is the final back-brief submission (Section 3.3), not a running status check on method."
+    },
+    "relationshipsAndContracts": {
+        "upstreamDependencies": [
+            {
+                "upstreamPod": "POD-08 Narrative Pod",
+                "supplies": "Locked script and scene-by-scene beat sheet",
+                "schemaVersion": "v1.0",
+                "failureImpact": "Full block -- dialogue cannot be synthesized against an unlocked script (see 2, idle/blocked behavior)"
+            },
+            {
+                "upstreamPod": "POD-04 Talent & Casting",
+                "supplies": "Approved voice likeness references/seeds, licensed under SAG-AFTRA terms",
+                "schemaVersion": "v1.0",
+                "failureImpact": "Full block on dialogue synthesis specifically -- foley/ambient work may proceed speculatively, dialogue may not (legal risk, see Section 7)"
+            },
+            {
+                "upstreamPod": "Showrunner (via Narrative Pod handoff)",
+                "supplies": "Aesthetic/emotional intent statement for the scene",
+                "schemaVersion": "n/a (not a versioned artifact)",
+                "failureImpact": "Work can technically proceed using only the script, but the Pod cannot confidently make tone decisions (e.g., biopunk-noir ambient layering) without it -- quality risk, not a hard block"
+            }
+        ],
+        "downstreamDependents": [
+            {
+                "downstreamPod": "POD-15 Scene Pods",
+                "consumes": "Master .WAV and timecode JSON",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Must animate exactly to the locked timing grid, including deliberately inserted silences -- cannot alter scene duration or pacing to suit visual preference"
+            },
+            {
+                "downstreamPod": "POD-16 Score & Composition",
+                "consumes": "Master .WAV and timecode JSON",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Must compose and time musical cues around the already-locked dialogue and pacing -- cannot request the Audio Pod adjust timing to better fit a musical phrase"
+            },
+            {
+                "downstreamPod": "POD-10 Assembly Pod",
+                "consumes": "Master .WAV file",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Treats the audio track as the immutable spine of the episode timeline during editorial assembly"
+            },
+            {
+                "downstreamPod": "POD-11 Continuity/Canon Pod",
+                "consumes": "Timecode JSON (indirectly, via Narrative canon cross-referencing)",
+                "schemaVersion": "v1.0",
+                "constraintImposed": "Uses timing/dialogue delivery as one input when checking for narrative-state contradictions across episodes"
+            }
+        ],
+        "parallelRelationships": "The Audio Pod does not have a formal dependency relationship with the Legal, Provenance & Clearance Pod (POD-01), but coordinates informally with it whenever new voice synthesis techniques are introduced, to confirm continued compliance with union AI voice-licensing terms. This is informational, not a blocking dependency -- Legal's sign-off happens at the Talent & Casting stage (POD-04), not per-episode within Audio.",
+        "macroNodeStructurePosition": "The Audio Pod sits entirely within Blueprint -- unlike Assembly, there is no tension in this placement. Its Lead attends only the Blueprint sync loop. It does not bridge into Generative Core or Supply Chain, since its output is a fixed input those macro-nodes consume, not a decision it participates in downstream of delivery.",
+        "inputsReceived": [
+            {
+                "input": "Locked script / beat sheet",
+                "sourcePod": "Narrative Pod (POD-08)",
+                "format": "Text / structured beat sheet",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required"
+            },
+            {
+                "input": "Aesthetic intent statement",
+                "sourcePod": "Showrunner (via Narrative handoff)",
+                "format": "Prose directive",
+                "schemaVersion": "n/a",
+                "requiredOrOptional": "Required (soft -- quality risk if missing, not a hard block)"
+            },
+            {
+                "input": "Approved voice profiles/seeds",
+                "sourcePod": "Talent & Casting (POD-04)",
+                "format": "Reference audio files + licensing metadata",
+                "schemaVersion": "v1.0",
+                "requiredOrOptional": "Required"
+            }
+        ],
+        "outputsProduced": [
+            {
+                "output": "Master .WAV file",
+                "destination": "Scene Pods, Score & Composition, Assembly",
+                "format": "Mixed, locked audio file",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            },
+            {
+                "output": "Timecode Map",
+                "destination": "Scene Pods, Score & Composition, Continuity/Canon",
+                "format": "JSON",
+                "schemaVersion": "v1.0",
+                "immutable": "Y"
+            }
+        ]
+    },
+    "riskAndMitigation": {
+        "singleBiggestFailureMode": "emotionally flattened or misaligned TTS delivery that passes the isolated snippet back-brief but reads as wrong once assembled into the full scene -- i.e., the Pod approves something that technically satisfies \"sounds right in this 3-second clip\" without it serving the scene's actual dramatic arc.",
+        "weakerSignalRiskThreat": "the snippet back-brief is artifact-only -- a sound clip, not an explanation of why the TTS model chose a given cadence. Two snippets can sound equally \"correct\" while being generated from different underlying prompt interpretations, one of which may not generalize well across the rest of the scene.",
+        "mitigationUsed": "full-scene playback review (not just snippet review) before final submission, and a second checkpoint at the pod-to-Showrunner back-brief stage, which evaluates the assembled track as a whole rather than trusting the sum of individually-approved snippets.",
+        "costOfUndetectedError": "high and compounding. If a pacing or emotional-tone error in the locked audio track is not caught before Scene Pods begin rendering, every Scene Pod that animated to that timing grid must be re-rendered once the audio is corrected -- this is one of the most expensive possible failures in the entire pipeline, since it invalidates downstream visual compute, not just the audio itself. This justifies the unusually strict two-stage back-brief (internal snippet + full pod-to-Showrunner review) relative to lower-stakes Pods.",
+        "escalationPath": "if the Audio Pod cannot resolve a disagreement about tone or pacing within its own judgment, it escalates to the Showrunner directly (not through Narrative or any intermediary), since the Showrunner is the original source of the aesthetic intent this Pod is executing against."
+    },
+    "boundaryLimits": {
+        "sectionTitle": "SECTION 7: BOUNDARY CONDITIONS AND SCOPE LIMITS",
+        "rules": [
+            "The Audio Pod is explicitly forbidden from synthesizing dialogue using any voice reference that has not been formally cleared by Talent & Casting (POD-04) and, upstream of that, Legal & Provenance (POD-01) -- this is a hard legal boundary, not a quality preference.",
+            "The Audio Pod may not unilaterally alter a scene's dramatic pacing beyond what the aesthetic intent supports -- significant pacing decisions (e.g., adding a new multi-second silence not implied by the script) must be flagged to the Showrunner rather than decided independently, since pacing changes ripple into Scene Pod render costs.",
+            "Default resource allocation: no explicit GPU/compute ceiling applies to this Pod (TTS synthesis is comparatively cheap relative to video rendering), but iteration on any single line's snippet back-brief beyond 5 passes should be escalated to the Audio Lead as a signal that the underlying prompt or intent may be unclear, not just under-tuned."
+        ]
+    },
+    "successCriteria": {
+        "assemblySuccessRule": "The Showrunner knows this Pod succeeded when the submitted track passes the \"eyes closed\" review -- pacing, vocal performance, and atmosphere align with intent -- without needing to inspect the TTS prompts or tooling used to get there.",
+        "returnedShotRule": "A rejected output is returned to the Audio Pod with specific timestamp-level feedback (not a general \"doesn't feel right\"); the Pod iterates locally and resubmits a new versioned track.",
+        "contractSuccess": "the .WAV and timecode JSON are delivered in the correct format, on schedule, matching the required script version.",
+        "intentSuccess": "the track actually serves the emotional/aesthetic intent handed down for the scene.",
+        "concreteDivergenceCase": "a track could be contract-compliant (correct format, correct duration, correctly timestamped) while still using a technically well-executed but tonally wrong performance -- e.g., a line delivered with genuine skill but with confident-and-composed cadence for a scene that needed frightened-and-fragmented delivery. This is exactly why the pod-to-Showrunner back-brief (not just automated contract validation) remains a required, non-skippable step for this Pod."
+    },
+    "notesAndGovernance": {
+        "openQuestionsAndNotes": [
+            "It is not yet formalized how many re-prompt iterations at the internal snippet stage should trigger an escalation to the Showrunner versus being resolved entirely within the Pod -- currently left to the Audio Lead's judgment (see Section 7).",
+            "The relationship between this Pod and Score & Composition around who \"owns\" a scene's silence -- Audio inserts dramatic silence for dialogue pacing, but Score may want to fill that same silence with a musical sting -- is not resolved in the current contract and may need a formal negotiation protocol between the two Pods."
+        ],
+        "versionHistoryTable": [
+            {
+                "specVersion": "v1.0",
+                "date": "2026-09-02",
+                "changedBy": "(initial spec author)",
+                "summary": "Initial spec",
+                "contractImpact": "N"
+            }
+        ],
+        "deprecationPolicy": "if the timecode JSON schema changes, the prior schema version remains valid and supported for one full episode cycle to allow Scene Pods, Score, and Assembly to migrate, unless a compliance-driven hard cutover is required (see Section 3.5).",
+        "ownerOfThisRecord": "Data Ops & Model Lifecycle Pod (POD-06) is responsible for keeping this version history current, consistent with its role as custodian of versioning across the production, rather than the Audio Pod self-maintaining it."
+    }
+}

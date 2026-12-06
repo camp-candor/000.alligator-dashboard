@@ -1,0 +1,584 @@
+---
+import type { DefectShot } from '../types.ts';
+
+const SAMPLE_SHOTS: DefectShot[] = [
+  {
+    id: 'shot-01',
+    shotCode: 'SHOT_042_CHRONO_PORTRAIT',
+    scenePod: 'POD-15 [SCENE-A]',
+    defectType: 'ANATOMICAL_EXTRA_DIGIT',
+    description:
+      'Anatomical anomaly: generative diffusion produced a 6th finger artifact on subject right hand during dynamic gestural movement in frame range 048-092.',
+    rawFrameUrl:
+      'https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=900&q=80',
+    repairedFrameUrl:
+      'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=80',
+    confidenceCv: 96.4,
+    currentStepIndex: 3,
+    approvedByQa: true,
+    signedOffByArtist: false,
+    escalatedToFoundation: false,
+    immutableHash:
+      'sha256:7f9a2b8e3104c45b980e12d4a5c689bf90123efca45d909812456eab01235678',
+    notes: [
+      '01. Atomic Intake verified: ProRes 4444 @ 24.000 fps.',
+      '02. CV Heuristic flagged 96.4% confidence anatomical anomaly at [x: 480, y: 720, w: 140, h: 180].',
+      '03. QA Reviewer verified defect: unskippable human gate confirmed.',
+      '04. Active state: VFX Artist applying ControlNet inpaint mask + motion vector lock.',
+    ],
+  },
+  {
+    id: 'shot-02',
+    shotCode: 'SHOT_108_CYBER_RAIL_SEAM',
+    scenePod: 'POD-15 [SCENE-B]',
+    defectType: 'SEAM_TEAR',
+    description:
+      'Background seam tearing: high-speed train window frame displays 4-pixel lateral tear across consecutive motion blur interpolation passes.',
+    rawFrameUrl:
+      'https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=900&q=80',
+    repairedFrameUrl:
+      'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80',
+    confidenceCv: 91.2,
+    currentStepIndex: 7,
+    approvedByQa: true,
+    signedOffByArtist: true,
+    escalatedToFoundation: false,
+    immutableHash:
+      'sha256:a14f68e09c1523dd0129bcfe871239850123fedc9876543210abcdef01234567',
+    notes: [
+      '01. Atomic Intake verified.',
+      '02. CV Script flagged horizontal seam tearing variance.',
+      '03. QA Gate pass cleared.',
+      '04. Planar replacement applied via Mocha tracking.',
+      '05. Zero regression pass validated: 0.00% delta blur.',
+      '06. Pattern audit: isolated occurrence, no LoRA escalation needed.',
+      '07. Back-brief logged: 28 min artist time, 2 masks.',
+      '08. Immutable publish dispatched to POD-10 Assembly.',
+    ],
+  },
+  {
+    id: 'shot-03',
+    shotCode: 'SHOT_089_NEON_WATER_FLICKER',
+    scenePod: 'POD-15 [SCENE-A]',
+    defectType: 'TEMPORAL_FLICKER',
+    description:
+      'Temporal jitter: high-frequency neon reflection on wet asphalt fluctuates luminance inconsistently across 12 frames.',
+    rawFrameUrl:
+      'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=80',
+    repairedFrameUrl:
+      'https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=900&q=80',
+    confidenceCv: 88.7,
+    currentStepIndex: 1,
+    approvedByQa: false,
+    signedOffByArtist: false,
+    escalatedToFoundation: false,
+    notes: [
+      '01. Atomic Intake verified.',
+      '02. Script Detection running Optical Flow variance scan.',
+    ],
+  },
+  {
+    id: 'shot-04',
+    shotCode: 'SHOT_215_SKIN_TEXTURE_CRAWL',
+    scenePod: 'POD-15 [SCENE-C]',
+    defectType: 'TEXTURE_CRAWL',
+    description:
+      'Recurring asset flaw: micro-texture crawling on character cheekbone observed in 3 separate shots using Foundation LoRA #L-084.',
+    rawFrameUrl:
+      'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=80',
+    repairedFrameUrl:
+      'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=80',
+    confidenceCv: 94.8,
+    currentStepIndex: 5,
+    approvedByQa: true,
+    signedOffByArtist: true,
+    escalatedToFoundation: true,
+    notes: [
+      '01. Atomic Intake verified.',
+      '02. CV Script flagged micro-crawling variance.',
+      '03. QA pass verified defect matches prior 2 incidents.',
+      '04. Surgical patch applied locally for temporary cut.',
+      '05. Re-review approved.',
+      '06. PATTERN AUDIT TRIGGERED: Recurrence count = 3. Automatic escalation dispatched to POD-07 Foundation Pod to retrain LoRA #L-084 rank weights.',
+    ],
+  },
+];
+
+const shots: DefectShot[] = SAMPLE_SHOTS;
+const activeShot = shots[0];
+const viewMode: 'split' | 'repaired' | 'raw' | 'difference' = 'split';
+const sliderPosition = 50;
+const isProcessingStep = false;
+---
+
+<div class="max-w-[1400px] mx-auto px-4 py-6">
+  {/* Top Terminal Banner */}
+  <div
+    class="border-2 border-black bg-black text-[#fcf9f2] p-3.5 mb-6 flex flex-wrap items-center justify-between gap-3 font-mono-code"
+  >
+    <div>
+      <div class="text-xs text-white/70 uppercase">
+        OPERATIONAL INSTRUMENT // MACRO-NODE: GENERATIVE CORE
+      </div>
+      <h2
+        class="font-display font-black text-xl uppercase tracking-tight text-white"
+      >
+        POD-13 LIVE DEFECT TRIAGE &amp; WORKFLOW CONSOLE
+      </h2>
+    </div>
+    <div class="flex items-center gap-4 text-xs font-bold">
+      <span class="bg-[#fcf9f2] text-black px-2 py-0.5 uppercase">
+        DUAL-CONTROL: ACTIVE
+      </span>
+      <span class="border border-white/40 px-2 py-0.5">
+        PIPELINE SLA: 4 HR CYCLE
+      </span>
+    </div>
+  </div>
+
+  {/* Main 3-Column Terminal Layout */}
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+    {/* Left Col: Queue of Intake Shots (3 cols) */}
+    <div class="lg:col-span-3 space-y-4">
+      <div
+        class="border-2 border-black bg-[#fcf9f2] p-4 shadow-[2px_2px_0px_0px_#000000]"
+      >
+        <div
+          class="font-mono-code font-bold text-xs uppercase tracking-wider text-black pb-2 mb-3 border-b-2 border-black flex items-center justify-between"
+        >
+          <span>ACTIVE SHOT INTAKE QUEUE</span>
+          <span class="bg-black text-[#fcf9f2] px-1.5 py-0.2 text-[10px]">
+            {shots.length} SHOTS
+          </span>
+        </div>
+
+        <div class="space-y-2.5">
+          {
+            shots.map((shot) => {
+              const isSelected = shot.id === activeShot.id;
+              const isDone = shot.currentStepIndex >= 7;
+              return (
+                <div
+                  id={`queue-shot-${shot.id}`}
+                  class={`border p-3 transition-all cursor-pointer ${
+                    isSelected
+                      ? 'border-black bg-white shadow-[2px_2px_0px_0px_#000000]'
+                      : 'border-black/40 bg-[#f6f3ec] hover:border-black'
+                  }`}
+                >
+                  <div class="flex items-center justify-between text-[11px] font-mono-code font-bold pb-1 mb-1 border-b border-black/15">
+                    <span class="truncate">{shot.shotCode}</span>
+                    <span
+                      class={`px-1 py-0.2 text-[9px] uppercase ${
+                        isDone
+                          ? 'bg-black text-[#fcf9f2]'
+                          : 'bg-black/10 text-black border border-black/30'
+                      }`}
+                    >
+                      {isDone
+                        ? 'PUBLISHED'
+                        : `STEP 0${shot.currentStepIndex + 1}`}
+                    </span>
+                  </div>
+
+                  <div class="text-[11px] font-mono-code text-black/70">
+                    SOURCE: {shot.scenePod}
+                  </div>
+
+                  <div class="text-xs font-narrative text-black mt-1 line-clamp-2">
+                    {shot.description}
+                  </div>
+
+                  <div class="mt-2 pt-1 border-t border-black/10 flex items-center justify-between text-[10px] font-mono-code">
+                    <span class="text-black/60">
+                      CV CONF: {shot.confidenceCv}%
+                    </span>
+                    {shot.escalatedToFoundation && (
+                      <span class="text-black font-bold uppercase underline">
+                        [LORA ESCALATED]
+                      </span>
+                    )}
+                  </div>
+                </div>
+              );
+            })
+          }
+        </div>
+      </div>
+
+      {/* SLA Status Widget */}
+      <div
+        class="border-2 border-black bg-[#f6f3ec] p-3.5 text-xs font-mono-code"
+      >
+        <div class="font-bold uppercase mb-1 pb-1 border-b border-black/20">
+          CIRCUIT BREAKER STATUS
+        </div>
+        <div class="flex items-center justify-between py-1">
+          <span>PASS THRESHOLD:</span>
+          <span class="font-bold">3 CORRECTION PASSES</span>
+        </div>
+        <div
+          class="flex items-center justify-between py-1 border-t border-black/10"
+        >
+          <span>CURRENT PASS:</span>
+          <span class="bg-black text-[#fcf9f2] px-1.5 font-bold"
+            >PASS 01 / 03</span
+          >
+        </div>
+        <p class="text-[11px] font-narrative text-black/80 mt-2 leading-tight">
+          If shot exceeds 3 review cycles without clean sign-off, trigger scene
+          regeneration in POD-15.
+        </p>
+      </div>
+    </div>
+
+    {/* Center Col: Inspection Canvas Deck (6 cols) */}
+    <div class="lg:col-span-6 space-y-4">
+      <div
+        class="border-2 border-black bg-white shadow-[2px_2px_0px_0px_#000000]"
+      >
+        {/* Deck Top Bar */}
+        <div
+          class="bg-black text-[#fcf9f2] px-3.5 py-2 flex flex-wrap items-center justify-between gap-2 text-xs font-mono-code font-bold uppercase"
+        >
+          <div class="flex items-center gap-2">
+            <span>INSPECTION DECK:</span>
+            <span class="text-white/80"></span>
+          </div>
+
+          {/* View mode toggles */}
+          <div class="flex border border-white/40 text-[10px]">
+            <button
+              class={`px-2 py-0.5 uppercase cursor-pointer ${
+                viewMode === 'split'
+                  ? 'bg-[#fcf9f2] text-black font-bold'
+                  : 'text-white hover:bg-white/10'
+              }`}
+            >
+              Split Slider
+            </button>
+            <button
+              class={`px-2 py-0.5 uppercase border-l border-white/40 cursor-pointer ${
+                viewMode === 'raw'
+                  ? 'bg-[#fcf9f2] text-black font-bold'
+                  : 'text-white hover:bg-white/10'
+              }`}
+            >
+              Raw Intake
+            </button>
+            <button
+              class={`px-2 py-0.5 uppercase border-l border-white/40 cursor-pointer ${
+                viewMode === 'repaired'
+                  ? 'bg-[#fcf9f2] text-black font-bold'
+                  : 'text-white hover:bg-white/10'
+              }`}
+            >
+              Inpainted
+            </button>
+          </div>
+        </div>
+
+        {/* Frame Viewer Stage */}
+        <div
+          class="relative aspect-16/10 bg-[#000000] overflow-hidden select-none"
+        >
+          {viewMode === 'raw' && <span class="lucide-" />}
+
+          {viewMode === 'repaired' && <span class="lucide-" />}
+
+          {
+            viewMode === 'split' && (
+              <div class="relative w-full h-full">
+                {/* Under layer: Repaired */}
+                <span class="lucide-" />
+
+                {/* Over layer: Raw clipped */}
+                <div
+                  class="absolute inset-0 overflow-hidden"
+                  style={{ width: `${sliderPosition}%` }}
+                >
+                  <span class="lucide-" />
+                  <div class="absolute top-2 left-2 bg-black/80 text-white font-mono-code text-[10px] px-2 py-0.5 uppercase">
+                    RAW INTAKE (ANOMALY)
+                  </div>
+                </div>
+
+                <div class="absolute top-2 right-2 bg-black/80 text-white font-mono-code text-[10px] px-2 py-0.5 uppercase">
+                  POST-INPAINT (REPAIRED)
+                </div>
+
+                {/* Divider Line */}
+                <div
+                  class="absolute top-0 bottom-0 w-0.5 bg-white shadow-[0_0_8px_rgba(255,255,255,0.8)] z-10"
+                  style={{ left: `${sliderPosition}%` }}
+                >
+                  <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-6 h-6 bg-black border-2 border-white text-white flex items-center justify-center text-[10px] font-mono-code cursor-ew-resize">
+                    
+                  </div>
+                </div>
+              </div>
+            )
+          }
+
+          {/* Bounding Box Indicator Overlay when on early steps */}
+          } >
+          <div
+            class="bg-black text-white text-[9px] font-mono-code px-1 py-0.2 uppercase absolute -top-5 left-0"
+          >
+            CV ANOMALY // CONF: %
+          </div>
+        </div>
+        )}
+      </div>
+
+      {/* Slider Control for Split View */}
+      {
+        viewMode === 'split' && (
+          <div class="px-4 py-2.5 bg-[#f6f3ec] border-t border-black flex items-center gap-3 text-xs font-mono-code">
+            <span class="text-black/70 uppercase">DRAG COMPARISON SLIDER:</span>
+            <input
+              type="range"
+              min="0"
+              max="100"
+              value={sliderPosition}
+              class="flex-1 accent-black cursor-pointer"
+            />
+            <span class="font-bold text-black w-10 text-right">
+              {sliderPosition}%
+            </span>
+          </div>
+        )
+      }
+
+      {/* Shot Meta Details */}
+      <div class="p-4 bg-[#fcf9f2] border-t-2 border-black space-y-2">
+        <div
+          class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono-code pb-2 border-b border-black/15"
+        >
+          <div>
+            <span class="font-bold uppercase">DEFECT ARCHETYPE:</span>{' '}
+            <span class="underline"></span>
+          </div>
+          <div>
+            <span class="font-bold uppercase">RENDER TARGET:</span> 4K DCI (4096x2160)
+          </div>
+        </div>
+        <p
+          class="font-narrative text-xs md:text-[13.5px] text-black leading-relaxed"
+        >
+        </p>
+      </div>
+    </div>
+
+    {/* Stepper Execution Strip */}
+    <div
+      class="border-2 border-black bg-[#fcf9f2] p-4 shadow-[2px_2px_0px_0px_#000000]"
+    >
+      <div
+        class="flex items-center justify-between mb-3 pb-2 border-b border-black"
+      >
+        <div class="font-mono-code font-bold text-xs uppercase text-black">
+          8-STEP SYSTEMIC PROTOCOL PROGRESSION
+        </div>
+        <div class="text-xs font-mono-code font-bold">STEP OF 8</div>
+      </div>
+
+      {/* Step Grid Indicators */}
+      <div class="grid grid-cols-4 sm:grid-cols-8 gap-1.5 mb-4">
+        class={
+          `border p-1 text-center transition-all ${
+            isPast
+              ? 'border-black bg-black text-[#fcf9f2]'
+              : isCurrent
+                ? 'border-2 border-black bg-white text-black font-bold ring-2 ring-black'
+                : 'border-black/30 bg-[#f6f3ec] text-black/40'
+          }`
+        }
+        >
+        <div class="text-[10px] font-mono-code font-bold">{step.step}</div>
+        <div class="text-[8px] font-mono-code truncate hidden sm:block">
+          {step.title.split(' ')[0]}
+        </div>
+      </div>
+      ); })}
+    </div>
+
+    {/* Current Active Step Banner */}
+    <div class="border border-black p-3 bg-white mb-4">
+      <div class="flex items-center justify-between gap-2 mb-1">
+        <span class="font-mono-code font-bold text-xs uppercase">
+          ACTIVE STEP: .{' '}
+        </span>
+        <span
+          class="bg-black text-[#fcf9f2] text-[10px] font-mono-code px-1.5 py-0.2 uppercase"
+        >
+        </span>
+      </div>
+      <p class="font-narrative text-xs text-black/90"></p>
+    </div>
+
+    {/* Action Bar */}
+    <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+      <button
+        class="flex items-center gap-1 px-3 py-2 text-xs font-mono-code font-bold uppercase border border-black bg-[#f6f3ec] hover:bg-black hover:text-[#fcf9f2] transition-colors cursor-pointer"
+      >
+        <span class="lucide-rotateccw"></span>
+        <span>Reset Pipeline</span>
+      </button>
+
+      <div class="flex items-center gap-2">
+        <button
+          class={`px-3 py-2 text-xs font-mono-code font-bold uppercase border transition-colors cursor-pointer ${
+            activeShot.escalatedToFoundation
+              ? 'bg-black text-[#fcf9f2] border-black'
+              : 'bg-white text-black border-black hover:bg-black hover:text-[#fcf9f2]'
+          }`}
+        >
+          {
+            activeShot.escalatedToFoundation
+              ? 'Escalated to POD-07 (Undo)'
+              : 'Escalate to POD-07 Foundation'
+          }
+        </button>
+
+        {
+          activeShot.currentStepIndex < 7 ? (
+            <button class="flex items-center gap-1.5 px-4 py-2 text-xs font-mono-code font-bold uppercase border-2 border-black bg-black text-[#fcf9f2] hover:bg-white hover:text-black transition-colors cursor-pointer shadow-[2px_2px_0px_0px_#000000]">
+              <span>Execute Next Step</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-3.5 h-3.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <>
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </>
+              </svg>
+            </button>
+          ) : (
+            <div class="flex items-center gap-1.5 px-3 py-2 text-xs font-mono-code font-bold uppercase bg-black text-[#fcf9f2] border border-black">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-3.5 h-3.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <>
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="m9 12 2 2 4-4" />
+                </>
+              </svg>
+              <span>WORM Registry Published</span>
+            </div>
+          )
+        }
+      </div>
+    </div>
+  </div>
+</div>
+
+{/* Right Col: Dual Sign-Off & Immutable Audit Ledger (3 cols) */}
+<div class="lg:col-span-3 space-y-4">
+  {/* Dual-Control Sign-Off Box */}
+  <div
+    class="border-2 border-black bg-[#fcf9f2] p-4 shadow-[2px_2px_0px_0px_#000000]"
+  >
+    <div
+      class="font-mono-code font-bold text-xs uppercase tracking-wider text-black pb-2 mb-3 border-b-2 border-black"
+    >
+      DUAL-CONTROL SIGN-OFF GATES
+    </div>
+
+    <div class="space-y-3">
+      {/* Role A Sign-Off */}
+      <div class="border border-black p-3 bg-white">
+        <div
+          class="flex items-center justify-between text-xs font-mono-code font-bold pb-1 mb-1 border-b border-black/15"
+        >
+          <span>ROLE A: VFX ARTIST</span>
+          <span
+            class={`px-1.5 py-0.2 text-[10px] ${
+              activeShot.signedOffByArtist
+                ? 'bg-black text-[#fcf9f2]'
+                : 'bg-black/10 text-black'
+            }`}
+          >
+          </span>
+        </div>
+        <div class="text-[11px] font-narrative text-black/80">
+          Targeted surgical inpaint, mask boundary blend, zero temporal jitter.
+        </div>
+      </div>
+
+      {/* Role B Sign-Off */}
+      <div class="border border-black p-3 bg-white">
+        <div
+          class="flex items-center justify-between text-xs font-mono-code font-bold pb-1 mb-1 border-b border-black/15"
+        >
+          <span>ROLE B: QA REVIEWER</span>
+          <span
+            class={`px-1.5 py-0.2 text-[10px] ${
+              activeShot.approvedByQa
+                ? 'bg-black text-[#fcf9f2]'
+                : 'bg-black/10 text-black'
+            }`}
+          >
+          </span>
+        </div>
+        <div class="text-[11px] font-narrative text-black/80">
+          Visual frame scrub, secondary artifact inspection, regression zero.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {/* Immutable Publish Receipt */}
+  <div
+    class="border-2 border-black bg-[#f6f3ec] p-4 text-xs font-mono-code space-y-2"
+  >
+    <div
+      class="font-bold uppercase pb-1 border-b border-black/20 flex items-center gap-1.5"
+    >
+      <span class="lucide-fingerprint"></span>
+      <span>WORM LEDGER RECEIPT</span>
+    </div>
+  </div>
+  <div class="text-[11px] text-black/90 pt-1">
+    [OK] Written to immutable WORM shared storage.
+    <span class="lucide-"></span>
+    [OK] Dispatched notification to POD-10 Assembly Pod.
+  </div>
+</div>
+) : (
+<div class="text-[11px] font-narrative text-black/70 italic py-2">
+  Shot is currently undergoing active defect scrub. Immutable hash will be
+  generated upon Step 08 completion.
+</div>
+)}
+
+{/* Live Telemetry Log */}
+<div
+  class="border-2 border-black bg-white p-4 shadow-[2px_2px_0px_0px_#000000]"
+>
+  <div
+    class="font-mono-code font-bold text-xs uppercase tracking-wider text-black pb-2 mb-2 border-b-2 border-black"
+  >
+    SHOT EVENT TELEMETRY
+  </div>
+  <div class="space-y-1.5 max-h-52 overflow-y-auto pr-1">
+    class="text-[11px] font-mono-code text-black/90 leading-tight border-b
+    border-black/10 pb-1" >
+    {note}
+  </div>
+  ))}
+</div>

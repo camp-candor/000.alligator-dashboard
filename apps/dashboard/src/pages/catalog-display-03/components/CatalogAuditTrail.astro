@@ -1,0 +1,188 @@
+---
+import { FileText, ArrowLeft, ExternalLink } from 'lucide-react';
+import type { CatalogEntry, PageElementsConfig } from '../types';
+import { DEFAULT_PAGE_ELEMENTS } from '../data/dbSchema';
+
+interface Props {
+  entries: CatalogEntry[];
+  pageElements?: PageElementsConfig;
+}
+
+const { entries, pageElements } = Astro.props;
+const elements = pageElements || DEFAULT_PAGE_ELEMENTS;
+---
+
+<div
+  id="catalog-audit-trail"
+  class="w-full max-w-5xl mx-auto px-3 sm:px-6 py-6 md:py-10"
+>
+  {/* Top Controls matching screenshot */}
+  <div class="mb-4">
+    <div class="flex items-start gap-2">
+      {/* Back Arrow button */}
+      <button
+        id="btn-back-nav"
+        title="Reset Filters / Return"
+        class="bg-black text-white hover:bg-neutral-800 active:translate-y-0.5 px-4 py-2.5 flex items-center justify-center transition-colors cursor-pointer"
+      >
+        <ArrowLeft className="w-5 h-5 text-white" />
+      </button>
+
+      {/* RECENT / RESOURCES tabs */}
+      <div class="flex items-center gap-1">
+        <button
+          id="btn-tab-recent"
+          class="px-5 py-2.5 text-xs sm:text-sm font-mono font-bold tracking-widest uppercase transition-colors cursor-pointer bg-black text-white"
+        >
+          {elements.tabRecentLabel}
+        </button>
+
+        <button
+          id="btn-tab-resources-toggle"
+          class="px-4 py-2.5 text-xs sm:text-sm font-mono font-bold tracking-widest uppercase transition-colors cursor-pointer bg-transparent text-stone-700 hover:text-black hover:bg-black/10"
+        >
+          {elements.tabResourcesLabel}
+        </button>
+      </div>
+
+      {/* Quick utility actions */}
+      <div class="ml-auto flex items-center gap-2">
+        <div class="relative hidden sm:block">
+          <input
+            id="input-catalog-search"
+            type="text"
+            placeholder="FILTER_ROUTES..."
+            class="bg-transparent border border-black px-3 py-1.5 text-xs font-mono uppercase tracking-wider placeholder:text-stone-500 focus:outline-none focus:bg-white/60 w-36 md:w-48"
+          />
+          <button
+            id="btn-clear-search"
+            class="absolute right-2 top-1/2 -translate-y-1/2 text-xs font-mono text-stone-500 hover:text-black hidden"
+          >
+            x
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {/* Main Brutalist Window Container matching screenshot */}
+  <div
+    id="panel-page-catalog-audit-trail"
+    class="border-2 border-black bg-[#F7F3EB] shadow-[6px_6px_0px_#000000] relative"
+  >
+    {/* Box Header */}
+    <div
+      class="border-b-2 border-black px-4 py-3 flex items-center justify-between bg-[#F7F3EB]"
+    >
+      <div class="flex items-center gap-2.5">
+        {/* Document icon matching screenshot */}
+        <div class="w-5 h-5 flex items-center justify-center text-black">
+          <FileText className="w-4 h-4 stroke-[2.2]" />
+        </div>
+        <h1
+          class="font-mono font-bold text-xs sm:text-sm tracking-wider uppercase text-black"
+        >
+          {elements.pageTitle}
+        </h1>
+      </div>
+
+      <div class="flex items-center gap-3 text-[11px] font-mono text-stone-600">
+        <span class="hidden sm:inline">SYS_SYNC: OK</span>
+        <span class="bg-black text-white px-1.5 py-0.5 text-[10px] font-bold"
+          >{elements.versionBadge}</span
+        >
+      </div>
+    </div>
+
+    {/* Entries List */}
+    <div id="catalog-entries-list" class="divide-y divide-black/80">
+      <div
+        id="no-match-message"
+        class="p-8 text-center font-mono text-xs text-stone-500 hidden"
+      >
+        NO_MATCHING_ENTRIES_FOUND. [QUERY: "<span id="query-display"></span>"]
+      </div>
+
+      {
+        entries.map((entry, index) => {
+          const targetRoute = entry.route;
+          const rowId = (entry.id || entry.route).replace(
+            /[^a-zA-Z0-9_-]/g,
+            '_',
+          );
+
+          return (
+            <div
+              id={`row-${rowId}`}
+              data-searchable={`${entry.title.toLowerCase()} ${entry.route.toLowerCase()}`}
+              class="catalog-entry-row group flex flex-col md:flex-row md:items-center justify-between px-4 py-3.5 sm:py-3 hover:bg-black/5 cursor-pointer transition-colors relative"
+            >
+              {/* Left: Title and route */}
+              <div class="flex items-baseline gap-2 md:gap-4 min-w-[280px] lg:min-w-[340px]">
+                <span class="font-mono font-bold text-xs sm:text-sm tracking-wider text-black group-hover:underline">
+                  {entry.title}
+                </span>
+                <span class="font-mono text-xs text-stone-500 tracking-normal">
+                  {entry.route}
+                </span>
+              </div>
+
+              {/* Right / Columns: UPDATED badge, ACCESS button, and CREATED date */}
+              <div class="flex items-center justify-between md:justify-end gap-2.5 sm:gap-4 mt-2 md:mt-0">
+                {/* ACCESS button */}
+                {targetRoute && (
+                  <a
+                    id={`btn-access-${rowId}`}
+                    href={targetRoute}
+                    class="border border-black bg-white hover:bg-black hover:text-white px-2 py-0.5 sm:py-1 text-[10px] sm:text-xs font-mono font-bold tracking-wider flex items-center gap-1 transition-colors z-10 cursor-pointer"
+                    title={`Access route: ${targetRoute}`}
+                  >
+                    <ExternalLink className="w-3 h-3" />
+                    <span>ACCESS</span>
+                  </a>
+                )}
+
+                {/* UPDATED badge box */}
+                <div class="border border-black bg-stone-200/60 group-hover:bg-white px-2 py-0.5 sm:py-1 text-[11px] sm:text-xs font-mono text-black font-medium tracking-wide">
+                  <span class="whitespace-nowrap">
+                    UPDATED: {entry.updated}
+                  </span>
+                </div>
+
+                {/* CREATED timestamp */}
+                <div class="text-[11px] sm:text-xs font-mono text-stone-400 min-w-[130px] text-right">
+                  CREATED: {entry.created}
+                </div>
+
+                {/* Arrow indicator on hover */}
+                <div class="hidden sm:block opacity-0 group-hover:opacity-100 transition-opacity pl-1">
+                  <ExternalLink className="w-3.5 h-3.5 text-black" />
+                </div>
+              </div>
+
+              {/* Invisible overlay for row click since we can't use onClick */}
+              <a href={targetRoute} class="absolute inset-0 z-0">
+                <span class="sr-only">Go to {entry.title}</span>
+              </a>
+            </div>
+          );
+        })
+      }
+    </div>
+
+    {/* Box Footer matching screenshot */}
+    <div
+      class="border-t-2 border-black px-4 py-2.5 bg-[#F7F3EB] flex items-center justify-between"
+    >
+      <div class="font-mono text-[11px] sm:text-xs tracking-wider text-black">
+        {elements.totalEntriesLabel}: <span id="entries-count"
+          >{entries.length}</span
+        >
+      </div>
+
+      <div class="text-[10px] font-mono text-stone-500 tracking-wider">
+        {elements.terminalSecLabel}
+      </div>
+    </div>
+  </div>
+</div>

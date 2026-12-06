@@ -1,0 +1,110 @@
+{
+  "sagaId": "saga-fs-1796501044465_pcvob",
+  "sourceDir": "D:\\trellis\\995.library\\apps\\995.library",
+  "status": "RUNNING",
+  "targetsCompleted": [
+    "D:\\trellis\\000.artists-dashboard\\apps\\995.library"
+  ],
+  "targetsFailed": [],
+  "backups": {
+    "D:\\trellis\\000.artists-dashboard\\apps\\995.library": "D:\\trellis\\000.artists-dashboard\\apps\\.tmp_backup_995_library_1796501045465_pglzk"
+  },
+  "records": {
+    "D:\\trellis\\000.artists-dashboard\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.artists-dashboard\\apps\\995.library",
+      "state": "COMPLETED",
+      "backupDir": "D:\\trellis\\000.artists-dashboard\\apps\\.tmp_backup_995_library_1796501045465_pglzk",
+      "stagingDir": "D:\\trellis\\000.artists-dashboard\\apps\\.tmp_staging_995_library_1796501045465_pglzk"
+    },
+    "D:\\trellis\\000.cauldron-dashboard\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.cauldron-dashboard\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.contact-bot\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.contact-bot\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.goblin-gringotts\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.goblin-gringotts\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.goblin-lore\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.goblin-lore\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.goblin-spatial\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.goblin-spatial\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.goblin-viewport-template\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.goblin-viewport-template\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.microservice-audio\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.microservice-audio\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.render-server\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.render-server\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.repo-bot\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.repo-bot\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.series-cauldron\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.series-cauldron\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.series-sower-conductor\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.series-sower-conductor\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.series-sower-engine\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.series-sower-engine\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.series-sower-worker\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.series-sower-worker\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.series-space\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.series-space\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.series-time\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.series-time\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.worker-actor\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.worker-actor\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\000.worker-warden\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\000.worker-warden\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\001.series-assets-audio\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\001.series-assets-audio\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\001.series-discovery\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\001.series-discovery\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\993.gears\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\993.gears\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\npm-agent-01\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\npm-agent-01\\apps\\995.library",
+      "state": "PENDING"
+    },
+    "D:\\trellis\\series-dashboard-00\\apps\\995.library": {
+      "targetDir": "D:\\trellis\\series-dashboard-00\\apps\\995.library",
+      "state": "PENDING"
+    }
+  },
+  "createdAt": "2026-12-05T20:04:04.465Z",
+  "updatedAt": "2026-12-05T20:04:06.609Z"
+}

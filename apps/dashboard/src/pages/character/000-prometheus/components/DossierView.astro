@@ -1,0 +1,594 @@
+---
+import { DEFAULT_DOSSIER_DATABASE } from '../data/dossierSchema';
+const database = DEFAULT_DOSSIER_DATABASE;
+import PortraitCanvas from './PortraitCanvas.astro';
+import ActorArchitectureProtocol from './ActorArchitectureProtocol.astro';
+import ThreatToBiologySection from './ThreatToBiologySection.astro';
+const meta = database.metadata;
+const vitals = database.vitalsAndEnvironment;
+---
+
+<div class="w-full max-w-7xl mx-auto p-2 sm:p-4 md:p-6 text-black bg-[#fcf9f2]">
+  {/* Outer master border simulating the archival document boundary */}
+  <div
+    class="border-2 border-black bg-[#fcf9f2] shadow-hard-4 relative overflow-hidden"
+  >
+    {/* ------------------------------------------------------------- */}
+    {/* HEADER SECTION                                                */}
+    {/* ------------------------------------------------------------- */}
+    <div class="p-4 md:p-6 border-b-2 border-black">
+      {/* Header main row: Title + Right Metadata Box */}
+      <div
+        class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4"
+      >
+        {/* Title & Philosophy */}
+        <div class="flex-1">
+          <h1
+            class="font-display font-black text-3xl sm:text-4xl md:text-5xl lg:text-[44px] tracking-tight leading-none text-black"
+          >
+            {meta.title}
+          </h1>
+          <p
+            class="font-mono text-xs md:text-[13px] text-stone-800 mt-2 font-bold tracking-tight"
+          >
+            {meta.subtitle}
+          </p>
+        </div>
+
+        {/* Right Metadata Block */}
+        <div
+          class="w-full lg:w-80 border-2 border-black p-2.5 bg-[#f6f3ec] font-mono text-xs flex-shrink-0"
+        >
+          <div class="grid grid-cols-[140px_1fr] gap-y-1.5 leading-snug">
+            <span class="text-stone-600 font-bold text-[11px]"
+              >{labels?.systemIdLabel || 'SYSTEM ID:'}</span
+            >
+            <span class="font-black text-black text-[11px]"
+              >{meta.systemId}</span
+            >
+
+            <span class="text-stone-600 font-bold text-[11px]"
+              >{labels?.subJurisdictionLabel || 'SUB-JURISDICTION:'}</span
+            >
+            <span class="font-bold text-black text-[11px]"
+              >{meta.subJurisdiction}</span
+            >
+          </div>
+        </div>
+      </div>
+
+      {/* Static Subject Portrait */}
+      <div class="mt-4 pt-4 border-t border-black">
+        <div
+          class="border-2 border-black max-w-xl mx-auto shadow-hard-2 bg-black"
+        >
+          <PortraitCanvas />
+        </div>
+      </div>
+
+      {/* 3 Summary Sub-Boxes */}
+      <div
+        class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4 pt-4 border-t border-black"
+      >
+        {/* Box 1 */}
+        <div class="border border-black p-2.5 bg-[#f6f3ec]">
+          <div
+            class="flex items-center space-x-1.5 text-stone-600 font-mono text-[10px] font-bold uppercase mb-1"
+          >
+            <i data-lucide="radio" class="w-3.5 h-3.5 text-black"></i>
+            <span>{labels?.operativeFunctionLabel || 'OPERATIVE FUNCTION'}</span
+            >
+          </div>
+          <p
+            class="font-serif-reading text-xs leading-relaxed text-black font-medium"
+          >
+            {meta.operativeFunction}
+          </p>
+        </div>
+
+        {/* Box 2 */}
+        <div class="border border-black p-2.5 bg-[#f6f3ec]">
+          <div
+            class="flex items-center space-x-1.5 text-stone-600 font-mono text-[10px] font-bold uppercase mb-1"
+          >
+            <i data-lucide="shield" class="w-3.5 h-3.5 text-black"></i>
+            <span
+              >{labels?.apparatusAlignmentLabel || 'APPARATUS ALIGNMENT'}</span
+            >
+          </div>
+          <p
+            class="font-serif-reading text-xs leading-relaxed text-black font-medium"
+          >
+            {meta.apparatusAlignment}
+          </p>
+        </div>
+
+        {/* Box 3 */}
+        <div class="border border-black p-2.5 bg-[#f6f3ec]">
+          <div
+            class="flex items-center space-x-1.5 text-stone-600 font-mono text-[10px] font-bold uppercase mb-1"
+          >
+            <i data-lucide="alert-triangle" class="w-3.5 h-3.5 text-[#ba1a1a]"
+            ></i>
+            <span
+              >{
+                labels?.pathologicalDefenseLabel || 'PATHOLOGICAL DEFENSE'
+              }</span
+            >
+          </div>
+          <p
+            class="font-serif-reading text-xs leading-relaxed text-black font-medium"
+          >
+            {meta.pathologicalDefense}
+          </p>
+        </div>
+      </div>
+    </div>
+
+    {/* ------------------------------------------------------------- */}
+    {/* TWO-COLUMN GRID                                               */}
+    {/* ------------------------------------------------------------- */}
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
+      {/* =========================================================== */}
+      {/* LEFT COLUMN: ~40% (5 cols on lg)                            */}
+      {/* =========================================================== */}
+      <div
+        class="lg:col-span-5 p-4 md:p-5 border-b-2 lg:border-b-0 lg:border-r-2 border-black space-y-5 bg-[#fcf9f2]"
+      >
+        {/* Card 1: PHYSIOLOGICAL TELEMETRY */}
+        <div class="border border-black p-3 bg-[#f6f3ec]">
+          <div
+            class="flex items-center justify-between border-b border-black pb-1.5 mb-2 font-mono"
+          >
+            <div>
+              <span class="text-xs font-black tracking-tight text-black">
+                {vitals?.title || 'VITAL SIGNS & STRESS RESPONSE'}
+              </span>
+              <div class="text-[10px] text-stone-500 font-serif-reading italic">
+                {
+                  vitals?.subtitle ||
+                    'Physical reactions during high-pressure confrontations'
+                }
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2">
+            {
+              vitals.telemetry?.map((stat) => (
+                <div
+                  key={stat.label}
+                  class="border border-stone-400 p-2 bg-[#fcf9f2] font-mono"
+                >
+                  <div class="text-[9px] text-stone-600 font-bold uppercase tracking-tight">
+                    {stat.label}
+                  </div>
+                  <div
+                    class={`text-xs md:text-sm font-black mt-0.5 ${
+                      stat.status === 'eradicated'
+                        ? 'text-[#ba1a1a]'
+                        : 'text-black'
+                    }`}
+                  >
+                    {stat.value}
+                  </div>
+                  <div class="text-[9px] text-stone-600 mt-0.5 font-serif-reading italic">
+                    {stat.subtext}
+                  </div>
+                </div>
+              ))
+            }
+          </div>
+        </div>
+
+        {/* Card 3: POSTURE & WALKING STYLE */}
+        <div class="border border-black p-3 bg-[#fcf9f2]">
+          <div
+            class="font-mono text-xs font-black tracking-tight text-black mb-1 border-b border-stone-300 pb-1 flex items-center justify-between"
+          >
+            <span
+              >{
+                vitals.postureAndWalking?.title || 'POSTURE & WALKING STYLE'
+              }</span
+            >
+            <span class="text-[9px] text-stone-500 font-mono font-normal">
+              {vitals.postureAndWalking?.badge || 'RIGID 90 deg MOVEMENT'}
+            </span>
+          </div>
+          <p class="font-serif-reading text-xs text-stone-900 leading-relaxed">
+            {vitals.postureAndWalking?.description}
+          </p>
+        </div>
+
+        {/* Card 4: ENVIRONMENT & APPEARANCE */}
+        <div class="border border-black p-3 bg-[#f6f3ec]">
+          <div
+            class="font-mono text-xs font-black tracking-tight text-black mb-2 border-b border-black pb-1"
+          >
+            {
+              vitals.environmentAppearance?.title ||
+                'ENVIRONMENT & PHYSICAL APPEARANCE'
+            }
+          </div>
+          <div class="space-y-2 font-mono text-[11px] leading-snug">
+            <div>
+              <span class="font-bold text-black">
+                {
+                  vitals.environmentAppearance?.labels
+                    ?.officeEnvironmentLabel || 'Office Environment: '
+                }
+              </span>
+              <span class="font-serif-reading text-stone-800">
+                {vitals.environmentAppearance?.officeEnvironment}
+              </span>
+            </div>
+            <div>
+              <span class="font-bold text-black">
+                {
+                  vitals.environmentAppearance?.labels?.securityEscortLabel ||
+                    'Security Escort: '
+                }
+              </span>
+              <span class="font-serif-reading text-stone-800">
+                {vitals.environmentAppearance?.securityEscort}
+              </span>
+            </div>
+            <div>
+              <span class="font-bold text-black">
+                {
+                  vitals.environmentAppearance?.labels?.bootsAndClothesLabel ||
+                    'Boots & Clothes: '
+                }
+              </span>
+              <span class="font-serif-reading text-stone-800">
+                {vitals.environmentAppearance?.bootsAndClothes}
+              </span>
+            </div>
+            <div>
+              <span class="font-bold text-black">
+                {vitals.environmentAppearance?.labels?.scentLabel || 'Scent: '}
+              </span>
+              <span class="font-serif-reading text-stone-800">
+                {vitals.environmentAppearance?.scent}
+              </span>
+            </div>
+          </div>
+        </div>
+
+        {/* Card 5: CAPABILITIES & PSYCHOLOGICAL PROFILE */}
+        <div class="border border-black p-3 bg-[#fcf9f2]">
+          <div
+            class="font-mono text-xs font-black tracking-tight text-black mb-1 border-b border-black pb-1 flex items-center justify-between"
+          >
+            <span
+              >{matrix?.title || 'CAPABILITIES & PSYCHOLOGICAL PROFILE'}</span
+            >
+            <i data-lucide="binary" class="w-3.5 h-3.5 text-stone-600"></i>
+          </div>
+          <div
+            class="text-[10px] text-stone-500 font-serif-reading italic mb-2"
+          >
+            {
+              matrix?.subtitle ||
+                'Operational authority and behavioral thresholds'
+            }
+          </div>
+          <div class="overflow-x-auto">
+            <table
+              class="w-full text-left font-mono text-[10px] border-collapse"
+            >
+              <thead>
+                <tr class="border-b border-black bg-black text-[#fcf9f2]">
+                  <th class="p-1.5 font-bold"
+                    >{matrix?.headers?.capability || 'CAPABILITY / TRAIT'}</th
+                  >
+                  <th class="p-1.5 font-bold"
+                    >{matrix?.headers?.rating || 'RATING'}</th
+                  >
+                  <th class="p-1.5 font-bold"
+                    >{matrix?.headers?.meaning || 'WHAT THIS MEANS'}</th
+                  >
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-stone-300">
+                {
+                  (matrix?.rows || []).map((row) => (
+                    <tr
+                      key={row.token}
+                      class="cursor-pointer hover:bg-[#f6f3ec] transition-colors"
+                      title="Click to toggle operational state"
+                    >
+                      <td class="p-1.5 font-bold text-black">
+                        <div>{row.plainName || row.token}</div>
+                        <div class="text-[8px] text-stone-500 font-normal font-mono">
+                          [{row.token}]
+                        </div>
+                      </td>
+                      <td class="p-1.5">
+                        <span
+                          class={`px-1.5 py-0.5 font-bold text-[9px] tracking-wider inline-block ${
+                            [
+                              'SUICIDAL',
+                              'DEVOURING',
+                              'ERADICATED',
+                              'CRITICAL',
+                            ].includes(row.state)
+                              ? 'bg-[#ba1a1a] text-white'
+                              : row.state === 'INTERMITTENT'
+                                ? 'bg-stone-900 text-amber-400 border border-amber-500/40'
+                                : [
+                                      'ACTIVE',
+                                      'WEAPONIZED',
+                                      'CHARGING',
+                                      'DEAFENING',
+                                      'SYNCHRONIZED',
+                                      'SWAYING',
+                                      'HYPERSPEED',
+                                      'HYPER-REACTIVE',
+                                      'GRANTED',
+                                      'EXPLOSIVE',
+                                      'UNBLINKING',
+                                      'SURPLUS',
+                                      'ECSTATIC',
+                                      'RESOLVED',
+                                      'SOVEREIGN',
+                                      'OVERRIDDEN',
+                                      'ROARING',
+                                      'COILED',
+                                      'PERMANENT',
+                                      'REACTIVE',
+                                    ].includes(row.state)
+                                  ? 'bg-black text-[#fcf9f2]'
+                                  : [
+                                        'HALTED',
+                                        'OFFLINE',
+                                        'SILENT',
+                                        'INDIVIDUAL',
+                                        'DULLED',
+                                        '0.000',
+                                        'INACTIVE',
+                                        'DORMANT',
+                                        'CONTAINED',
+                                        'STALLED',
+                                        'MUTED',
+                                        'COLLAPSED',
+                                        'SHATTERED',
+                                        'WASHED',
+                                        'COMPROMISED',
+                                      ].includes(row.state)
+                                    ? 'bg-stone-200 text-stone-700'
+                                    : 'bg-stone-800 text-white'
+                          }`}
+                        >
+                          {row.state}
+                        </span>
+                      </td>
+                      <td class="p-1.5 font-serif-reading text-stone-800 text-[11px]">
+                        {row.plainProtocol || row.protocol}
+                      </td>
+                    </tr>
+                  ))
+                }
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      {/* =========================================================== */}
+      {/* RIGHT COLUMN: ~60% (7 cols on lg)                           */}
+      {/* =========================================================== */}
+      <div class="lg:col-span-7 p-4 md:p-5 space-y-6 bg-[#fcf9f2]">
+        {/* Card 1: CORE THEORETICAL ARCHITECTURE */}
+        <div class="border-2 border-black">
+          {/* Header Bar */}
+          <div
+            class="bg-black text-[#fcf9f2] px-3 py-1.5 flex items-center justify-between font-mono text-xs font-bold"
+          >
+            <div class="flex items-center space-x-1.5">
+              <span class="w-2 h-2 bg-white inline-block"></span>
+              <span class="font-display font-black tracking-tight">
+                {theory?.headerTitle || 'CORE THEORETICAL ARCHITECTURE'}
+              </span>
+            </div>
+            <span
+              class="bg-[#fcf9f2] text-black px-2 py-0.5 text-[10px] font-mono font-black"
+            >
+              {theory?.headerBadge || 'BEHAVIORAL ECONOMICS (DANIEL KAHNEMAN)'}
+            </span>
+          </div>
+
+          {/* 4 Quadrants (2x2 grid) */}
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x border-b border-black"
+          >
+            {/* Quadrant 1: RSA */}
+            <div class="p-3 bg-[#fcf9f2] space-y-1.5">
+              <div
+                class="font-mono text-xs font-black text-black flex items-center space-x-1.5"
+              >
+                <span class="w-1.5 h-1.5 bg-black"></span>
+                <span
+                  >{
+                    theory?.quadrants?.rsa?.title || 'SYSTEM 1 VS. SYSTEM 2'
+                  }</span
+                >
+              </div>
+              <p
+                class="font-serif-reading text-xs text-stone-900 leading-relaxed"
+              >
+                {theory?.quadrants?.rsa?.summary}
+              </p>
+            </div>
+
+            {/* Quadrant 2: INTERPELLATION */}
+            <div class="p-3 bg-[#fcf9f2] space-y-1.5">
+              <div
+                class="font-mono text-xs font-black text-black flex items-center space-x-1.5"
+              >
+                <i data-lucide="zap" class="w-3.5 h-3.5 text-black"></i>
+                <span
+                  >{
+                    theory?.quadrants?.interpellation?.title ||
+                      'PROSPECT THEORY & LOSS AVERSION'
+                  }</span
+                >
+              </div>
+              <p
+                class="font-serif-reading text-xs text-stone-900 leading-relaxed"
+              >
+                {theory?.quadrants?.interpellation?.summary}
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x"
+          >
+            {/* Quadrant 3: PROCESS WITHOUT A SUBJECT */}
+            <div class="p-3 bg-[#f6f3ec] space-y-1.5">
+              <div
+                class="font-mono text-xs font-black text-black flex items-center space-x-1.5"
+              >
+                <i data-lucide="compass" class="w-3.5 h-3.5 text-black"></i>
+                <span
+                  >{
+                    theory?.quadrants?.processWithoutSubject?.title ||
+                      'HEURISTICS & COGNITIVE BIASES'
+                  }</span
+                >
+              </div>
+              <p
+                class="font-serif-reading text-xs text-stone-900 leading-relaxed"
+              >
+                {theory?.quadrants?.processWithoutSubject?.summary}
+              </p>
+            </div>
+
+            {/* Quadrant 4: STRUCTURAL OVERDETERMINATION */}
+            <div class="p-3 bg-[#f6f3ec] space-y-1.5">
+              <div
+                class="font-mono text-xs font-black text-black flex items-center space-x-1.5"
+              >
+                <i data-lucide="radio" class="w-3.5 h-3.5 text-black"></i>
+                <span
+                  >{
+                    theory?.quadrants?.structuralOverdetermination?.title ||
+                      'THE SILENCED SINKER LOGISTICS'
+                  }</span
+                >
+              </div>
+              <p
+                class="font-serif-reading text-xs text-stone-900 leading-relaxed"
+              >
+                {theory?.quadrants?.structuralOverdetermination?.summary}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Card 2: THE PSYCHOLOGICAL ENGINE // COGNITIVE DISSONANCE */}
+        <div
+          class="border-2 border-black p-4 bg-[#fcf9f2] relative overflow-hidden"
+        >
+          {/* Giant faint watermark */}
+          <div
+            class="absolute right-4 bottom-[-10px] pointer-events-none select-none font-display font-black text-7xl md:text-8xl text-stone-900/[0.08] tracking-widest leading-none z-0"
+          >
+            {theory?.psychologicalEngine?.watermark || 'KAHNEMAN'}
+          </div>
+
+          <div class="relative z-10">
+            <div
+              class="text-[#ba1a1a] font-mono text-[11px] font-black tracking-tight flex items-center space-x-1.5 mb-1.5"
+            >
+              <span class="w-2 h-2 bg-[#ba1a1a] inline-block"></span>
+              <span
+                >{
+                  theory?.psychologicalEngine?.tagline ||
+                    'THE PSYCHOLOGICAL ENGINE // COGNITIVE DISSONANCE'
+                }</span
+              >
+            </div>
+
+            <h3
+              class="font-display font-black text-lg md:text-xl tracking-tight text-black mb-2"
+            >
+              {
+                theory?.psychologicalEngine?.title ||
+                  'THE RATIONAL SYSTEM 2 OPERATOR VS. TRAUMATIZED GHOST IN NEOPRENE'
+              }
+            </h3>
+
+            <p
+              class="font-serif-reading text-xs sm:text-[13px] text-stone-900 leading-relaxed"
+            >
+              {theory?.psychologicalEngine?.description}
+            </p>
+          </div>
+        </div>
+
+        {/* 10-PHASE ACTOR & STRUCTURAL ARCHITECTURE (EXHAUSTIVE PROTOCOL) */}
+        <ActorArchitectureProtocol />
+      </div>
+    </div>
+
+    {/* ------------------------------------------------------------- */}
+    {/* BOTTOM SECTION: NETWORK TESTIMONIES & FIELD CLASSIFICATION    */}
+    {/* ------------------------------------------------------------- */}
+    <div class="p-4 md:p-6 border-t-2 border-black bg-[#fcf9f2] space-y-6">
+      {/* Card: NETWORK TESTIMONIES */}
+      <div class="border border-black p-4 bg-[#f6f3ec]">
+        <div
+          class="font-mono text-xs font-black tracking-tight text-black mb-3 border-b border-black pb-2 flex items-center space-x-2"
+        >
+          <i data-lucide="users" class="w-4 h-4 text-black"></i>
+          <span>{testimonies?.title || 'NETWORK TESTIMONIES'}</span>
+        </div>
+        <div class="space-y-3.5">
+          {
+            (testimonies?.items || []).map((t) => (
+              <div key={t.name} class="border-l-2 border-black pl-3 py-1">
+                <div class="font-mono text-[11px] font-bold text-stone-900 tracking-tight">
+                  {t.name} [{t.recordId}] // {t.role}
+                </div>
+                <p class="font-serif-reading text-xs sm:text-sm text-stone-800 italic mt-0.5 leading-relaxed">
+                  "{t.quote}"
+                </p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+
+      {/* Threat to Biology Specification (Field Classification Explained) */}
+      <div id="threat-to-biology">
+        <ThreatToBiologySection />
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  import {
+    createIcons,
+    Shield,
+    Users,
+    Binary,
+    Zap,
+    AlertTriangle,
+    Compass,
+    Radio,
+  } from 'lucide';
+  createIcons({
+    icons: {
+      Shield,
+      Users,
+      Binary,
+      Zap,
+      AlertTriangle,
+      Compass,
+      Radio,
+    },
+  });
+</script>

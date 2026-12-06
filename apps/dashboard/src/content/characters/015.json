@@ -1,0 +1,378 @@
+{
+    "archiveBanner": "WIREGRASS BASIN ARCHIVE // DOSSIER 029",
+    "metadata": {
+        "recordNumber": "029",
+        "code": "DOSSIER 0029",
+        "role": "THE ROGUE GAME WARDEN / REGIONAL DNR DIRECTOR",
+        "department": "DEPT OF NATURAL RESOURCES (DNR)",
+        "archive": "WIREGRASS BASIN ARCHIVE",
+        "status": "STATUS: NON-HUMAN OPERATING SYSTEM",
+        "name": "DANGOTE SAGE",
+        "title": "029: DANGOTE SAGE",
+        "subtitle": "THE ROGUE GAME WARDEN / REGIONAL DNR DIRECTOR | PHILOSOPHY: LOUIS ALTHUSSER (THE REPRESSIVE STATE APPARATUS)",
+        "systemId": "DNR-DIR-8819-SAGE",
+        "subJurisdiction": "WIREGRASS QUADRANT 04",
+        "threatToBiology": "ABSOLUTE / IRREVOCABLE",
+        "operativeFunction": "Embodied Enforcement of State Hegemony via Administrative Inertia",
+        "apparatusAlignment": "Direct RSA Mandate (Armed Drones, Injunctions, Eviction Filings)",
+        "pathologicalDefense": "Total Bureaucratic Disembodiment vs. Feral Organic Chaos"
+    },
+    "portrait": {
+        "primaryImageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "fallbackImageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop&sat=-100",
+        "subjectLabel": "SUBJECT:",
+        "subjectName": "Dangote Sage",
+        "subjectMeta": "Age 42 // DNR Director",
+        "altText": "Dangote Sage - Photographic Identification",
+        "contrast": "contrast-175",
+        "brightness": "brightness-90",
+        "paperTintOpacity": 20
+    },
+    "labels": {
+        "systemIdLabel": "SYSTEM ID:",
+        "subJurisdictionLabel": "SUB-JURISDICTION:",
+        "operativeFunctionLabel": "OPERATIVE FUNCTION",
+        "apparatusAlignmentLabel": "APPARATUS ALIGNMENT",
+        "pathologicalDefenseLabel": "PATHOLOGICAL DEFENSE"
+    },
+    "vitalsAndEnvironment": {
+        "title": "VITAL SIGNS & STRESS RESPONSE",
+        "subtitle": "Physical reactions during high-pressure confrontations",
+        "telemetry": [
+            {
+                "label": "RESTING PULSE",
+                "value": "<= 60 BPM",
+                "subtext": "Under terminal stress",
+                "status": "nominal"
+            },
+            {
+                "label": "STARTLE REFLEX",
+                "value": "0.000 (ERADICATED)",
+                "subtext": "Acoustic/tactile immune",
+                "status": "eradicated"
+            },
+            {
+                "label": "OCULAR VECTOR",
+                "value": "INTERPELLATING GAZE",
+                "subtext": "Polarized aviators (firewall)",
+                "status": "active"
+            },
+            {
+                "label": "VOCAL TONE",
+                "value": "MODULATED FLATLINE",
+                "subtext": "Unvarying 140 Hz drone",
+                "status": "nominal"
+            }
+        ],
+        "postureAndWalking": {
+            "title": "POSTURE & WALKING STYLE",
+            "badge": "RIGID 90 deg MOVEMENT",
+            "description": "Sage moves only in sharp, mechanical 90-degree right angles. He walks in straight lines with his chest square, never fidgets, never sways, and never puts his hands in his pockets. When turning a corner in concrete hallways, he halts and cleanly pivots on his right heel like a programmed machine."
+        },
+        "environmentAppearance": {
+            "title": "ENVIRONMENT & PHYSICAL APPEARANCE",
+            "labels": {
+                "officeEnvironmentLabel": "Office Environment:",
+                "securityEscortLabel": "Security Escort:",
+                "bootsAndClothesLabel": "Boots & Clothes:",
+                "scentLabel": "Scent:"
+            },
+            "officeEnvironment": "Reinforced concrete bunker kept at a chilly 68 degF under harsh, humming fluorescent shop lights.",
+            "securityEscort": "Always flanked by six automated camera drones hovering on steady grid patrol.",
+            "bootsAndClothes": "Razor-pressed wool uniform; mirror-shined combat jump boots untouched by swamp mud.",
+            "scent": "Rubbing alcohol, laundry spray-starch, warm electronics, and freshly printed paper."
+        }
+    },
+    "operationalMatrix": {
+        "title": "CAPABILITIES & PSYCHOLOGICAL PROFILE",
+        "subtitle": "Operational authority and behavioral thresholds",
+        "headers": {
+            "capability": "CAPABILITY / TRAIT",
+            "rating": "RATING",
+            "meaning": "WHAT THIS MEANS"
+        },
+        "rows": [
+            {
+                "token": "RSA_EXEC",
+                "plainName": "Police / Armed Force",
+                "state": "GRANTED",
+                "protocol": "Full State Monopoly of Force",
+                "plainProtocol": "Authorized to deploy armed drones, sheriffs & eviction orders",
+                "active": true
+            },
+            {
+                "token": "ISA_RESIST",
+                "plainName": "Resistance to Pleading",
+                "state": "ABSOLUTE",
+                "protocol": "Immune to Rhetoric & Sentiment",
+                "plainProtocol": "Totally deaf to emotional pleas, speeches, and crying",
+                "active": true
+            },
+            {
+                "token": "INTERPELLATION",
+                "plainName": "Commanding Authority",
+                "state": "ACTIVE",
+                "protocol": "Halts Civilian Will on Utterance",
+                "plainProtocol": "When he speaks, people instinctively stop moving and obey",
+                "active": true
+            },
+            {
+                "token": "STARTLE_REFLEX",
+                "plainName": "Panic & Flinch Reflex",
+                "state": "0.000 ms",
+                "protocol": "Eradicated by Conditioning",
+                "plainProtocol": "Zero flinch response; loud noises or threats cause no jump",
+                "active": false
+            },
+            {
+                "token": "EMPATHY_INDEX",
+                "plainName": "Empathy / Sympathy",
+                "state": "0.000",
+                "protocol": "Null Cognitive Coefficient",
+                "plainProtocol": "Zero remorse or pity; treats human sadness like a math error",
+                "active": false
+            }
+        ]
+    },
+    "theoreticalArchitecture": {
+        "headerTitle": "CORE THEORETICAL ARCHITECTURE",
+        "headerBadge": "ALTHUSSERIAN MECHANICS",
+        "quadrants": {
+            "rsa": {
+                "title": "REPRESSIVE STATE APPARATUS (RSA)",
+                "summary": "Functions predominantly by direct violence and institutional physical coercion (the army, the police, the prisons, the courts, the regulatory enforcement cadres). Whereas Ideological State Apparatuses (ISAs--schools, churches, media) rule through tacit social consent and voluntary belief, the RSA steps in as the blunt material claw whenever ideology fails to maintain total production compliance. Sage does not seek your agreement; he executes your physical compliance."
+            },
+            "interpellation": {
+                "title": "INTERPELLATION (\"HEY, YOU THERE!\")",
+                "summary": "The constitutional mechanism by which state ideology transforms biological individuals into ideological subjects. In Althusser's classic formulation, a police officer hails a pedestrian: \"Hey, you there!\" The individual turns around, recognizing that the hail was addressed specifically to them, and in that very turning, is constituted as a subject under law. Sage's voice operates as an instantaneous interpellative weapon that paralyses biological agency."
+            },
+            "processWithoutSubject": {
+                "title": "PROCESS WITHOUT A SUBJECT",
+                "summary": "History is not propelled by heroic human wills, ethical intentions, or subjective morality, but by the relentless, impersonal contradiction of systemic structures. Dangote Sage rejects human agency--including his own. He does not view himself as an \"author\" of decisions, but merely the anatomical stylus through which the economic base inscribes its imperatives upon the basin."
+            },
+            "structuralOverdetermination": {
+                "title": "STRUCTURAL OVERDETERMINATION",
+                "summary": "No crisis in the Wiregrass Basin is singular or purely natural. Every marsh dry-out, farm foreclosure, and water-table dispute is overdetermined--the convergence of legal statutes, zoning codes, historical racial dynamics, market supply chains, and climatic feedback loops. Sage calculates these converging forces with algorithmic precision."
+            }
+        },
+        "psychologicalEngine": {
+            "tagline": "THE PSYCHOLOGICAL ENGINE // COGNITIVE DISSONANCE",
+            "title": "THE FORTRESS OF ORDER VS. FERAL ORGANIC CHAOS",
+            "description": "Sage's militant Althusserianism is not cold academic certainty; it is a frantic, white-knuckled defense mechanism against the terror of messy, feral, decomposing biological reality. Behind his polarized aviators, razor-pressed wool creases, and calibrated 60 BPM pulse lies a man who views mud, unmetered wetlands, unpredictable human affection, and feral rot as terminal existential contaminants. His bureaucracy is not an administrative office--it is a hermetically sealed fallout shelter protecting an infinitely fragile psyche from the rain.",
+            "watermark": "GAP"
+        }
+    },
+    "tenPhaseProtocol": {
+        "headerBarTitle": "10-PHASE ACTOR & STRUCTURAL ARCHITECTURE",
+        "headerBarSuffix": "PHASES ACTIVE",
+        "manualCode": "CRITICAL ACTOR MANUAL // DOSSIER 029",
+        "title": "Building Character 029: Dangote Sage",
+        "subtitle": "The Rogue Game Warden / Regional DNR Director | Philosophy: Louis Althusser (The Repressive State Apparatus)",
+        "phasePrefix": "PHASE",
+        "defaultAlertLabel": "OPERATIONAL ALERT / INCIDENT LOG:",
+        "preamble": [
+            "To play Dangote Sage is to systematically eradicate the human soul from the actor's body and replace it with the cold, frictionless, executing code of an apex structural algorithm. In contemporary dramatic storytelling, the \"bureaucrat\" is almost universally played as either a cowardly pencil-pusher, a corrupt paper-shuffler looking for a bribe, or a well-meaning public servant drowning in red tape. Dangote Sage violently, mathematically rejects every single one of these archetypes. He does not take bribes. He does not drown in red tape; he weaponizes it to suffocate his enemies. He is the ultimate, terrifying embodiment of the State acting as an autonomous, unstoppable machine. He is the \"Agent Smith\" of the Wiregrass basin.",
+            "Sage is the living, breathing, immaculately tailored manifestation of the French Marxist philosopher Louis Althusser. Althusser revolutionized twentieth-century political theory by rejecting the romantic, humanist idea that the \"working class\" would rise up out of sheer passion and free will. To Althusser, history is a process without a subject; human beings are merely the \"bearers\" of structures. Althusser divided the power of the ruling class into two distinct mechanisms: the Ideological State Apparatuses (ISAs) (media, PR, culture, schools), which control subjects by making them willingly internalize the system's values, and the Repressive State Apparatuses (RSAs) (the police, the courts, the military, the prisons), which enforce the system through absolute, structural violence and mandate.",
+            "Furthermore, Althusser defined the concept of Interpellation--the psychological mechanism by which an individual is transformed into a \"subject\" the moment they recognize the authority of the State (e.g., when a police officer shouts \"Hey, you there!\" and the person turns around, they have submitted to the structure).",
+            "In the rotting, feral, deeply corrupted ecosystem of the Wiregrass basin, Dangote Sage has been appointed the Regional Director of the Department of Natural Resources (DNR). The corporate elites assumed he was a compliant pawn. Instead, Sage is a structural Marxist who has successfully captured a massive wing of the RSA. He is not trying to inspire a grassroots rebellion; he is utilizing \"structural overdetermination\"--a mathematical accumulation of localized systemic crises--to force the capitalist infrastructure of the basin to collapse under its own weight. He uses wetlands protections, zoning laws, and synchronized warden deployments with absolute, psychotic literalism, strangling the billionaires of the basin with their own rulebooks.",
+            "How do you play a revolutionary who wears a pressed uniform, sits behind a glass desk, and never raises his voice? How do you embody a man who executes a class war like a supercomputer compiling code? You must locate a state of profound, terrifying, algorithmic certainty. Sage is not a passionate rebel; he is the blue screen of death. Here is the exhaustive, ten-phase architecture required to put Althusserian structuralism into the human body, extending to the absolute limits of the actor's craft."
+        ],
+        "phases": [
+            {
+                "number": "01",
+                "title": "GIVEN CIRCUMSTANCES & TRIANGULATED TESTIMONY",
+                "tag": "BASE REALITY",
+                "objective": "Sage administers DNR Region IV from a blast-hardened, climate-chilled concrete bunker. Humidity is fixed at 38%, temperature at 68 degF. He does not take personal telephone calls, eat in public view, or deviate from printed itinerary schedules.",
+                "details": [
+                    {
+                        "label": "Internal Reality & Beliefs",
+                        "content": "He regards human empathy as an uncalibrated glandular spasm. To him, the Wiregrass Basin is not land; it is a computational ledger of sovereign water-rights parcels that must be compelled into thermodynamic equilibrium."
+                    },
+                    {
+                        "label": "Triangulated Field Reports",
+                        "content": "Billy Fae Booth notes Sage's lack of blink frequency during formal eviction hearings. Zap Applebrooke reports Sage treating human pleas like static line noise on a military transceiver. Massimo Moorri validates that Sage's decisions are strictly reproducible algorithmic outputs."
+                    }
+                ]
+            },
+            {
+                "number": "02",
+                "title": "WANT, OBSTACLE, RELATIONSHIP (TACTICAL WARHEAD)",
+                "tag": "CONFLICT VECTOR",
+                "cards": [
+                    {
+                        "title": "THE WANT",
+                        "content": "6:00 AM Tuesday Seizure. Execute irrevocable federal-state injunction sealing the Basin aquifer pump stations without a single fired bullet."
+                    },
+                    {
+                        "title": "THE OBSTACLE",
+                        "content": "Sheriff Ryan David [001]. Localist customary law, armed deputies, and informal tribal alliances stalling state procedural jurisdiction."
+                    },
+                    {
+                        "title": "THE RELATIONSHIP",
+                        "content": "Paperwork as Tactical Warhead. Sage leverages a Class-1 Amphibian Migratory Crossing zoning mandate to invalidate the Sheriff's vehicular authority entirely."
+                    }
+                ]
+            },
+            {
+                "number": "03",
+                "title": "PERSONALIZING CIRCUMSTANCES & THE CRUCIBLE",
+                "tag": "INNER CONDITIONING",
+                "quote": "If I admit one emotional exception for a grieving widow or generational farmer, the entire structural levee collapses and the swamp drowns us all."
+            },
+            {
+                "number": "04",
+                "title": "PHYSICAL GROUNDING & FOUNTAIN PEN RITUAL",
+                "tag": "MATERIAL ANCHOR",
+                "objective": "The physical epicenter of Sage's state authority is a custom-milled matte-black German fountain pen with a rhodium-plated platinum nib. Kept inside an airtight brushed-aluminum velvet box, the pen is filled daily using a medical-grade glass syringe of archival, tamper-proof carbon black ink.",
+                "quote": "When Sage signs an asset forfeiture or condemnation decree, the nib glides with zero acoustic friction across 90-lb legal parchment. In his hand, handwriting is not self-expression; it is the silent, decapitating guillotine of administrative foreclosure."
+            },
+            {
+                "number": "05",
+                "title": "DISCOVERED PSYCHOLOGY & TACTICAL CASE STUDIES",
+                "tag": "EMPIRICAL BEHAVIOR",
+                "instances": [
+                    {
+                        "id": "1",
+                        "title": "INSTANCE 1: ZAP APPLEBROOKE & PADLOCK VS PR",
+                        "description": "When Applebrooke threatened to summon regional news crews over store padlocks, Sage didn't blink or negotiate. He silently calculated the public relations fallout index (0.04), handed Zap a pre-stamped certified mail voucher, and ordered the padlock welded shut on camera."
+                    },
+                    {
+                        "id": "2",
+                        "title": "INSTANCE 2: MASSIMO MOORRI & ALGORITHMIC WARDENS",
+                        "description": "Moorri attempted to present hydrologic moral nuance regarding basin drainage. Sage replaced the conversation by deploying two autonomous rotor Drone Wardens outside Moorri's research trailer, pinging his coordinates every four minutes to confirm behavioral subservience."
+                    },
+                    {
+                        "id": "3",
+                        "title": "INSTANCE 3: NICK YOHO & UN-INTERPELLATED SKIFF GLITCH",
+                        "description": "When river-drifter Nick Yoho completely ignored Sage's megaphone summons--treating the officer like a passing cloud--Sage experienced a 4-second cognitive syntax lock. The refusal of the subject to turn around when hailed shook his operating assumptions down to the sub-layer."
+                    }
+                ]
+            },
+            {
+                "number": "06",
+                "title": "BIOMECHANICAL CHOICE & PORTABILITY CHECK",
+                "tag": "KINESICS",
+                "details": [
+                    {
+                        "label": "FOUR KINESIC RULES",
+                        "content": "* Orthogonal Vector: Move along cardinal grid axes only; right-angle pivot on heel.\n* Gliding Script: Hands never rise above diaphragm level; economic efficiency.\n* Interpellating Gaze: Blind stare behind black aviators locking target's pupils.\n* Modulated Flatline: Voice pitch perfectly neutral, monotone, and deaf to emotional pitch."
+                    },
+                    {
+                        "label": "PORTABILITY CHECK VS. EOLITH MADDER [039]",
+                        "content": "When confronted by Eolith Madder's mystic ecofeminist prophecies in the dead forest, Sage did not engage theological debate. He maintained physical distance of precisely 8.5 feet, read Subsection 12.B aloud, and systematically sprayed fluorescent orange survey paint onto the sacred cypress tree."
+                    }
+                ]
+            },
+            {
+                "number": "07",
+                "title": "TEXTUAL ENCOUNTER: THE OLIGARCH & GANGRENOUS TOE",
+                "tag": "DIALECTIC COLLISION",
+                "objective": "During closed-door confrontation with timber baron Light Becker, Becker cited Michels' Iron Law of Oligarchy, claiming that all systems collapse into personal greed. Sage retorted without elevating his vocal cadence:",
+                "quote": "You mistake yourself for an oligarch, Mr. Becker. In our architecture, you are merely a gangrenous toe on an industrial foot. If you fail to comply with automated runoff thresholds by 1700 hours, we do not debate your wealth--we excise the digit and balance the books."
+            },
+            {
+                "number": "08",
+                "title": "VERIFICATION & KNIFE TO THROAT EVENT",
+                "tag": "TERMINAL THRESHOLD",
+                "objective": "Four synchronized red laser dots converged on Becker's chest from the bunker vents. Becker surrendered the weapon shaking uncontrollably; Sage immediately smoothed his collar without taking a deep breath.",
+                "quote": "Title 18, United States Code, Section 111, Assault on a designated federal-state land official. You have approximately twelve seconds to withdraw the edge before the four infrared sniper designations presently centered on your thoracic cavity initiate neutralization.",
+                "alert": "INCIDENT FILE: BECKER PHYSICAL ASSAULT (04-19)\nWhen Becker shattered his composure and held a serrated buck-knife against Sage's jugular--exerting an estimated 4.2 lbs of carotid pressure that drew a single bead of capillary blood--Sage did not swallow, blink, or recoil."
+            },
+            {
+                "number": "09",
+                "title": "EXTERNAL AESTHETICS, REGALIA & FIREWALL",
+                "tag": "VISUAL SEMIOTICS",
+                "cards": [
+                    {
+                        "title": "CLASS-A WOOL TUNIC",
+                        "content": "Immaculate olive-drab; double-creased with starch so rigid it deflects brambles."
+                    },
+                    {
+                        "title": "CAMPAIGN HAT",
+                        "content": "Brim positioned precisely two fingers above bridge of nose; perfectly level."
+                    },
+                    {
+                        "title": "CORCORAN JUMP BOOTS",
+                        "content": "Spit-shined black mirrors; soles replaced with sound-dampening vulcanized rubber."
+                    },
+                    {
+                        "title": "AVIATORS (FIREWALL)",
+                        "content": "Polarized black lenses worn indoors. Denies interlocutors ocular feedback."
+                    }
+                ]
+            },
+            {
+                "number": "10",
+                "title": "THE CATALYST OF THE VOID / ONGOING CRUCIBLE",
+                "tag": "THE GLITCH",
+                "quote": "For six seconds, Dangote Sage's heart spiked from 58 to 142 BPM. When his sunglasses dropped and cracked against the concrete floor, observers saw not a ruthless commissar, but the hollow, terrified eyes of an un-interpellated ghost screaming inside a tomb of olive wool.",
+                "alert": "ENCOUNTER: ADINCE LOUVIN [054] & THE RUPTURED MIRROR\nThe solitary fissure in Sage's armor occurred during an audit with blind herbal mystic Adince Louvin. Unaware of the aviators, Louvin reached out and placed a warm, mud-caked palm directly over Sage's sternum, quoting Swedenborgian Correspondences:\n\"The natural world is only the outer coat of the spiritual city, child. Why are you freezing inside your clothes?\""
+            }
+        ]
+    },
+    "testimonies": {
+        "title": "NETWORK TESTIMONIES",
+        "items": [
+            {
+                "name": "BILLY FAE BOOTH",
+                "role": "BAILIFF",
+                "recordId": "031",
+                "quote": "He don't walk like a human man. He moves like a surveyor's transit on rails. He served an eviction during a tornado and didn't even squint when the tin roof tore off."
+            },
+            {
+                "name": "ZAP APPLEBROOKE",
+                "role": "GENERAL STORE",
+                "recordId": "004",
+                "quote": "Sage stood on my porch for twenty minutes without breathing visible mist in forty-degree weather. Handed me a padlock citation with ink so black it looked like wet tar."
+            },
+            {
+                "name": "MASSIMO MOORRI",
+                "role": "HYDROGEOLOGIST",
+                "recordId": "013",
+                "quote": "You cannot reason with Dangote Sage because Dangote Sage isn't an interlocutor. He is a carbon-based terminal executing state firmware."
+            }
+        ]
+    },
+    "threatToBiology": {
+        "headerTitle": "FIELD CLASSIFICATION EXPLAINED",
+        "fieldCode": "CODE: THREAT TO BIOLOGY",
+        "rating": "ABSOLUTE / IRREVOCABLE",
+        "ratingPrefix": "RATING:",
+        "ratingBadge": "NON-NEGOTIABLE FORCE",
+        "targetBadge": "INSTRUCTION FOR FIELD AGENTS & CITIZENS",
+        "plainLanguageLabel": "WHAT THIS FIELD MEANS IN PLAIN LANGUAGE:",
+        "plainLanguageClarification": "\"Biology\" refers to any living, breathing organism--human beings, families, ecosystems, wetlands, and livestock. When this dossier rates Sage's threat to biology as \"ABSOLUTE / IRREVOCABLE,\" it warns that he cannot be reasoned with through human sympathy, mercy, or physiological appeals. If you cry, plead that your children have nowhere to sleep, or show him a dying wetland, it generates zero pause: to Sage, biological flesh is simply unmetered organic noise that must be paved over by administrative law.",
+        "definitionLabel": "OFFICIAL DNR OPERATIONAL DEFINITION:",
+        "operationalDefinition": "The State as an algorithmic machine that does not breathe, does not bleed, cannot be appealed to through sympathy, and mathematically crushes human and organic life to balance the ledger.",
+        "dimensionsTitle": "THE THREE MECHANICS OF SAGE'S THREAT TO LIVING SYSTEMS:",
+        "vectorPrefix": "VECTOR",
+        "dimensions": [
+            {
+                "vector": "PHILOSOPHICAL: ERADICATION OF THE HUMAN SUBJECT",
+                "altheusserianConcept": "Process Without a Subject (Reading Capital, 1965)",
+                "content": "In Louis Althusser's structural Marxism, history is a \"process without a subject.\" To Sage, human beings are not precious individuals endowed with free will, moral souls, or innate dignity; they are merely fleshy, biological \"bearers of structures\" (Trager). Compassion, fear, tears, fatigue, and grief are categorized by Sage as uncalibrated glandular spasms and systemic line noise. A civilian weeping over a family farm is processed identically to an operating system catching a syntax error: it is neither hated nor pitied; it is programmatically erased."
+            },
+            {
+                "vector": "TACTICAL & ENVIRONMENTAL: MECHANICAL ORDER VS. FERAL NATURE",
+                "altheusserianConcept": "Repressive State Apparatus (RSA Monopoly of Force)",
+                "content": "The Wiregrass Basin is a feral, decaying swamp filled with organic rot, unmetered blackwater, and informal human squatter networks. Sage commands the Department of Natural Resources (DNR) not to preserve nature, but to subdue and pave it with mathematical grids. He reclassifies wetlands not out of environmental care, but as legal tactical warheads to sever logistics and bankrupt oligarchs. His airboats, synchronized Drone Wardens, and concrete bunkers represent the cold, inorganic machine of the State suffocating living, breathing biological chaos."
+            },
+            {
+                "vector": "PSYCHOLOGICAL: SAGE'S PATHOLOGICAL TERROR OF FLESH",
+                "altheusserianConcept": "The Paranoia of the Form & The Vacuum Armor",
+                "content": "Sage is himself pathologically terrified of biology. He maintains his office frozen at 68 degF (humidity fixed at 38%), wears razor-starched wool creases, hides his ocular vectors behind polarized aviators, and radiates the scent of rubbing alcohol, spray-starch, and ozone. He views sweat, mud, touch, and emotional vulnerability as literal existential contaminants. His militant Althusserian bureaucracy is an armored exoskeleton built to prevent the messy, decomposing reality of organic life from penetrating his fragile psyche."
+            }
+        ],
+        "tacticalAdvisory": {
+            "warning": "TACTICAL ADVISORY: Do not appeal to Dangote Sage's morality, conscience, or empathy.",
+            "quote": "\"He does not hate living things; he simply does not recognize biology as having legal standing against the ledger.\""
+        }
+    },
+    "visualTheme": {
+        "paperBackground": "#fcf9f2",
+        "cardBackground": "#f6f3ec",
+        "accentColor": "#ba1a1a",
+        "borderColor": "#000000",
+        "watermarkText": "GAP"
+    }
+}
